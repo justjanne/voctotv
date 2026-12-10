@@ -36,7 +36,7 @@ test:
 
 deploy-local:
   stage: "release"
-  image: "quay.io/minio/mc:RELEASE.2025-08-13T08-35-41Z"
+  image: "k8r.eu/justjanne/minio-client:RELEASE.2026-11-03T13-59-53Z"
   cache: { }
   dependencies:
     - "test"
