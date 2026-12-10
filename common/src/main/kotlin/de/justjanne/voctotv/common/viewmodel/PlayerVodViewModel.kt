@@ -8,6 +8,7 @@
 package de.justjanne.voctotv.common.viewmodel
 
 import android.annotation.SuppressLint
+import androidx.compose.ui.platform.AndroidUiDispatcher
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.media3.common.MimeTypes
@@ -23,13 +24,18 @@ import de.justjanne.voctotv.common.previews.TimedCue
 import de.justjanne.voctotv.common.service.VoctowebLectureService
 import de.justjanne.voctotv.common.util.buildMediaItem
 import de.justjanne.voctotv.voctoweb.model.VideoModel
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @SuppressLint("UnsafeOptInUsageError")
 @HiltViewModel(assistedFactory = PlayerVodViewModel.Factory::class)
@@ -50,7 +56,13 @@ class PlayerVodViewModel
 
         override val previews: StateFlow<List<TimedCue>> =
             video
-                .map { it?.lecture?.let { previewLoader.load(it.thumbnailsUrl) }.orEmpty() }
+                .map {
+                    it?.lecture?.let {
+                        withContext(Dispatchers.IO) {
+                            previewLoader.load(it.thumbnailsUrl)
+                        }
+                    }.orEmpty()
+                }
                 .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
         override val playerState = PlayerState(mediaSession.player)

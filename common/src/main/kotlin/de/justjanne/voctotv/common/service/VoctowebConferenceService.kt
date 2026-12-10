@@ -2,6 +2,7 @@ package de.justjanne.voctotv.common.service
 
 import de.justjanne.voctotv.voctoweb.api.VoctowebApi
 import de.justjanne.voctotv.voctoweb.model.ConferenceModel
+import de.justjanne.voctotv.voctoweb.model.ImageModel
 import java.time.LocalDate
 import javax.inject.Inject
 
@@ -32,7 +33,11 @@ class VoctowebConferenceService
             }
 
         private fun processConference(conference: ConferenceModel): ConferenceModel =
-            conference.copy(bannerUrl = bannerUrl(conference.acronym))
+            conference.copy(images = conference.images + ImageModel(
+                type = "card",
+                url = bannerUrl(conference.acronym),
+                mimeType = "image/png",
+            ))
 
         companion object {
             const val Size = 384

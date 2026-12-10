@@ -16,10 +16,10 @@ fun ConferenceLogo(
     modifier: Modifier = Modifier,
     fallbackModifier: Modifier = Modifier,
 ) {
-    val bannerPainter = rememberAsyncImagePainter(conference.bannerUrl)
-    val fallbackPainter = rememberAsyncImagePainter(conference.logoUrl)
+    val cardPainter = rememberAsyncImagePainter(conference.images.firstOrNull { it.type == "card" }?.url)
+    val fallbackPainter = rememberAsyncImagePainter(conference.images.firstOrNull { it.type == "logo" }?.url)
 
-    val bannerState = bannerPainter.state.collectAsState()
+    val bannerState = cardPainter.state.collectAsState()
     val useBanner =
         remember {
             derivedStateOf {
@@ -29,7 +29,7 @@ fun ConferenceLogo(
 
     if (useBanner.value) {
         Image(
-            painter = bannerPainter,
+            painter = cardPainter,
             contentDescription = conference.title,
             modifier = modifier,
         )
