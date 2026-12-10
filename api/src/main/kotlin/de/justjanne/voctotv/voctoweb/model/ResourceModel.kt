@@ -16,6 +16,7 @@ data class ResourceModel(
     @SerialName("length") val length: Int?,
     @SerialName("mime_type") val mimeType: String,
     @SerialName("language") val language: String?,
+    @SerialName("label") val label: String,
     @SerialName("filename") val filename: String,
     @SerialName("state") val state: String? = null,
     @SerialName("folder") val folder: String? = null,
