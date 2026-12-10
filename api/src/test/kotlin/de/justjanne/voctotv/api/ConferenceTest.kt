@@ -7,43 +7,29 @@
 
 package de.justjanne.voctotv.api
 
-import de.justjanne.voctotv.voctoweb.api.ConferenceApi
 import de.justjanne.voctotv.voctoweb.api.VoctowebApi
-import de.justjanne.voctotv.voctoweb.model.ConferenceModel
 import kotlinx.coroutines.test.runTest
-import kotlinx.serialization.ExperimentalSerializationApi
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.decodeFromStream
 import org.junit.jupiter.api.assertThrows
 import retrofit2.HttpException
 import kotlin.test.Ignore
 import kotlin.test.Test
 
-@OptIn(ExperimentalSerializationApi::class)
 class ConferenceTest {
-    private val api: VoctowebApi = TestUtil.buildApi()
+    private val api: VoctowebApi = TestApi
 
     @Test
-    fun parseConference() =
-        runTest {
-            println(Json.decodeFromStream<ConferenceModel>(TestUtil.load("conferences_39c3.json")))
-        }
-
-    @Test
-    fun parseConferenceList() =
-        runTest {
-            println(Json.decodeFromStream<ConferenceApi.ConferenceResult>(TestUtil.load("conferences.json")))
-        }
-
-    @Test
-    @Ignore
     fun loadConference() =
         runTest {
             println(api.conference.get("39c3"))
         }
 
     @Test
-    @Ignore
+    fun loadConferenceList() =
+        runTest {
+            println(api.conference.list())
+        }
+
+    @Test
     fun loadConferenceMissing() =
         runTest {
             assertThrows<HttpException> { api.conference.get("01c3") }

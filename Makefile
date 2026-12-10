@@ -47,3 +47,16 @@ tv/src/debug/res/mipmap-xxxhdpi/ic_banner.png: design/icon_tv.svg
 
 tv/src/main/ic_banner-playstore.png: design/icon_tv.svg
 	inkscape --export-area-page --export-width=1280 --export-background=$(BACKGROUND_MAIN) --export-filename=$@ $<
+
+.PHONY: update-test
+update-test:
+	curl https://api.media.ccc.de/public/conferences | jq '.' > api/src/test/resources/conferences/index.json
+	curl https://api.media.ccc.de/public/conferences/39c3 | jq '.' > api/src/test/resources/conferences/39c3.json
+	curl https://api.media.ccc.de/public/events | jq '.' > api/src/test/resources/events/index.json
+	curl https://api.media.ccc.de/public/events/341961a3-599d-52b9-8262-34c1757c9698 | jq '.' > api/src/test/resources/events/341961a3-599d-52b9-8262-34c1757c9698.json
+	curl https://api.media.ccc.de/public/events/1840 | jq '.' > api/src/test/resources/events/1840.json
+	curl https://api.media.ccc.de/public/events/recent | jq '.' > api/src/test/resources/events/recent.json
+	curl https://api.media.ccc.de/public/events/popular | jq '.' > api/src/test/resources/events/popular.json
+	curl https://api.media.ccc.de/public/events/search?q=gpn | jq '.' > api/src/test/resources/events/search/gpn.json
+	curl https://api.media.ccc.de/public/recordings | jq '.' > api/src/test/resources/recordings/index.json
+	curl https://api.media.ccc.de/public/recordings/94736 | jq '.' > api/src/test/resources/recordings/94736.json

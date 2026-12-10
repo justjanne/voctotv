@@ -7,56 +7,48 @@
 
 package de.justjanne.voctotv.api
 
-import de.justjanne.voctotv.voctoweb.api.LectureApi
 import de.justjanne.voctotv.voctoweb.api.VoctowebApi
-import de.justjanne.voctotv.voctoweb.model.LectureModel
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.ExperimentalSerializationApi
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.decodeFromStream
 import org.junit.jupiter.api.assertThrows
 import retrofit2.HttpException
 import kotlin.test.Ignore
 import kotlin.test.Test
 
-@OptIn(ExperimentalSerializationApi::class)
 class LectureTest {
-    private val api: VoctowebApi = TestUtil.buildApi()
+    private val api: VoctowebApi = TestApi
 
     @Test
-    fun parseLecture() =
-        runTest {
-            println(Json.decodeFromStream<LectureModel>(TestUtil.load("events_1840.json")))
-        }
-
-    @Test
-    fun parseLectureList() =
-        runTest {
-            println(Json.decodeFromStream<LectureApi.LectureResult>(TestUtil.load("events.json")))
-        }
-
-    @Test
-    fun parseRecentLectureList() =
-        runTest {
-            println(Json.decodeFromStream<LectureApi.LectureResult>(TestUtil.load("events_recent.json")))
-        }
-
-    @Test
-    @Ignore
     fun loadLecture() =
         runTest {
             println(api.lecture.get("341961a3-599d-52b9-8262-34c1757c9698"))
         }
 
     @Test
-    @Ignore
+    fun loadLectureList() =
+        runTest {
+            println(api.lecture.list())
+        }
+
+    @Test
+    fun loadLectureRecent() =
+        runTest {
+            println(api.lecture.listRecent())
+        }
+
+    @Test
+    fun loadLecturePopular() =
+        runTest {
+            println(api.lecture.listPopular(2026))
+        }
+
+    @Test
     fun loadLectureMissing() =
         runTest {
             assertThrows<HttpException> { api.lecture.get("00000000-0000-0000-0000-000000000000") }
         }
 
     @Test
-    @Ignore
     fun searchLecture() =
         runTest {
             println(api.lecture.search("gpn"))

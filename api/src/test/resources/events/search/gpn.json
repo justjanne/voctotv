@@ -1,0 +1,4319 @@
+{
+  "events": [
+    {
+      "guid": "45cb7493-dd32-5c3e-a976-a4532f1434e9",
+      "title": "Querfunk @ GPN",
+      "subtitle": null,
+      "slug": "gpn20-77-querfunk-gpn",
+      "link": "https://cfp.gulas.ch/gpn20/talk/T3JAUA/",
+      "description": "Querfunk 104,8Mhz - Das Freie Radio Karlsruhe stellt sich vor.\n\nNa, auch zusammen gezuckt bei der Silbe „Quer“? Ihr braucht euch auf jeden Fall keine Sorgen machen. Die Schwurbler werden die GPN nicht infiltrieren! Wir sind‘s nur :) Euer Freies Radio für Karlsruhe und Umgebung. Wir sind ein gemeinnütziger Verein von Hobbyisten und semi-professionals die einfach Bock auf Radio haben. So richtig mit UKW-Frequenz und Studios, weil online kann ja jeder. Um genau zu sein ist „broadcast yourself“ seit unserer Gründung 1995 unser Ding und wenn das mit der Sendelizenz nicht geklappt hätte, hätten wir halt einen Piratensender aufgemacht.\n\nQuerfunk - Wir lassen uns nicht gerade biegen!",
+      "original_language": "deu",
+      "persons": [
+        "HAQKsülze"
+      ],
+      "view_count": 145,
+      "promoted": false,
+      "date": "2022-05-20T17:30:00.000+02:00",
+      "release_date": "2022-05-20T00:00:00.000+02:00",
+      "updated_at": "2026-06-11T03:45:03.151+02:00",
+      "tags": [
+        "gpn20",
+        "77",
+        "2022",
+        "Entropia / CCC",
+        "gulaschprogrammiernacht",
+        "gpn",
+        "entropia"
+      ],
+      "length": 1706,
+      "duration": 1706,
+      "thumb_url": "https://static.media.ccc.de/media/events/gpn/gpn20/77-45cb7493-dd32-5c3e-a976-a4532f1434e9.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/gpn/gpn20/77-45cb7493-dd32-5c3e-a976-a4532f1434e9_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/gpn/gpn20/77-45cb7493-dd32-5c3e-a976-a4532f1434e9.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/gpn/gpn20/77-45cb7493-dd32-5c3e-a976-a4532f1434e9.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/gpn20-77-querfunk-gpn",
+      "url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+      "conference_title": "Gulaschprogrammiernacht 20",
+      "conference_url": "https://api.media.ccc.de/public/conferences/gpn20",
+      "related": [],
+      "recordings": [
+        {
+          "length": 1706,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-05-20T20:48:51.382+02:00",
+          "label": "deu 1080p",
+          "size": 525,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/h264-hd/gpn20-77-deu-Querfunk_GPN_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59076",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 1706,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-05-20T22:55:06.358+02:00",
+          "label": "deu 576p",
+          "size": 89,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/h264-sd/gpn20-77-deu-Querfunk_GPN_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59094",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 1706,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-05-21T08:40:06.698+02:00",
+          "label": "deu 576p",
+          "size": 102,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/webm-sd/gpn20-77-deu-Querfunk_GPN_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59152",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 1698,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-05-21T08:41:04.073+02:00",
+          "label": "deu",
+          "size": 26,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/mp3/gpn20-77-deu-Querfunk_GPN_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/59153",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 1698,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-05-21T08:42:03.422+02:00",
+          "label": "deu",
+          "size": 17,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/opus/gpn20-77-deu-Querfunk_GPN_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/59154",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 1706,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "gpn20-77-deu-Querfunk_GPN_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-05-21T18:30:11.600+02:00",
+          "label": "deu 1080p",
+          "size": 439,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/webm-hd/gpn20-77-deu-Querfunk_GPN_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59243",
+          "event_url": "https://api.media.ccc.de/public/events/45cb7493-dd32-5c3e-a976-a4532f1434e9",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        }
+      ]
+    },
+    {
+      "guid": "b085edb9-f5ac-5c82-9095-41c7246a8781",
+      "title": "GPN NOC Q&A",
+      "subtitle": null,
+      "slug": "gpn20-100-gpn-noc-q-a",
+      "link": "https://cfp.gulas.ch/gpn20/talk/FMFKMU/",
+      "description": "Das Team vom GPN NOC stellt sich allen Fragen über die Arbeit im NOC.\nDie ideale Gelegenheit um einen Einblick in die Arbeit im NOC zu bekommen oder zu erfahren, wie man zukünftig selber mitwirken kann.",
+      "original_language": "deu",
+      "persons": [
+        "Promasu"
+      ],
+      "view_count": 261,
+      "promoted": false,
+      "date": "2022-05-20T13:00:00.000+02:00",
+      "release_date": "2022-05-20T00:00:00.000+02:00",
+      "updated_at": "2026-10-19T09:30:05.178+02:00",
+      "tags": [
+        "gpn20",
+        "100",
+        "2022",
+        "Software & Infrastructure",
+        "gulaschprogrammiernacht",
+        "gpn",
+        "entropia"
+      ],
+      "length": 2789,
+      "duration": 2789,
+      "thumb_url": "https://static.media.ccc.de/media/events/gpn/gpn20/100-b085edb9-f5ac-5c82-9095-41c7246a8781.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/gpn/gpn20/100-b085edb9-f5ac-5c82-9095-41c7246a8781_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/gpn/gpn20/100-b085edb9-f5ac-5c82-9095-41c7246a8781.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/gpn/gpn20/100-b085edb9-f5ac-5c82-9095-41c7246a8781.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/gpn20-100-gpn-noc-q-a",
+      "url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+      "conference_title": "Gulaschprogrammiernacht 20",
+      "conference_url": "https://api.media.ccc.de/public/conferences/gpn20",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2789,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-05-20T22:59:43.623+02:00",
+          "label": "deu 1080p",
+          "size": 577,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/h264-hd/gpn20-100-deu-GPN_NOC_Q_A_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59095",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 2789,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-05-20T23:11:50.426+02:00",
+          "label": "deu 576p",
+          "size": 145,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/h264-sd/gpn20-100-deu-GPN_NOC_Q_A_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59106",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 2781,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-05-20T23:23:04.749+02:00",
+          "label": "deu",
+          "size": 42,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/mp3/gpn20-100-deu-GPN_NOC_Q_A_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/59121",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 2781,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-05-20T23:26:55.757+02:00",
+          "label": "deu",
+          "size": 27,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/opus/gpn20-100-deu-GPN_NOC_Q_A_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/59124",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 2789,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-05-21T01:36:59.725+02:00",
+          "label": "deu 576p",
+          "size": 128,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/webm-sd/gpn20-100-deu-GPN_NOC_Q_A_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59128",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        },
+        {
+          "length": 2789,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "gpn20-100-deu-GPN_NOC_Q_A_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-05-21T01:48:52.026+02:00",
+          "label": "deu 1080p",
+          "size": 342,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn20/webm-hd/gpn20-100-deu-GPN_NOC_Q_A_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59131",
+          "event_url": "https://api.media.ccc.de/public/events/b085edb9-f5ac-5c82-9095-41c7246a8781",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn20"
+        }
+      ]
+    },
+    {
+      "guid": "51d3b894-e061-570d-8d94-d0ce984b37c4",
+      "title": "GPU Datenbanken",
+      "subtitle": null,
+      "slug": "fossgis2019-520-gpu-datenbanken",
+      "link": "https://pretalx.com/fossgis2019/talk/HHM9GT/",
+      "description": "Was sind GPU-Datenbanken? Wie viel Geo steckt schon drin? Eine kurze Live-Demo mit OmniSci wirds euch zeigen.\n\nGPU Datenbanken sind der neuste Schrei, da ihre Abfragegeschwindigkeiten die der andere Systeme deutlich schlagen (https://github.com/szilard/benchm-databases#results). Geometrische Algorithmen scheinen wie gemacht für diese Systeme und erste interaktive Dashboards begeistern durch ein neues Interaktionsgefühl zwischen Karte und Infografiken. Die momentanen Abfrage- und Darstellungsmöglichkeiten sind zwar noch stark begrenzt, aber eine kurze Live-Präsentation soll vermitteln, welches Potenzial GPU-unterstützte Datenbanken haben.",
+      "original_language": "deu",
+      "persons": [
+        "Felix Kunde"
+      ],
+      "view_count": 215,
+      "promoted": false,
+      "date": "2019-03-13T00:00:00.000+01:00",
+      "release_date": "2019-03-14T01:00:00.000+01:00",
+      "updated_at": "2026-07-21T14:15:06.543+02:00",
+      "tags": [
+        "fossgis2019",
+        "520",
+        "2019",
+        "Geo",
+        "OpenStreeetMap",
+        "FOSS",
+        "Dresden"
+      ],
+      "length": 388,
+      "duration": 388,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2019/520-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2019/520-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2019/520-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2019/520-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2019-520-gpu-datenbanken",
+      "url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+      "conference_title": "FOSSGIS 2019",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019",
+      "related": [
+        {
+          "event_id": 6779,
+          "event_guid": "044219ec-981e-5726-b30d-8317879ee5b2",
+          "weight": 13
+        },
+        {
+          "event_id": 6781,
+          "event_guid": "6805ef29-7080-5b95-831f-f12dc63300d4",
+          "weight": 19
+        },
+        {
+          "event_id": 6786,
+          "event_guid": "6410a81e-2021-55bd-a190-9b4d0c7e663f",
+          "weight": 16
+        },
+        {
+          "event_id": 6789,
+          "event_guid": "1a4d01b8-be4b-51c8-9646-7f8e32b55877",
+          "weight": 10
+        },
+        {
+          "event_id": 6795,
+          "event_guid": "2c1fd76d-c56d-5c22-9535-d79d920240b3",
+          "weight": 10
+        },
+        {
+          "event_id": 6797,
+          "event_guid": "add3a4b2-2799-54ba-aa35-3764c9044d9d",
+          "weight": 20
+        },
+        {
+          "event_id": 6802,
+          "event_guid": "6912aa5b-1cfb-5233-908c-f04ef976f689",
+          "weight": 15
+        },
+        {
+          "event_id": 6805,
+          "event_guid": "c4fe31fb-89d7-5ab3-a9f6-0f56c6c4c898",
+          "weight": 11
+        },
+        {
+          "event_id": 6807,
+          "event_guid": "61ec52d4-db5e-5941-9ce8-c9fa03260d6d",
+          "weight": 8
+        },
+        {
+          "event_id": 6812,
+          "event_guid": "604049b2-25f5-52f1-b98a-8c7cfb08a1e8",
+          "weight": 10
+        },
+        {
+          "event_id": 6820,
+          "event_guid": "fea9cb1a-1a08-5c16-9fe9-35d58a0ef028",
+          "weight": 9
+        },
+        {
+          "event_id": 6824,
+          "event_guid": "23f76151-30dc-57b1-a715-87abd35ad53f",
+          "weight": 13
+        },
+        {
+          "event_id": 6825,
+          "event_guid": "dfb37b89-29a0-5314-9824-03c2689cdeed",
+          "weight": 12
+        },
+        {
+          "event_id": 6848,
+          "event_guid": "cc332190-83d2-51a5-96a5-0e471d74c928",
+          "weight": 5
+        },
+        {
+          "event_id": 6870,
+          "event_guid": "e4e1fa5a-bf65-58a7-b1d6-471233a17b8c",
+          "weight": 7
+        }
+      ],
+      "recordings": [
+        {
+          "length": 388,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2019-03-14T00:14:24.485+01:00",
+          "label": "deu 1080p",
+          "size": 55,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/h264-hd/fossgis2019-520-deu-GPU_Datenbanken_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/33817",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        },
+        {
+          "length": 388,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2019-03-14T00:19:33.520+01:00",
+          "label": "deu",
+          "size": 4,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/opus/fossgis2019-520-deu-GPU_Datenbanken_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/33823",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        },
+        {
+          "length": 388,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2019-03-14T01:29:35.088+01:00",
+          "label": "deu 576p",
+          "size": 18,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/h264-sd/fossgis2019-520-deu-GPU_Datenbanken_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/33849",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        },
+        {
+          "length": 388,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2019-03-14T01:30:06.439+01:00",
+          "label": "deu 1080p",
+          "size": 83,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/webm-hd/fossgis2019-520-deu-GPU_Datenbanken_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/33850",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        },
+        {
+          "length": 388,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2019-03-14T01:31:04.837+01:00",
+          "label": "deu 576p",
+          "size": 63,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/webm-sd/fossgis2019-520-deu-GPU_Datenbanken_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/33852",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        },
+        {
+          "length": 388,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "fossgis2019-520-deu-GPU_Datenbanken_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2019-03-14T01:30:34.364+01:00",
+          "label": "deu",
+          "size": 6,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2019/mp3/fossgis2019-520-deu-GPU_Datenbanken_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/33851",
+          "event_url": "https://api.media.ccc.de/public/events/51d3b894-e061-570d-8d94-d0ce984b37c4",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2019"
+        }
+      ]
+    },
+    {
+      "guid": "import-c15e62840cf593cf18",
+      "title": "GPS-Trackers",
+      "subtitle": "How they track you when your mobile is switched off",
+      "slug": "cccamp07-en-1978-GPS-Trackers",
+      "link": "http://events.ccc.de/camp/2007/Fahrplan/events/1978.en.html",
+      "description": "This talk gives a detailed overview on the state of the art of GPS tracking system (aka. location bugs), how they work and how to find and defeat them.\n",
+      "original_language": "eng",
+      "persons": [
+        "Marvin Mauersberger"
+      ],
+      "view_count": 135,
+      "promoted": false,
+      "date": "2007-08-08T02:00:00.000+02:00",
+      "release_date": "2009-09-28T02:00:00.000+02:00",
+      "updated_at": "2026-09-16T07:30:03.908+02:00",
+      "tags": [
+        "camp2007",
+        "Hacking"
+      ],
+      "length": 2919,
+      "duration": 2919,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/camp2007/cccamp07-en-1978-GPS-Trackers.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/camp2007/cccamp07-en-1978-GPS-Trackers_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/camp2007/import-c15e62840cf593cf18-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/camp2007/import-c15e62840cf593cf18-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/cccamp07-en-1978-GPS-Trackers",
+      "url": "https://api.media.ccc.de/public/events/import-c15e62840cf593cf18",
+      "conference_title": "Chaos Communication Camp 2007",
+      "conference_url": "https://api.media.ccc.de/public/conferences/camp2007",
+      "related": [
+        {
+          "event_id": 93,
+          "event_guid": "import-cadcd1a1d078b2012c",
+          "weight": 1
+        },
+        {
+          "event_id": 106,
+          "event_guid": "import-c6b33fcb2523d7b8e4",
+          "weight": 1
+        },
+        {
+          "event_id": 109,
+          "event_guid": "import-3db2bb3d91071a3717",
+          "weight": 2
+        },
+        {
+          "event_id": 112,
+          "event_guid": "import-e17ac3732113f6cf20",
+          "weight": 1
+        },
+        {
+          "event_id": 118,
+          "event_guid": "import-1f4121511842b31d10",
+          "weight": 1
+        },
+        {
+          "event_id": 120,
+          "event_guid": "import-03e8559233b739dbdc",
+          "weight": 2
+        },
+        {
+          "event_id": 133,
+          "event_guid": "import-68a0bc786541d30fa0",
+          "weight": 1
+        },
+        {
+          "event_id": 195,
+          "event_guid": "import-d9fb5cbb587f426fb5",
+          "weight": 1
+        },
+        {
+          "event_id": 1412,
+          "event_guid": "import-e3fcaa02eb8239d225",
+          "weight": 1
+        },
+        {
+          "event_id": 3240,
+          "event_guid": "a27ca2aa-8d6f-5541-b821-7aede4fbd704",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2919,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "cccamp07-en-1978-GPS-Trackers.m4v",
+          "state": "downloaded",
+          "folder": "video/m4v",
+          "high_quality": true,
+          "width": 640,
+          "height": 480,
+          "updated_at": "2016-01-27T11:02:38.226+01:00",
+          "label": "eng 480p",
+          "size": 338,
+          "recording_url": "https://cdn.media.ccc.de/events/camp2007/video/m4v/cccamp07-en-1978-GPS-Trackers.m4v",
+          "url": "https://api.media.ccc.de/public/recordings/9",
+          "event_url": "https://api.media.ccc.de/public/events/import-c15e62840cf593cf18",
+          "conference_url": "https://api.media.ccc.de/public/conferences/camp2007"
+        }
+      ]
+    },
+    {
+      "guid": "pNGiD11kb37bp1iyWbii0g",
+      "title": "GP = GP",
+      "subtitle": "Maenner, die auf Pixel starren",
+      "slug": "MRMCD2013_-_5182_-_de_-_gate_104_-_201309071723_-_gp_gp_-_nuit",
+      "link": "http://c3voc.de/share/schedules/mrmcd13/events/5182.html",
+      "description": "Software und Hardware Einsatz bei Panoramen, die 50 GP ueberschreiten.",
+      "original_language": "eng",
+      "persons": [
+        "nuit"
+      ],
+      "view_count": 45,
+      "promoted": false,
+      "date": "2013-09-07T02:00:00.000+02:00",
+      "release_date": "2014-07-13T02:00:00.000+02:00",
+      "updated_at": "2026-11-09T23:45:07.129+01:00",
+      "tags": [],
+      "length": 2826,
+      "duration": 2826,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd13/5182.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd13/5182_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd13/pNGiD11kb37bp1iyWbii0g-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd13/pNGiD11kb37bp1iyWbii0g-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/MRMCD2013_-_5182_-_de_-_gate_104_-_201309071723_-_gp_gp_-_nuit",
+      "url": "https://api.media.ccc.de/public/events/pNGiD11kb37bp1iyWbii0g",
+      "conference_title": "MRMCD 2013 - Security Advice",
+      "conference_url": "https://api.media.ccc.de/public/conferences/mrmcd13",
+      "related": [
+        {
+          "event_id": 1569,
+          "event_guid": "import-f08408f6dd676d9b53",
+          "weight": 1
+        },
+        {
+          "event_id": 1713,
+          "event_guid": "import-4f8250d931be212cab",
+          "weight": 2
+        },
+        {
+          "event_id": 1907,
+          "event_guid": "Ncs6_K_EBG41FPMXVa7I3w",
+          "weight": 1
+        },
+        {
+          "event_id": 1938,
+          "event_guid": "SNtvye8d6i---_LiIAd6KQ",
+          "weight": 1
+        },
+        {
+          "event_id": 1970,
+          "event_guid": "MUuq5fkYiR9DaVH-ky_O1A",
+          "weight": 1
+        },
+        {
+          "event_id": 1975,
+          "event_guid": "1d9f168fd259ff3d",
+          "weight": 1
+        },
+        {
+          "event_id": 1985,
+          "event_guid": "bMqZPzTNrt01vh8LIJPt_g",
+          "weight": 1
+        },
+        {
+          "event_id": 2082,
+          "event_guid": "exuQFfNR0oVP49Bt6g8kPQ",
+          "weight": 1
+        },
+        {
+          "event_id": 2164,
+          "event_guid": "XGqu620EKR92-WUWMXNRvA",
+          "weight": 1
+        },
+        {
+          "event_id": 2385,
+          "event_guid": "b55ec10e-b12f-40e0-bb25-4fee2f13ad86",
+          "weight": 1
+        },
+        {
+          "event_id": 2414,
+          "event_guid": "b27fffbe-258a-4bc9-a27c-f7558bcba446",
+          "weight": 1
+        },
+        {
+          "event_id": 2451,
+          "event_guid": "746c83c2-b29b-41e7-be5b-fafdfe923a5a",
+          "weight": 1
+        },
+        {
+          "event_id": 3423,
+          "event_guid": "77e35271-243a-4e79-8401-f94dd1b5711a",
+          "weight": 1
+        },
+        {
+          "event_id": 3470,
+          "event_guid": "9b863067-c910-4528-92ab-f5b021add0ee",
+          "weight": 1
+        },
+        {
+          "event_id": 3501,
+          "event_guid": "cec35be5-a1f0-496b-82c9-c7ace338b50e",
+          "weight": 1
+        },
+        {
+          "event_id": 4485,
+          "event_guid": "da208942-2be8-4f14-9466-ba8e7b74fca8",
+          "weight": 1
+        },
+        {
+          "event_id": 4606,
+          "event_guid": "5400c892-12e3-4199-b976-a68b0b54c159",
+          "weight": 1
+        },
+        {
+          "event_id": 5951,
+          "event_guid": "416b46f8-7d6c-5bbb-82da-b7481007b94f",
+          "weight": 1
+        },
+        {
+          "event_id": 5953,
+          "event_guid": "3c3707ab-6d54-53b8-93d9-7c414cac425e",
+          "weight": 1
+        },
+        {
+          "event_id": 5956,
+          "event_guid": "9085a612-073b-5fe3-97e8-02f308ade923",
+          "weight": 1
+        },
+        {
+          "event_id": 5966,
+          "event_guid": "b6554fda-0520-5ae9-ad5a-73dab200bf36",
+          "weight": 1
+        },
+        {
+          "event_id": 6926,
+          "event_guid": "e51e5695-68c6-52f8-828b-472a204ffaec",
+          "weight": 1
+        },
+        {
+          "event_id": 6953,
+          "event_guid": "69bd5b99-fbd1-568f-8cde-9694b6f7e319",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2826,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "mrmcd13-5182-de-GP_GP_h264-hq.mp4",
+          "state": "downloaded",
+          "folder": "mp4",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-02-03T14:06:11.166+01:00",
+          "label": "eng 576p",
+          "size": 157,
+          "recording_url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd13/mp4/mrmcd13-5182-de-GP_GP_h264-hq.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/4332",
+          "event_url": "https://api.media.ccc.de/public/events/pNGiD11kb37bp1iyWbii0g",
+          "conference_url": "https://api.media.ccc.de/public/conferences/mrmcd13"
+        }
+      ]
+    },
+    {
+      "guid": "3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+      "title": "Multi-Domain VPN",
+      "subtitle": "",
+      "slug": "denog7-2015-14-Multi-Domain_VPN",
+      "link": "",
+      "description": "<p>In the context of national research networks we rolled out an europe-wide logical infrastructure to support the rapid implementation of multi-domain VPNs, called MDVPN. The framework we used for this is \"Carrier-support-carrier for hierarchical VPNs\", as documented in RFC4364 Option c. While this is not a brand new technology, according to vendor statements, nobody seems to have implemented this on a larger scale. An overview will be given on the technology and architecture and use cases be discussed. Special focus will be put on security concerns raised by the community. Since vendors don't support filters that prevent potential intrusion into local VPNs, a netflow-based detector was developed that is able to detect such attacks. In addition an openflow based solution for filtering is under development in cooperation with a switch vendor. As of today ca. 500 PEs take part in the MDVPN domain allowing VPN services such as L2 P2P, VPLS, EVPN, L3 VPNs. In the coming year, a small office-router will be developed that allows rapid connection to the MDVPN cloud</p>",
+      "original_language": "eng",
+      "persons": [
+        "Thomas Schmid"
+      ],
+      "view_count": 481,
+      "promoted": false,
+      "date": null,
+      "release_date": "2015-11-09T01:00:00.000+01:00",
+      "updated_at": "2026-11-08T19:30:08.050+01:00",
+      "tags": [
+        "DENOG"
+      ],
+      "length": 2207,
+      "duration": 2207,
+      "thumb_url": "https://static.media.ccc.de/media/events/denog/denog7/14-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/denog/denog7/14-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/denog/denog7/3d7c46bd-7e31-11e5-b91e-d5b71048004c-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/denog/denog7/3d7c46bd-7e31-11e5-b91e-d5b71048004c-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/denog7-2015-14-Multi-Domain_VPN",
+      "url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+      "conference_title": "DENOG7",
+      "conference_url": "https://api.media.ccc.de/public/conferences/denog7",
+      "related": [
+        {
+          "event_id": 2761,
+          "event_guid": "3d7c44a2-7e31-11e5-b91e-8554bed95b63",
+          "weight": 4
+        },
+        {
+          "event_id": 2762,
+          "event_guid": "3d7c3af0-7e31-11e5-b91e-b58ad65570d5",
+          "weight": 4
+        },
+        {
+          "event_id": 2766,
+          "event_guid": "3d7c49e7-7e31-11e5-b91e-b21625562c7b",
+          "weight": 6
+        },
+        {
+          "event_id": 2771,
+          "event_guid": "3d7c48da-7e31-11e5-b91e-9474b6574220",
+          "weight": 2
+        },
+        {
+          "event_id": 2775,
+          "event_guid": "3d7c4060-7e31-11e5-b91e-c23ca85e9bc3",
+          "weight": 4
+        },
+        {
+          "event_id": 2776,
+          "event_guid": "3d7c416e-7e31-11e5-b91e-f1d2b07f83cb",
+          "weight": 4
+        },
+        {
+          "event_id": 2778,
+          "event_guid": "3d7c4272-7e31-11e5-b91e-aaaeb62766e3",
+          "weight": 6
+        },
+        {
+          "event_id": 2971,
+          "event_guid": "2a70a73e-f526-4550-956d-a637d05fd2cd",
+          "weight": 3
+        },
+        {
+          "event_id": 3774,
+          "event_guid": "a26a0d23-549d-5bd6-8f1e-9803628d5850",
+          "weight": 5
+        },
+        {
+          "event_id": 3780,
+          "event_guid": "206d8718-5f5c-55f4-ba1a-c31bda6c84df",
+          "weight": 3
+        },
+        {
+          "event_id": 4909,
+          "event_guid": "03ba9edb-1d3a-4774-9384-7548c0696df7",
+          "weight": 3
+        },
+        {
+          "event_id": 5222,
+          "event_guid": "42464643-3358-2020-2020-202020202020",
+          "weight": 9
+        },
+        {
+          "event_id": 6346,
+          "event_guid": "7c795e89-1cb5-500e-9299-c2896391959f",
+          "weight": 3
+        },
+        {
+          "event_id": 6400,
+          "event_guid": "527b56af-8d56-4edb-9027-9ca60767c742",
+          "weight": 3
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2207,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_sd.mp4",
+          "state": "downloaded",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-02-03T14:11:09.677+01:00",
+          "label": "eng 576p",
+          "size": 87,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/h264-sd/denog7-14-de-Multi-Domain_VPN_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/8225",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        },
+        {
+          "length": 2199,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_mp3.mp3",
+          "state": "downloaded",
+          "folder": "mp3",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2015-11-09T22:25:39.951+01:00",
+          "label": "eng",
+          "size": 34,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/mp3/denog7-14-de-Multi-Domain_VPN_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/8223",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        },
+        {
+          "length": 2199,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_opus.opus",
+          "state": "downloaded",
+          "folder": "opus",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2015-11-09T22:26:40.689+01:00",
+          "label": "eng",
+          "size": 25,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/opus/denog7-14-de-Multi-Domain_VPN_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/8224",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        },
+        {
+          "length": 2207,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_webm-sd.webm",
+          "state": "downloaded",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-02-03T14:11:09.720+01:00",
+          "label": "eng 576p",
+          "size": 74,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/webm-sd/denog7-14-de-Multi-Domain_VPN_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/8226",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        },
+        {
+          "length": 2207,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_webm-hd.webm",
+          "state": "downloaded",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2016-02-03T14:11:10.171+01:00",
+          "label": "eng 1080p",
+          "size": 231,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/webm-hd/denog7-14-de-Multi-Domain_VPN_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/8233",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        },
+        {
+          "length": 2207,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "denog7-14-de-Multi-Domain_VPN_hd.mp4",
+          "state": "downloaded",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2016-02-03T14:11:09.557+01:00",
+          "label": "eng 1080p",
+          "size": 252,
+          "recording_url": "https://cdn.media.ccc.de/events/denog/denog7/h264-hd/denog7-14-de-Multi-Domain_VPN_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/8222",
+          "event_url": "https://api.media.ccc.de/public/events/3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "conference_url": "https://api.media.ccc.de/public/conferences/denog7"
+        }
+      ]
+    },
+    {
+      "guid": "import-bc28bda3e380385a9d",
+      "title": "GPL für Anfänger",
+      "subtitle": null,
+      "slug": "099_GPL_fuer_Anfaenger",
+      "link": "http://www.ccc.de/congress/2004/fahrplan/event/99.en.html",
+      "description": "Es sollen die Hintergründe \"freier\" Software beleuchtet werden. Der Vortrag erläutert rechtliche Grundlagen (Urheberrecht, Lizenzen & Patente) geben und anschliessend anhand der GPL einige Eigenschaften \"freier\" Software aufgezeigt weden.\n",
+      "original_language": "eng",
+      "persons": [],
+      "view_count": 11,
+      "promoted": false,
+      "date": "2004-01-01T01:00:00.000+01:00",
+      "release_date": "2008-01-05T01:00:00.000+01:00",
+      "updated_at": "2019-09-29T01:16:56.809+02:00",
+      "tags": [
+        "21c3",
+        "Community"
+      ],
+      "length": 2839,
+      "duration": 2839,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2004/099 GPL fuer Anfaenger.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2004/099 GPL fuer Anfaenger_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2004/import-bc28bda3e380385a9d-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2004/import-bc28bda3e380385a9d-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/099_GPL_fuer_Anfaenger",
+      "url": "https://api.media.ccc.de/public/events/import-bc28bda3e380385a9d",
+      "conference_title": "21C3: The Usual Suspects",
+      "conference_url": "https://api.media.ccc.de/public/conferences/21c3",
+      "related": [
+        {
+          "event_id": 704,
+          "event_guid": "import-66eca4edef506d610a",
+          "weight": 1
+        },
+        {
+          "event_id": 706,
+          "event_guid": "import-b5dce9131ee2c352f1",
+          "weight": 1
+        },
+        {
+          "event_id": 707,
+          "event_guid": "import-656b0b8a34f30c8add",
+          "weight": 1
+        },
+        {
+          "event_id": 708,
+          "event_guid": "import-1d60732e54a7b8cbdb",
+          "weight": 1
+        },
+        {
+          "event_id": 746,
+          "event_guid": "import-3d2fea9bd42aa8754d",
+          "weight": 1
+        },
+        {
+          "event_id": 772,
+          "event_guid": "import-d6c23abc0101cdf909",
+          "weight": 1
+        },
+        {
+          "event_id": 788,
+          "event_guid": "import-e0385b5ff2224635db",
+          "weight": 1
+        },
+        {
+          "event_id": 790,
+          "event_guid": "import-c429172db8cd508503",
+          "weight": 1
+        },
+        {
+          "event_id": 793,
+          "event_guid": "import-5e16b5a09e0ffdc1da",
+          "weight": 1
+        },
+        {
+          "event_id": 798,
+          "event_guid": "import-1c79c2ce56e02c06d9",
+          "weight": 1
+        },
+        {
+          "event_id": 812,
+          "event_guid": "import-fc17172c131ec48efa",
+          "weight": 1
+        },
+        {
+          "event_id": 814,
+          "event_guid": "import-52afc66c4fe5654a0d",
+          "weight": 1
+        },
+        {
+          "event_id": 817,
+          "event_guid": "import-c865fbf5a8d13de458",
+          "weight": 1
+        },
+        {
+          "event_id": 819,
+          "event_guid": "import-e998285d2df414cb5a",
+          "weight": 1
+        },
+        {
+          "event_id": 834,
+          "event_guid": "import-a5e037ae18a0585a58",
+          "weight": 2
+        },
+        {
+          "event_id": 837,
+          "event_guid": "import-36a3b6a2ff3909dcad",
+          "weight": 2
+        },
+        {
+          "event_id": 848,
+          "event_guid": "import-fc07a90fda73c4c1af",
+          "weight": 1
+        },
+        {
+          "event_id": 851,
+          "event_guid": "import-d5ee3267065710d01e",
+          "weight": 1
+        },
+        {
+          "event_id": 854,
+          "event_guid": "import-61f9360e56315a6d0d",
+          "weight": 2
+        },
+        {
+          "event_id": 859,
+          "event_guid": "import-75dd511530fcb882b6",
+          "weight": 1
+        },
+        {
+          "event_id": 869,
+          "event_guid": "import-76a88a1e7144ed0e8b",
+          "weight": 1
+        },
+        {
+          "event_id": 870,
+          "event_guid": "import-bd0a3920b25e83b5ca",
+          "weight": 1
+        },
+        {
+          "event_id": 879,
+          "event_guid": "import-7d27a5ec4fcd8ee9be",
+          "weight": 1
+        },
+        {
+          "event_id": 1878,
+          "event_guid": "import-159c383d86bea5f232",
+          "weight": 1
+        },
+        {
+          "event_id": 2999,
+          "event_guid": "0cd4467e-31c9-43bf-a315-491dc48c3c6a",
+          "weight": 1
+        },
+        {
+          "event_id": 3610,
+          "event_guid": "56537f49-c8f0-4d73-bdba-d4d8307fc170",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2839,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "099 GPL fuer Anfaenger.mp3",
+          "state": "downloaded",
+          "folder": "audio",
+          "high_quality": true,
+          "width": 496,
+          "height": 368,
+          "updated_at": "2014-05-10T15:26:32.148+02:00",
+          "label": "eng 368p",
+          "size": 21,
+          "recording_url": "https://cdn.media.ccc.de/congress/2004/audio/099 GPL fuer Anfaenger.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/1386",
+          "event_url": "https://api.media.ccc.de/public/events/import-bc28bda3e380385a9d",
+          "conference_url": "https://api.media.ccc.de/public/conferences/21c3"
+        },
+        {
+          "length": 2839,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "099 GPL fuer Anfaenger.mp4",
+          "state": "downloaded",
+          "folder": "video",
+          "high_quality": true,
+          "width": 496,
+          "height": 368,
+          "updated_at": "2016-01-27T11:03:12.713+01:00",
+          "label": "eng 368p",
+          "size": 43,
+          "recording_url": "https://cdn.media.ccc.de/congress/2004/video/099 GPL fuer Anfaenger.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/1385",
+          "event_url": "https://api.media.ccc.de/public/events/import-bc28bda3e380385a9d",
+          "conference_url": "https://api.media.ccc.de/public/conferences/21c3"
+        }
+      ]
+    },
+    {
+      "guid": "b48b2d4e-590f-457f-9725-f6b846d97788",
+      "title": "Return to 6th gen",
+      "subtitle": null,
+      "slug": "basel-4171-return-to-6th-gen",
+      "link": "https://c3voc.de",
+      "description": "Im Laufe der Zeit haben wir im Laufe der Videospielentwicklung Fortschritte wie auch Rückschritte gemacht.\n\nDieser Vortrag erzählt von einer Zeit, wo Unterhaltung durch Videospiele durch Qualität erzielt wurde, welche heute noch eine Daseinsberechtigung erzielt während gewisse Entwicklungen verbraucherunfreundlich sind und nicht konsumiert werden sollten. Teils ist der Vortrag eine nostalgische Rückreise wie auch ein Rant gegen die Zukunft, welche nicht immer goldig erscheint.",
+      "original_language": "deu",
+      "persons": [
+        "SPiNNiX"
+      ],
+      "view_count": 350,
+      "promoted": false,
+      "date": "2022-06-11T19:00:00.000+02:00",
+      "release_date": "2022-07-05T00:00:00.000+02:00",
+      "updated_at": "2026-10-25T16:45:06.878+01:00",
+      "tags": [
+        "import",
+        "4171",
+        "2022"
+      ],
+      "length": 1715,
+      "duration": 1715,
+      "thumb_url": "https://static.media.ccc.de/media/contributors/basel/4171-b48b2d4e-590f-457f-9725-f6b846d97788.jpg",
+      "poster_url": "https://static.media.ccc.de/media/contributors/basel/4171-b48b2d4e-590f-457f-9725-f6b846d97788_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/contributors/basel/4171-b48b2d4e-590f-457f-9725-f6b846d97788.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/contributors/basel/4171-b48b2d4e-590f-457f-9725-f6b846d97788.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/basel-4171-return-to-6th-gen",
+      "url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+      "conference_title": "Chaos Computer Club Basel",
+      "conference_url": "https://api.media.ccc.de/public/conferences/basel",
+      "related": [],
+      "recordings": [
+        {
+          "length": 1715,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-07-05T22:20:23.513+02:00",
+          "label": "deu 1080p",
+          "size": 81,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/h264-hd/import-4171-deu-Return_to_6th_gen_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59983",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        },
+        {
+          "length": 1715,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-07-05T22:23:03.365+02:00",
+          "label": "deu",
+          "size": 17,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/opus/import-4171-deu-Return_to_6th_gen_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/59987",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        },
+        {
+          "length": 1715,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2022-07-05T22:24:03.717+02:00",
+          "label": "deu",
+          "size": 26,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/mp3/import-4171-deu-Return_to_6th_gen_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/59988",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        },
+        {
+          "length": 1715,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-07-05T22:26:56.448+02:00",
+          "label": "deu 576p",
+          "size": 44,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/h264-sd/import-4171-deu-Return_to_6th_gen_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/59989",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        },
+        {
+          "length": 1715,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2022-07-05T23:15:04.949+02:00",
+          "label": "deu 576p",
+          "size": 60,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/webm-sd/import-4171-deu-Return_to_6th_gen_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59992",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        },
+        {
+          "length": 1715,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "import-4171-deu-Return_to_6th_gen_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2022-07-05T23:59:06.978+02:00",
+          "label": "deu 1080p",
+          "size": 124,
+          "recording_url": "https://cdn.media.ccc.de/contributors/basel/webm-hd/import-4171-deu-Return_to_6th_gen_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/59993",
+          "event_url": "https://api.media.ccc.de/public/events/b48b2d4e-590f-457f-9725-f6b846d97788",
+          "conference_url": "https://api.media.ccc.de/public/conferences/basel"
+        }
+      ]
+    },
+    {
+      "guid": "1025116e-3eae-5efb-ae24-8f8946218945",
+      "title": "GPT-3 Powerpoint Karaoke",
+      "subtitle": null,
+      "slug": "emf2022-53-gpt-3-powerpoint-karaoke",
+      "link": "https://c3voc.de",
+      "description": "An audience interactive event; where willing volunteers collide with GPT-3 AI to present an informative, intellectual and light-hearted presentation to a receptive crowd. Unfortunately, they don't get to see the presentation before they talk about it!\n\nPowerpoint Karaoke will feature a selection of AI titled packs for attendees to present with only a moment to see what they’re about to talk about. The presentations will be interesting but we can't promise they'll be informative!\n\nWith the rise of crypto-nonsense, washing machines bricked by ransomware and whatever the metaverse is never has there been a better time for people to take the stage and attempt to convince everyone that they know better than the AI overlord telling them what to talk about.\n\nWinners will be rewarded with a suitably terrible trophy for display in their office cubicle of choice, praised highly for their public speaking skills, and maybe get promotions by listing ‘Ideation and Blue Sky Thinktalking’ on LinkedIn.",
+      "original_language": "eng",
+      "persons": [
+        "Adam Froggatt",
+        "Kate Devlin"
+      ],
+      "view_count": 300,
+      "promoted": false,
+      "date": "2022-06-04T21:10:00.000+02:00",
+      "release_date": "2024-01-07T00:00:00.000+01:00",
+      "updated_at": "2026-11-26T13:30:11.376+01:00",
+      "tags": [
+        "emf2022",
+        "53",
+        "2022"
+      ],
+      "length": 4594,
+      "duration": 4594,
+      "thumb_url": "https://static.media.ccc.de/media/events/emf/2022/53-1025116e-3eae-5efb-ae24-8f8946218945.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/emf/2022/53-1025116e-3eae-5efb-ae24-8f8946218945_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/emf/2022/53-1025116e-3eae-5efb-ae24-8f8946218945.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/emf/2022/53-1025116e-3eae-5efb-ae24-8f8946218945.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/emf2022-53-gpt-3-powerpoint-karaoke",
+      "url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+      "conference_title": "Electromagnetic Field 2022",
+      "conference_url": "https://api.media.ccc.de/public/conferences/emf2022",
+      "related": [],
+      "recordings": [
+        {
+          "length": 4594,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2024-01-07T02:01:56.705+01:00",
+          "label": "eng 1080p",
+          "size": 380,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/h264-hd/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/73794",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        },
+        {
+          "length": 4594,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2024-01-07T07:11:36.740+01:00",
+          "label": "eng 576p",
+          "size": 173,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/webm-sd/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/73871",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        },
+        {
+          "length": 4594,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2024-01-07T09:40:35.820+01:00",
+          "label": "eng",
+          "size": 70,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/mp3/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/73993",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        },
+        {
+          "length": 4594,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2024-01-07T09:41:04.961+01:00",
+          "label": "eng",
+          "size": 46,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/opus/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/73994",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        },
+        {
+          "length": 4594,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2024-01-07T10:32:07.606+01:00",
+          "label": "eng 576p",
+          "size": 146,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/h264-sd/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/74123",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        },
+        {
+          "length": 4594,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "emf2022-53-eng-GPT-3_Powerpoint_Karaoke_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2024-01-08T06:16:52.566+01:00",
+          "label": "eng 1080p",
+          "size": 374,
+          "recording_url": "https://cdn.media.ccc.de/events/emf/2022/webm-hd/emf2022-53-eng-GPT-3_Powerpoint_Karaoke_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/74226",
+          "event_url": "https://api.media.ccc.de/public/events/1025116e-3eae-5efb-ae24-8f8946218945",
+          "conference_url": "https://api.media.ccc.de/public/conferences/emf2022"
+        }
+      ]
+    },
+    {
+      "guid": "2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+      "title": "Very Pwnable Network (VPN)",
+      "subtitle": null,
+      "slug": "rc3-228534-very_pwnable_network_vpn",
+      "link": "https://pretalx.rc3.studio/rc3-channels-2020/talk/TS9AQV/",
+      "description": "Virtual Pwn Networks (VPNs) add a network layer that should provide privacy and security. The privacy of VPNs clearly depends on their endpoint, thus, many companies run their own instances. We demonstrate that VPNs can be insecure nonetheless, as the users connecting to a company's VPN typically requires proprietary client software on their systems. These proprietary clients lack security, as we show based on the Cisco AnyConnect client for Linux and iOS.\n\nThis research starts with a weird series of crashes on Jiska's iPhone. Due to her ongoing paranoia, she decided to use a VPN, and because she had to trust her university's network anyway, she decided to use her university's Cisco VPN service. Obviously, this did not go well, and soon she had crash logs with memory accesses to invalid addresses, because these addresses were representing Strings?! These errors only occurred when she had bad network connectivity and no debugging enabled, so nobody was able to reproduce them. Either way, to start analyzing Cisco AnyConnect security, the more accessible Linux client was the first option. Gerbert did a detailed analysis and documented how this client works, since there was no documentation at all and users basically install a black box on their system. The application is by no means just a VPN client anymore. In addition to VPN connections, the application offers a number of special features like auto updating, file deployment and host assessment. The AnyConnect Linux client is even able to execute arbitrary scripts provided by the server, thus, the user needs to ultimately trust the AnyConnect provider. Even if this trust assumption holds true, the client is so complex that various attack vectors become possible. Gerbert found two vulnerabilities resulting in three attack scenarios. One of the issues was fixed without being assigned a CVE, the other one got CVE-2020-3556. Matthias continued with the iOS client, which is even harder to analyze than the closed-source Linux client. Since many Linux features are not available on iOS and the client has a completely different design, the previously found attacks do not apply. However, he will show the general architecture of this iOS Cisco AnyConnect Network Extension.",
+      "original_language": "eng",
+      "persons": [
+        "jiska",
+        "Gerbert",
+        "Matthias"
+      ],
+      "view_count": 12083,
+      "promoted": false,
+      "date": "2020-12-28T18:00:00.000+01:00",
+      "release_date": "2020-12-28T00:00:00.000+01:00",
+      "updated_at": "2026-11-12T01:45:06.302+01:00",
+      "tags": [
+        "rc3-cwtv",
+        "52",
+        "2020",
+        "CWTV",
+        "Chaos-West"
+      ],
+      "length": 2758,
+      "duration": 2758,
+      "thumb_url": "https://static.media.ccc.de/media/events/rc3/52-2f2853cc-4a62-52e3-b1a6-9fcb414a77ed.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/rc3/52-2f2853cc-4a62-52e3-b1a6-9fcb414a77ed_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/rc3/52-2f2853cc-4a62-52e3-b1a6-9fcb414a77ed.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/rc3/52-2f2853cc-4a62-52e3-b1a6-9fcb414a77ed.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/rc3-228534-very_pwnable_network_vpn",
+      "url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+      "conference_title": "Remote Chaos Experience",
+      "conference_url": "https://api.media.ccc.de/public/conferences/rc3",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2758,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2020-12-28T23:30:13.733+01:00",
+          "label": "eng 1080p",
+          "size": 222,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/h264-hd/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/49225",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": 2758,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2020-12-28T23:52:17.175+01:00",
+          "label": "eng",
+          "size": 32,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/opus/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/49226",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": 2758,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2020-12-28T23:52:44.081+01:00",
+          "label": "eng 576p",
+          "size": 90,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/h264-sd/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/49227",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": 2758,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2020-12-28T23:53:08.220+01:00",
+          "label": "eng",
+          "size": 42,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/mp3/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/49228",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": 2758,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2020-12-29T00:01:41.016+01:00",
+          "label": "eng 576p",
+          "size": 133,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/webm-sd/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/49229",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": 2758,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2020-12-29T00:37:40.873+01:00",
+          "label": "eng 1080p",
+          "size": 434,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/webm-hd/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/49231",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": null,
+          "mime_type": "application/x-subrip",
+          "language": "eng",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN.en.srt",
+          "state": "complete",
+          "folder": "",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2022-03-05T16:35:33.407+01:00",
+          "label": "eng",
+          "size": null,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN.en.srt",
+          "url": "https://api.media.ccc.de/public/recordings/57462",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        },
+        {
+          "length": null,
+          "mime_type": "application/x-subrip",
+          "language": "fin",
+          "filename": "rc3-cwtv-52-eng-Very_Pwnable_Network_VPN.fi.srt",
+          "state": "translated",
+          "folder": "",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2022-03-05T21:37:33.019+01:00",
+          "label": "fin (translated)",
+          "size": null,
+          "recording_url": "https://cdn.media.ccc.de/events/rc3/rc3-cwtv-52-eng-Very_Pwnable_Network_VPN.fi.srt",
+          "url": "https://api.media.ccc.de/public/recordings/57712",
+          "event_url": "https://api.media.ccc.de/public/events/2f2853cc-4a62-52e3-b1a6-9fcb414a77ed",
+          "conference_url": "https://api.media.ccc.de/public/conferences/rc3"
+        }
+      ]
+    },
+    {
+      "guid": "d4595500-e966-4868-a9bf-0bf404a4c1f0",
+      "title": "GPL, MIT, WTFPL – häh?",
+      "subtitle": "Eine Einführung in Freie- und Open-Source-Software-Lizenzen",
+      "slug": "ds20-11324-gpl_mit_wtfpl_hah",
+      "link": "https://datenspuren.de/2020/fahrplan/events/11324.html",
+      "description": "Warum gibt es so viele Software-Lizenzen?  \nWas heißen die ganzen Abkürzungen und sind die Unterschiede so groß?  \nWas ist der Unterschied zwischen Open-Source und freier Software?\n\nDer Vortrag richtet sich in erster Linie an Menschen, die sich für freie Software interessieren und einen Überblick über die rechtlichen Möglichkeiten in der freien Software-Entwicklung bekommen möchten.\n\nBeim Prototype Fund werden jedes Jahr zwei Kohorten betreut, deren gemeinwohlorientierte Software-Projekte unter freien Lizenzen veröffentlicht werden. Viele der Projekte werden von erfahrenen Softwareentwickler:innen umgesetzt, für einige ist es aber auch die erste Erfahrung, Software unter einer freien Lizenz zu schreiben. So kommt die Frage nach der besten Lizenz immer wieder auf. Daraus entstand die Idee, eine allgemeinen Überblick im Rahmen eines Vortrags zu geben.",
+      "original_language": "deu",
+      "persons": [
+        "Thomas Friese"
+      ],
+      "view_count": 289,
+      "promoted": false,
+      "date": "2020-09-20T15:00:00.000+02:00",
+      "release_date": "2020-09-20T00:00:00.000+02:00",
+      "updated_at": "2026-09-20T20:45:15.024+02:00",
+      "tags": [
+        "DS2020",
+        "11324",
+        "2020",
+        "Technik"
+      ],
+      "length": 2055,
+      "duration": 2055,
+      "thumb_url": "https://static.media.ccc.de/media/events/datenspuren/2020/11324-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/datenspuren/2020/11324-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/datenspuren/2020/11324-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/datenspuren/2020/11324-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/ds20-11324-gpl_mit_wtfpl_hah",
+      "url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+      "conference_title": "Datenspuren 2020",
+      "conference_url": "https://api.media.ccc.de/public/conferences/DS2020",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2055,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2020-09-20T17:45:54.405+02:00",
+          "label": "deu 1080p",
+          "size": 92,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/h264-hd/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/48154",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        },
+        {
+          "length": 2055,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2020-09-20T18:46:27.634+02:00",
+          "label": "deu",
+          "size": 31,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/mp3/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/48161",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        },
+        {
+          "length": 2055,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2020-09-20T18:57:49.598+02:00",
+          "label": "deu 576p",
+          "size": 60,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/webm-sd/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/48163",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        },
+        {
+          "length": 2055,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2020-09-20T18:58:46.219+02:00",
+          "label": "deu",
+          "size": 19,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/opus/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/48164",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        },
+        {
+          "length": 2055,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2020-09-20T19:01:29.429+02:00",
+          "label": "deu 576p",
+          "size": 46,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/h264-sd/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/48165",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        },
+        {
+          "length": 2055,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2020-09-20T19:26:25.661+02:00",
+          "label": "deu 1080p",
+          "size": 140,
+          "recording_url": "https://cdn.media.ccc.de/events/datenspuren/2020/webm-hd/DS2020-11324-deu-GPL_MIT_WTFPL_-_haeh_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/48166",
+          "event_url": "https://api.media.ccc.de/public/events/d4595500-e966-4868-a9bf-0bf404a4c1f0",
+          "conference_url": "https://api.media.ccc.de/public/conferences/DS2020"
+        }
+      ]
+    },
+    {
+      "guid": "import-004ae3e6155e123c59",
+      "title": "Enforcing the GNU GPL",
+      "subtitle": null,
+      "slug": "053_Enforcing_the_GNU_GPL",
+      "link": "http://www.ccc.de/congress/2004/fahrplan/event/53.en.html",
+      "description": "Linux is used more and more, especially in the embedded market. Unfortunately, a number of vendors do not comply with the GNU GPL. The author has enforced the GPL numerous times in and out of court, and will talk about his experience.\n",
+      "original_language": "eng",
+      "persons": [],
+      "view_count": 6,
+      "promoted": false,
+      "date": "2004-01-01T01:00:00.000+01:00",
+      "release_date": "2008-01-05T01:00:00.000+01:00",
+      "updated_at": "2019-09-29T01:18:09.550+02:00",
+      "tags": [
+        "21c3",
+        "Society"
+      ],
+      "length": 3618,
+      "duration": 3618,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2004/053 Enforcing the GNU GPL.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2004/053 Enforcing the GNU GPL_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2004/import-004ae3e6155e123c59-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2004/import-004ae3e6155e123c59-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/053_Enforcing_the_GNU_GPL",
+      "url": "https://api.media.ccc.de/public/events/import-004ae3e6155e123c59",
+      "conference_title": "21C3: The Usual Suspects",
+      "conference_url": "https://api.media.ccc.de/public/conferences/21c3",
+      "related": [
+        {
+          "event_id": 710,
+          "event_guid": "import-996ee6767784dc2e88",
+          "weight": 1
+        },
+        {
+          "event_id": 837,
+          "event_guid": "import-36a3b6a2ff3909dcad",
+          "weight": 1
+        },
+        {
+          "event_id": 842,
+          "event_guid": "import-c767cd58e7116fb747",
+          "weight": 1
+        },
+        {
+          "event_id": 843,
+          "event_guid": "import-a6e12dabd1d28df5ea",
+          "weight": 1
+        },
+        {
+          "event_id": 848,
+          "event_guid": "import-fc07a90fda73c4c1af",
+          "weight": 1
+        },
+        {
+          "event_id": 854,
+          "event_guid": "import-61f9360e56315a6d0d",
+          "weight": 1
+        },
+        {
+          "event_id": 866,
+          "event_guid": "import-86823fbaef16d5d5b8",
+          "weight": 1
+        },
+        {
+          "event_id": 869,
+          "event_guid": "import-76a88a1e7144ed0e8b",
+          "weight": 1
+        },
+        {
+          "event_id": 873,
+          "event_guid": "import-5e09c79bf02694e476",
+          "weight": 1
+        },
+        {
+          "event_id": 885,
+          "event_guid": "import-21a7d876450c6cf8e6",
+          "weight": 1
+        },
+        {
+          "event_id": 886,
+          "event_guid": "import-bf3cd69c919622674e",
+          "weight": 1
+        },
+        {
+          "event_id": 893,
+          "event_guid": "import-e848aa3a18f08fcdfa",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 3618,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "053 Enforcing the GNU GPL.mp4",
+          "state": "downloaded",
+          "folder": "video",
+          "high_quality": true,
+          "width": 496,
+          "height": 368,
+          "updated_at": "2016-01-27T11:03:14.746+01:00",
+          "label": "eng 368p",
+          "size": 51,
+          "recording_url": "https://cdn.media.ccc.de/congress/2004/video/053 Enforcing the GNU GPL.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/1501",
+          "event_url": "https://api.media.ccc.de/public/events/import-004ae3e6155e123c59",
+          "conference_url": "https://api.media.ccc.de/public/conferences/21c3"
+        }
+      ]
+    },
+    {
+      "guid": "c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+      "title": "Writing GPU shaders in Rust",
+      "subtitle": null,
+      "slug": "gpn24-432-writing-gpu-shaders-in-rust",
+      "link": "https://cfp.gulas.ch/gpn24/talk/8ZN9MC/",
+      "description": "Rust-GPU compiles (embedded) Rust to GPU shaders. You can then use these shaders in the bevy game engine, your custom wgpu render or whatever else needs shaders. We'll look at how it compares to DSLs for GPU programming, such as glsl, wgsl or burn. And why are we targetting SPIR-V, yet can compile to wgsl and run on the web. And if we really can compile ordinary rust, what could we run on graphics cards?\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/",
+      "original_language": "eng",
+      "persons": [
+        "Firestar99"
+      ],
+      "view_count": 180,
+      "promoted": false,
+      "date": "2026-06-05T18:45:00.000+02:00",
+      "release_date": "2026-06-05T00:00:00.000+02:00",
+      "updated_at": "2026-12-07T20:30:07.584+01:00",
+      "tags": [
+        "8ZN9MC",
+        "2026",
+        "gpn24",
+        "Software and Infrastructure",
+        "ZKM Vortragssaal",
+        "gpn24-eng",
+        "Day 2"
+      ],
+      "length": 2940,
+      "duration": 2940,
+      "thumb_url": "https://static.media.ccc.de/media/events/gpn/gpn24/432-c2f8a7fa-8d01-5436-bb47-f7386aa44913.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/gpn/gpn24/432-c2f8a7fa-8d01-5436-bb47-f7386aa44913_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/gpn/gpn24/432-c2f8a7fa-8d01-5436-bb47-f7386aa44913.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/gpn/gpn24/432-c2f8a7fa-8d01-5436-bb47-f7386aa44913.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/gpn24-432-writing-gpu-shaders-in-rust",
+      "url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+      "conference_title": "Gulaschprogrammiernacht 24",
+      "conference_url": "https://api.media.ccc.de/public/conferences/gpn24",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2940,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2026-06-05T23:31:34.011+02:00",
+          "label": "eng 1080p",
+          "size": 363,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/h264-hd/gpn24-432-eng-Writing_GPU_shaders_in_Rust_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/101086",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2026-06-05T23:31:46.862+02:00",
+          "label": "eng",
+          "size": 45,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/mp3/gpn24-432-eng-Writing_GPU_shaders_in_Rust_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/101087",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2026-06-05T23:31:52.499+02:00",
+          "label": "eng 576p",
+          "size": 119,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/h264-sd/gpn24-432-eng-Writing_GPU_shaders_in_Rust_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/101088",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2026-06-05T23:31:56.333+02:00",
+          "label": "eng",
+          "size": 28,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/opus/gpn24-432-eng-Writing_GPU_shaders_in_Rust_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/101089",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2026-06-06T00:05:21.695+02:00",
+          "label": "eng 576p",
+          "size": 126,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/webm-sd/gpn24-432-eng-Writing_GPU_shaders_in_Rust_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/101092",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2026-06-06T00:27:18.818+02:00",
+          "label": "eng 1080p",
+          "size": 384,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/webm-hd/gpn24-432-eng-Writing_GPU_shaders_in_Rust_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/101095",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        },
+        {
+          "length": 2940,
+          "mime_type": "video/webm;codecs=av01",
+          "language": "eng",
+          "filename": "gpn24-432-eng-Writing_GPU_shaders_in_Rust_av1-hd.webm",
+          "state": "new",
+          "folder": "av1-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2026-06-06T01:31:14.738+02:00",
+          "label": "eng 1080p",
+          "size": 268,
+          "recording_url": "https://cdn.media.ccc.de/events/gpn/gpn24/av1-hd/gpn24-432-eng-Writing_GPU_shaders_in_Rust_av1-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/101100",
+          "event_url": "https://api.media.ccc.de/public/events/c2f8a7fa-8d01-5436-bb47-f7386aa44913",
+          "conference_url": "https://api.media.ccc.de/public/conferences/gpn24"
+        }
+      ]
+    },
+    {
+      "guid": "f731819a-4a55-5290-8af8-65ea91561472",
+      "title": "Lima: Liberating ARM's Mali GPU",
+      "subtitle": null,
+      "slug": "linuxtag12-481-lima_liberating_arm_s_mali_gpu",
+      "link": "https://c3voc.de",
+      "description": "While everything is pretty much said and done on the x86 graphics front, and all the players have taken their respective positions and stick by it (despite ones best efforts), nothing has been done for the ARM world, even with the massive market penetration the linux and ARM combination currently has.  The Mali is ARM's own GPU that is rapidly gaining traction. The most popular high end android smartphone so far is Samsung's Galaxy S2. The Mali-400 present in the Exynos SoC of the Galaxy S2 has been leader of the benchmarks for quite a bit. Besides the exynos, Mali is present in a rapidly growing number of SoCs, including telechips, allwinner, amlogic, realtek, VIA, etc. The OpenGLES2.0 capable (and thus with separate vertex and fragment shaders) Mali is a highly clean design, and, of all the possible ARM GPUs, the perfect candidate for a free software driver.  This talk will explain the rationale behind this project, the methodology used, the current status and the future direction. At the end, the current functionality (which is rapidly growing) will be demoed on both Mali-200 and Mali-400 based hardware.\n\nÜber den Autor Luc Verhaegen:  Luc has been writing graphics drivers since 2003 and has a track-record of doing things that are deemed impossible. He paved the way for algorithmic, bios-free modesetting with his work on VIAs Unichrome, which, apart from having spawned modern modesetting paradigms, also made the first commercial motherboard with full coreboot support possible. At SuSE, together with Egbert Eich and Matthias Hopf, he proved to AMD that a free and maintainable driver could be created for Radeon hardware, despite ATIs best attempts. Later on, he demonstrated the feasibility and flexibility of integrated graphics driver stacks and, as a follow-up, building DRI drivers externally to the still very monolithic Mesa, and even a rudimentary Mesa SDK. He is now happily hacking for Codethink, where doing impossible things is pretty much the hiring prerequisite.",
+      "original_language": "eng",
+      "persons": [
+        "Luc Verhaegen (Codethink.co.uk/X.org)"
+      ],
+      "view_count": 64,
+      "promoted": false,
+      "date": "2012-05-26T00:00:00.000+02:00",
+      "release_date": "2019-01-27T01:00:00.000+01:00",
+      "updated_at": "2026-08-30T21:30:06.593+02:00",
+      "tags": [
+        "linuxtag12",
+        "481"
+      ],
+      "length": 2486,
+      "duration": 2486,
+      "thumb_url": "https://static.media.ccc.de/media/events/linuxtag/2012/481-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/linuxtag/2012/481-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/linuxtag/2012/481-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/linuxtag/2012/481-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/linuxtag12-481-lima_liberating_arm_s_mali_gpu",
+      "url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+      "conference_title": "Linuxtag 2012",
+      "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12",
+      "related": [
+        {
+          "event_id": 1977,
+          "event_guid": "3e784e740c1ac605",
+          "weight": 1
+        },
+        {
+          "event_id": 5721,
+          "event_guid": "2d47325d-cd7b-542e-bf9e-98d333003965",
+          "weight": 1
+        },
+        {
+          "event_id": 6689,
+          "event_guid": "7e315c21-fe30-527b-a7cc-6b1c58dec4dc",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2486,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 480,
+          "height": 360,
+          "updated_at": "2019-01-27T22:58:17.341+01:00",
+          "label": "eng 360p",
+          "size": 70,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/h264-hd/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/33023",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        },
+        {
+          "length": 2486,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2019-01-27T23:27:20.449+01:00",
+          "label": "eng 576p",
+          "size": 89,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/h264-sd/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/33122",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        },
+        {
+          "length": 2486,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 480,
+          "height": 360,
+          "updated_at": "2019-01-27T23:27:35.515+01:00",
+          "label": "eng 360p",
+          "size": 80,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/webm-hd/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/33123",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        },
+        {
+          "length": 2486,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2019-01-27T23:27:51.506+01:00",
+          "label": "eng 576p",
+          "size": 116,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/webm-sd/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/33124",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        },
+        {
+          "length": 2486,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2019-01-27T23:28:08.892+01:00",
+          "label": "eng",
+          "size": 38,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/mp3/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/33125",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        },
+        {
+          "length": 2486,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2019-01-27T23:28:23.808+01:00",
+          "label": "eng",
+          "size": 27,
+          "recording_url": "https://cdn.media.ccc.de/events/linuxtag/2012/opus/linuxtag12-481-eng-Lima_Liberating_ARMs_Mali_GPU_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/33126",
+          "event_url": "https://api.media.ccc.de/public/events/f731819a-4a55-5290-8af8-65ea91561472",
+          "conference_url": "https://api.media.ccc.de/public/conferences/linuxtag12"
+        }
+      ]
+    },
+    {
+      "guid": "26d77197-9aec-5424-ba26-b709ca795d4e",
+      "title": "Fahrzeugortung DB Regio – mehr als GPS",
+      "subtitle": null,
+      "slug": "fossgis2025-57539-fahrzeugortung-db-regio-mehr-als-gps",
+      "link": "https://pretalx.com/fossgis2025/talk/UKULHF/",
+      "description": "Der Praxisvortrag gibt einen Einblick in die Fahrzeugortung von DB Regio und zeigt, welche Open Source-Software in verschiedenen Anwendungsbereichen zum Einsatz kommt.\n\nDie Fahrzeugortung DB Regio (FzO-BO) hat die Aufgabe, Zug- und Fahrzeuginformationen entgegenzunehmen, in Echtzeit zu konsolidieren und an Abnehmer auszuliefern. Verarbeitet werden u. a. GPS-Positionsdaten, bestimmte Ereignisse (z. B. Türöffnung/Boarding, Ankunft und Abfahrt) und die Wagenreihung des Zuges (z. B. für Anzeigen am Bahnsteig). Die Daten werden in ein einheitliches Format konvertiert und nachgelagerten Diensten zur Verfügung gestellt. FzO-BO DB Regio bildet damit eine zentrale Drehscheibe zwischen einer Positionsmeldung aus dem Fahrzeug und den nutzenden Verfahren wie Störfallmanagement, Reisendeninformation (RIS) oder Fahrzeugeinsatzplanung.\n\nDer Vortrag gibt eine kurze Einführung in die Entstehung der Fahrzeugortung bei DB Regio, den aktuellen Stand der Entwicklung und zeigt dann, mit welchen Open Source-Komponenten das System arbeitet. Eingesetzt werden die Komponenten in der Kartenvisualisierung, in der Datenpflege und für verschiedene Algorithmen zur Erzeugung von Geodaten. Auch im Projekt selbst entwickelte GIS-Funktionalität wird erläutert.\n\nDer Vortrag richtet sich vor allem an Anwender, die Geodaten verarbeiten, als auch an Software-Entwickler im Bereich geometrischer Algorithmen. Und natürlich an alle Neugierigen und Bahn-Fans. Die Teilnehmer erhalten durch praxisnahe Beispiele aus einem komplexen und wichtigen System wertvolle Einblicke, die sie direkt in ihren Arbeitsalltag integrieren können.\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "Stefan Kowski"
+      ],
+      "view_count": 440,
+      "promoted": false,
+      "date": "2025-03-27T14:15:00.000+01:00",
+      "release_date": "2025-03-27T00:00:00.000+01:00",
+      "updated_at": "2026-12-08T00:45:11.334+01:00",
+      "tags": [
+        "57539",
+        "2025",
+        "fossgis2025",
+        "Praxisberichte",
+        "HS2 (S10)",
+        "fossgis2025-deu",
+        "Day 2"
+      ],
+      "length": 1513,
+      "duration": 1513,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2025/57539-26d77197-9aec-5424-ba26-b709ca795d4e.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2025/57539-26d77197-9aec-5424-ba26-b709ca795d4e_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2025/57539-26d77197-9aec-5424-ba26-b709ca795d4e.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2025/57539-26d77197-9aec-5424-ba26-b709ca795d4e.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2025-57539-fahrzeugortung-db-regio-mehr-als-gps",
+      "url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+      "conference_title": "FOSSGIS 2025",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025",
+      "related": [],
+      "recordings": [
+        {
+          "length": 1513,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2025-03-27T15:25:11.889+01:00",
+          "label": "deu 1080p",
+          "size": 218,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/h264-hd/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/86476",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        },
+        {
+          "length": 1513,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2025-03-27T15:32:19.553+01:00",
+          "label": "deu 576p",
+          "size": 56,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/h264-sd/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/86484",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        },
+        {
+          "length": 1513,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2025-03-27T15:55:48.305+01:00",
+          "label": "deu 576p",
+          "size": 58,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/webm-sd/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/86489",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        },
+        {
+          "length": 1513,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2025-03-27T16:15:11.457+01:00",
+          "label": "deu 1080p",
+          "size": 164,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/webm-hd/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/86502",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        },
+        {
+          "length": 1513,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2025-03-27T15:30:40.165+01:00",
+          "label": "deu",
+          "size": 14,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/opus/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/86480",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        },
+        {
+          "length": 1513,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2025-03-27T15:30:43.874+01:00",
+          "label": "deu",
+          "size": 23,
+          "recording_url": "https://cdn.media.ccc.de/events/fossgis/2025/mp3/fossgis2025-57539-deu-Fahrzeugortung_DB_Regio_-_mehr_als_GPS_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/86481",
+          "event_url": "https://api.media.ccc.de/public/events/26d77197-9aec-5424-ba26-b709ca795d4e",
+          "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2025"
+        }
+      ]
+    },
+    {
+      "guid": "7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+      "title": "The Occult and the Apple GPU",
+      "subtitle": null,
+      "slug": "xdc2021-13-the_occult_and_the_apple_gpu",
+      "link": "https://c3voc.de",
+      "description": "The Internet has been under a spell over the M1 system-on-chip. Is Apple's GPU architecture magically faster than the rest of the industry? Or is it all smoke and mirrors? Only a reverse-engineering witch can divine that truth. Grab your cape, because we're about to spill the chip's secrets, solve mysteries we were never supposed to know about, and gain a Mesa driver along the way.",
+      "original_language": "eng",
+      "persons": [
+        "Alyssa Rosenzweig"
+      ],
+      "view_count": 494,
+      "promoted": false,
+      "date": "2021-09-15T14:55:00.000+02:00",
+      "release_date": "2021-09-23T00:00:00.000+02:00",
+      "updated_at": "2026-11-10T00:00:05.440+01:00",
+      "tags": [
+        "xdc2021",
+        "13",
+        "2021",
+        "Main Track"
+      ],
+      "length": 2299,
+      "duration": 2299,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/13-7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/13-7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/13-7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/13-7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/xdc2021-13-the_occult_and_the_apple_gpu",
+      "url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+      "conference_title": "X Developers Conference 2021",
+      "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2299,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2021-09-23T12:13:28.404+02:00",
+          "label": "eng 1080p",
+          "size": 133,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/h264-hd/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/55027",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2299,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2021-09-23T12:23:32.588+02:00",
+          "label": "eng",
+          "size": 35,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/mp3/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/55038",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2299,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2021-09-23T12:24:03.865+02:00",
+          "label": "eng",
+          "size": 21,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/opus/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/55039",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2299,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2021-09-23T12:26:05.794+02:00",
+          "label": "eng 576p",
+          "size": 60,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/h264-sd/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/55043",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2299,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2021-09-23T12:47:06.857+02:00",
+          "label": "eng 576p",
+          "size": 83,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/webm-sd/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/55054",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2299,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "xdc2021-13-eng-The_Occult_and_the_Apple_GPU_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2021-09-23T13:33:10.871+02:00",
+          "label": "eng 1080p",
+          "size": 177,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/webm-hd/xdc2021-13-eng-The_Occult_and_the_Apple_GPU_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/55074",
+          "event_url": "https://api.media.ccc.de/public/events/7ecd5d0b-f4c6-5d31-901b-11e5d678bc1a",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        }
+      ]
+    },
+    {
+      "guid": "XGqu620EKR92-WUWMXNRvA",
+      "title": "Why is GPG \"damn near unusable\"?",
+      "subtitle": "An overview of usable security research",
+      "slug": "31c3_-_6021_-_en_-_saal_g_-_201412281130_-_why_is_gpg_damn_near_unusable_-_arne_padmos",
+      "link": "http://events.ccc.de/congress/2014/Fahrplan/events/6021.html",
+      "description": "GPG has been correctly described as \"damn near unusable\". Why is this so? What does research into usable security tell us? This talk covers the history, methods, and findings of the research field, as well as proposed solutions and open questions.",
+      "original_language": "eng",
+      "persons": [
+        "Arne Padmos"
+      ],
+      "view_count": 7934,
+      "promoted": false,
+      "date": "2014-12-28T11:30:00.000+01:00",
+      "release_date": "2014-12-28T01:00:00.000+01:00",
+      "updated_at": "2026-09-14T01:30:09.366+02:00",
+      "tags": [
+        "Science"
+      ],
+      "length": 3600,
+      "duration": 3600,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2014/6021-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2014/6021-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2014/XGqu620EKR92-WUWMXNRvA-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2014/XGqu620EKR92-WUWMXNRvA-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/31c3_-_6021_-_en_-_saal_g_-_201412281130_-_why_is_gpg_damn_near_unusable_-_arne_padmos",
+      "url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+      "conference_title": "31C3: a new dawn",
+      "conference_url": "https://api.media.ccc.de/public/conferences/31c3",
+      "related": [
+        {
+          "event_id": 17,
+          "event_guid": "import-c264bc85b41adf308a",
+          "weight": 2
+        },
+        {
+          "event_id": 1802,
+          "event_guid": "PPVcroSxtnY9RfXjkEmxGA",
+          "weight": 2
+        },
+        {
+          "event_id": 2145,
+          "event_guid": "8c4e647f-813e-41ef-b05b-65469dd841c3",
+          "weight": 3
+        },
+        {
+          "event_id": 2157,
+          "event_guid": "szHEwO2pazLIG7w8wQTa1w",
+          "weight": 4
+        },
+        {
+          "event_id": 2167,
+          "event_guid": "1116a02b-0312-4949-9921-d605148bfccb",
+          "weight": 2
+        },
+        {
+          "event_id": 2175,
+          "event_guid": "MghFmvDBS-J7T2ZOkNXUKA",
+          "weight": 2
+        },
+        {
+          "event_id": 2179,
+          "event_guid": "e8e29f6a-11df-491a-acae-1253879ae8f9",
+          "weight": 2
+        },
+        {
+          "event_id": 2180,
+          "event_guid": "H_jf4nwFLZMEY7zwBlrehA",
+          "weight": 2
+        },
+        {
+          "event_id": 2188,
+          "event_guid": "oBQMMNfX5t-5TBIk3z6pOg",
+          "weight": 2
+        },
+        {
+          "event_id": 2193,
+          "event_guid": "n8k2uElFR872zYbrs7kycQ",
+          "weight": 2
+        },
+        {
+          "event_id": 2201,
+          "event_guid": "xmlu4jFXkob2t8CUHi0Rng",
+          "weight": 3
+        },
+        {
+          "event_id": 2206,
+          "event_guid": "1Xe2U3LqTfMTXAvI6hrgxg",
+          "weight": 4
+        },
+        {
+          "event_id": 2207,
+          "event_guid": "lEFQRUU823FUOPqKG85vWg",
+          "weight": 2
+        },
+        {
+          "event_id": 2208,
+          "event_guid": "T7Ta13fUuQaAbv1JlO4-Qg",
+          "weight": 3
+        },
+        {
+          "event_id": 2212,
+          "event_guid": "4aOXU9cdQYbirV0Q-k5usw",
+          "weight": 2
+        },
+        {
+          "event_id": 2221,
+          "event_guid": "defd3b01-c39d-433f-b3c4-dbea1ea2fe00",
+          "weight": 2
+        },
+        {
+          "event_id": 2222,
+          "event_guid": "Z4htibNZxLewwCmPKSdeqA",
+          "weight": 3
+        },
+        {
+          "event_id": 2225,
+          "event_guid": "_jFN0YWHACogrN4ddVWK0Q",
+          "weight": 2
+        },
+        {
+          "event_id": 2227,
+          "event_guid": "H1GEe9l64eUbo1oZXtLkEg",
+          "weight": 4
+        },
+        {
+          "event_id": 2241,
+          "event_guid": "4f9TGtkPJafH9LU7RqsZnw",
+          "weight": 2
+        },
+        {
+          "event_id": 2270,
+          "event_guid": "hYXcWw5YzxirnRJZDuYiSQ",
+          "weight": 2
+        },
+        {
+          "event_id": 2291,
+          "event_guid": "2f68e356-6c3f-4034-9640-c06d717ed96b",
+          "weight": 3
+        },
+        {
+          "event_id": 2850,
+          "event_guid": "4f1a0717-6931-4580-9e49-5d523be045df",
+          "weight": 2
+        },
+        {
+          "event_id": 2862,
+          "event_guid": "2f4cd1ef-dd90-4145-a734-141e5c081940",
+          "weight": 2
+        },
+        {
+          "event_id": 2902,
+          "event_guid": "930673b3-4f75-40eb-8be5-574469c3920f",
+          "weight": 3
+        },
+        {
+          "event_id": 2904,
+          "event_guid": "8b01d636-d39b-44b8-8d6f-fc03e47eae1b",
+          "weight": 2
+        },
+        {
+          "event_id": 2944,
+          "event_guid": "5fb6f7b5-c237-4b64-b786-85e4c95f13ad",
+          "weight": 2
+        },
+        {
+          "event_id": 2951,
+          "event_guid": "2e3d2878-e8b0-44cd-aea8-baf52be25ecf",
+          "weight": 2
+        },
+        {
+          "event_id": 4606,
+          "event_guid": "5400c892-12e3-4199-b976-a68b0b54c159",
+          "weight": 2
+        },
+        {
+          "event_id": 5920,
+          "event_guid": "14a2abe5-b0cf-5e8b-96af-9184a3b71237",
+          "weight": 2
+        }
+      ],
+      "recordings": [
+        {
+          "length": 3462,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_opus.opus",
+          "state": "downloaded",
+          "folder": "opus",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2014-12-29T16:16:58.574+01:00",
+          "label": "eng",
+          "size": 40,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/opus/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/5236",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3471,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_webm-sd.webm",
+          "state": "downloaded",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-02-03T14:07:11.850+01:00",
+          "label": "eng 576p",
+          "size": 121,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/webm-sd/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/5261",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3471,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_hd.mp4",
+          "state": "downloaded",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2016-02-03T14:07:01.449+01:00",
+          "label": "eng 1080p",
+          "size": 304,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/h264-hd/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/5192",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3471,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_webm-hd.webm",
+          "state": "downloaded",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2016-02-03T21:01:40.765+01:00",
+          "label": "eng 1080p",
+          "size": 265,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/webm-hd/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/5359",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3471,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "31c3-6021-en-Why_is_GPG_damn_near_unusable_hd.mp4",
+          "state": "downloaded",
+          "folder": "h264-hd-web",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2016-01-26T08:07:50.963+01:00",
+          "label": "eng 1080p",
+          "size": 236,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/h264-hd-web/31c3-6021-en-Why_is_GPG_damn_near_unusable_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/5813",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": null,
+          "mime_type": "application/x-subrip",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable.en.srt",
+          "state": "complete",
+          "folder": "",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2021-02-21T17:45:11.826+01:00",
+          "label": "eng",
+          "size": null,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/31c3-6021-en-de-Why_is_GPG_damn_near_unusable.en.srt",
+          "url": "https://api.media.ccc.de/public/recordings/44346",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3462,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_mp3.mp3",
+          "state": "downloaded",
+          "folder": "mp3",
+          "high_quality": true,
+          "width": null,
+          "height": null,
+          "updated_at": "2014-12-29T16:16:30.538+01:00",
+          "label": "eng",
+          "size": 79,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/mp3/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/5235",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        },
+        {
+          "length": 3471,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "31c3-6021-en-de-Why_is_GPG_damn_near_unusable_sd.mp4",
+          "state": "downloaded",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-02-03T14:07:08.500+01:00",
+          "label": "eng 576p",
+          "size": 167,
+          "recording_url": "https://cdn.media.ccc.de/congress/2014/h264-sd/31c3-6021-en-de-Why_is_GPG_damn_near_unusable_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/5237",
+          "event_url": "https://api.media.ccc.de/public/events/XGqu620EKR92-WUWMXNRvA",
+          "conference_url": "https://api.media.ccc.de/public/conferences/31c3"
+        }
+      ]
+    },
+    {
+      "guid": "import-0a4b167b1f0882d707",
+      "title": "Automatic Algorithm Invention with a GPU",
+      "subtitle": "Hell Yeah, it's rocket science",
+      "slug": "28c3-4764-en-automatic_algorithm_invention_with_a_gpu",
+      "link": "http://events.ccc.de/congress/2011/Fahrplan/events/4764.en.html",
+      "description": "You write software. You test software. You know how to tell if the software is working. Automate your software testing sufficiently and you can let the computer do the writing for you! \"Genetic Programming\", especially \"Cartesian Genetic Programming\" (CGP), is a powerful tool for creating software and designing physical objects. See how to do CGP as we invent image filters for the Part Time Scientists' 3D cameras. Danger: Actual code will be shown!\n",
+      "original_language": "eng",
+      "persons": [
+        "Wes Faler"
+      ],
+      "view_count": 191,
+      "promoted": false,
+      "date": "2011-12-27T01:00:00.000+01:00",
+      "release_date": "2012-01-04T01:00:00.000+01:00",
+      "updated_at": "2026-11-09T23:45:07.254+01:00",
+      "tags": [
+        "28c3",
+        "Hacking"
+      ],
+      "length": 3724,
+      "duration": 3724,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2011/28c3-4764-en-automatic_algorithm_invention_with_a_gpu_h264.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2011/28c3-4764-en-automatic_algorithm_invention_with_a_gpu_h264_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2011/import-0a4b167b1f0882d707-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2011/import-0a4b167b1f0882d707-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/28c3-4764-en-automatic_algorithm_invention_with_a_gpu",
+      "url": "https://api.media.ccc.de/public/events/import-0a4b167b1f0882d707",
+      "conference_title": "28C3: behind enemy lines",
+      "conference_url": "https://api.media.ccc.de/public/conferences/28c3",
+      "related": [
+        {
+          "event_id": 934,
+          "event_guid": "import-67d60c82e456bd5ed2",
+          "weight": 1
+        },
+        {
+          "event_id": 1142,
+          "event_guid": "import-811a4a998765dd6d06",
+          "weight": 2
+        },
+        {
+          "event_id": 1443,
+          "event_guid": "import-efd5abc0c512df9166",
+          "weight": 1
+        },
+        {
+          "event_id": 1465,
+          "event_guid": "import-6c057cb9e23a38badd",
+          "weight": 1
+        },
+        {
+          "event_id": 1490,
+          "event_guid": "import-d38b66f7dfefe277e4",
+          "weight": 1
+        },
+        {
+          "event_id": 1494,
+          "event_guid": "import-5e7a01265ce6066f76",
+          "weight": 1
+        },
+        {
+          "event_id": 1519,
+          "event_guid": "import-7c24eae3ff97e72737",
+          "weight": 1
+        },
+        {
+          "event_id": 1526,
+          "event_guid": "import-8f741823f0d689a05e",
+          "weight": 1
+        },
+        {
+          "event_id": 1531,
+          "event_guid": "import-324570bd16ebe02b27",
+          "weight": 1
+        },
+        {
+          "event_id": 1534,
+          "event_guid": "import-5fe6dab8530ac65492",
+          "weight": 1
+        },
+        {
+          "event_id": 1535,
+          "event_guid": "import-e66c577d6e35b88f0c",
+          "weight": 1
+        },
+        {
+          "event_id": 1536,
+          "event_guid": "import-42e5588aaaf6ad5db2",
+          "weight": 1
+        },
+        {
+          "event_id": 1541,
+          "event_guid": "import-8fd39363e733cd1101",
+          "weight": 3
+        },
+        {
+          "event_id": 1544,
+          "event_guid": "import-9d9c56ae1d5816730b",
+          "weight": 1
+        },
+        {
+          "event_id": 1547,
+          "event_guid": "import-6b95a8a622b3d95c87",
+          "weight": 2
+        },
+        {
+          "event_id": 1548,
+          "event_guid": "import-c55c543fed3dbc291f",
+          "weight": 1
+        },
+        {
+          "event_id": 1555,
+          "event_guid": "import-1343b743a0a62d96cf",
+          "weight": 1
+        },
+        {
+          "event_id": 1556,
+          "event_guid": "import-ae0af31316a495be6a",
+          "weight": 1
+        },
+        {
+          "event_id": 1571,
+          "event_guid": "import-d31b8d9b757884b585",
+          "weight": 1
+        },
+        {
+          "event_id": 1579,
+          "event_guid": "import-def6598c84e42db15e",
+          "weight": 3
+        },
+        {
+          "event_id": 1580,
+          "event_guid": "import-7cc65ec6f710a801aa",
+          "weight": 2
+        },
+        {
+          "event_id": 1584,
+          "event_guid": "import-c8bd08c1bba8ba6ff4",
+          "weight": 1
+        },
+        {
+          "event_id": 1585,
+          "event_guid": "import-11953790f175f05f25",
+          "weight": 1
+        },
+        {
+          "event_id": 1599,
+          "event_guid": "import-0263d58196a112ebec",
+          "weight": 1
+        },
+        {
+          "event_id": 1613,
+          "event_guid": "import-4ca4182224f147e99b",
+          "weight": 1
+        },
+        {
+          "event_id": 1619,
+          "event_guid": "import-b0554205945a09137e",
+          "weight": 1
+        },
+        {
+          "event_id": 1620,
+          "event_guid": "import-c42d9394e53b2def7c",
+          "weight": 1
+        },
+        {
+          "event_id": 1627,
+          "event_guid": "import-f578f04a483d452235",
+          "weight": 1
+        },
+        {
+          "event_id": 1639,
+          "event_guid": "import-c1ae7fae8ec6c162b5",
+          "weight": 1
+        },
+        {
+          "event_id": 1683,
+          "event_guid": "import-780e90a537db52bc88",
+          "weight": 1
+        },
+        {
+          "event_id": 1794,
+          "event_guid": "Wb85jYb3IJr8B11bubfibA",
+          "weight": 1
+        },
+        {
+          "event_id": 2140,
+          "event_guid": "fKCiplTF234pJmlsO9BXyw",
+          "weight": 1
+        },
+        {
+          "event_id": 2325,
+          "event_guid": "44a73803-a941-49bd-95b5-3268a1b27b9b",
+          "weight": 1
+        },
+        {
+          "event_id": 2596,
+          "event_guid": "8d33483e-7993-47fa-8561-e8da14e39374",
+          "weight": 1
+        },
+        {
+          "event_id": 2832,
+          "event_guid": "489a414b-2d6b-4f20-8187-813169ca19c9",
+          "weight": 1
+        },
+        {
+          "event_id": 3138,
+          "event_guid": "74759911-47d9-4c60-878e-595cf08dd412",
+          "weight": 1
+        },
+        {
+          "event_id": 3589,
+          "event_guid": "79720795-6ae6-50ef-ab4b-a1ef4472ab1d",
+          "weight": 1
+        },
+        {
+          "event_id": 3590,
+          "event_guid": "8edd7c4d-0b8e-57d9-8e38-df11f1434e22",
+          "weight": 1
+        },
+        {
+          "event_id": 3615,
+          "event_guid": "74783236-46f4-493c-9574-1b27a44847b7",
+          "weight": 1
+        },
+        {
+          "event_id": 3768,
+          "event_guid": "babc1d56-c3b9-4a21-bfae-af4190c05e93",
+          "weight": 1
+        },
+        {
+          "event_id": 3773,
+          "event_guid": "769872ac-3efa-4101-ae95-bdedfc829c49",
+          "weight": 1
+        },
+        {
+          "event_id": 4219,
+          "event_guid": "527ad2fe-4899-11e7-a279-77a36f66fc30",
+          "weight": 1
+        }
+      ],
+      "recordings": [
+        {
+          "length": 3724,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "28c3-4764-en-automatic_algorithm_invention_with_a_gpu.webm",
+          "state": "downloaded",
+          "folder": "webm",
+          "high_quality": true,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-01-27T11:03:47.369+01:00",
+          "label": "eng 576p",
+          "size": 671,
+          "recording_url": "https://cdn.media.ccc.de/congress/2011/webm/28c3-4764-en-automatic_algorithm_invention_with_a_gpu.webm",
+          "url": "https://api.media.ccc.de/public/recordings/2998",
+          "event_url": "https://api.media.ccc.de/public/events/import-0a4b167b1f0882d707",
+          "conference_url": "https://api.media.ccc.de/public/conferences/28c3"
+        },
+        {
+          "length": 3724,
+          "mime_type": "audio/ogg",
+          "language": "eng",
+          "filename": "28c3-4764-en-automatic_algorithm_invention_with_a_gpu.ogg",
+          "state": "downloaded",
+          "folder": "ogg-audio-only",
+          "high_quality": true,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2014-05-31T23:45:43.884+02:00",
+          "label": "eng 576p",
+          "size": 29,
+          "recording_url": "https://cdn.media.ccc.de/congress/2011/ogg-audio-only/28c3-4764-en-automatic_algorithm_invention_with_a_gpu.ogg",
+          "url": "https://api.media.ccc.de/public/recordings/2999",
+          "event_url": "https://api.media.ccc.de/public/events/import-0a4b167b1f0882d707",
+          "conference_url": "https://api.media.ccc.de/public/conferences/28c3"
+        }
+      ]
+    },
+    {
+      "guid": "import-bad5c7ffff3e2cea52",
+      "title": "OnionCat – A Tor-based Anonymous VPN",
+      "subtitle": "Building an anonymous Internet within the Internet",
+      "slug": "25c3-2828-en-onioncat_a_tor-based_anonymous_vpn",
+      "link": "http://events.ccc.de/congress/2008/Fahrplan/events/2828.en.html",
+      "description": "OnionCat manages to build a complete IP transparent VPN based on Tor's hidden services, provides a simple well-known interface and has the potential to create an anonymous global network which could evolve to a feature- and information-rich network like we know the plain Internet today.\n",
+      "original_language": "eng",
+      "persons": [
+        "Daniel Haslinger",
+        "Bernhard Fischer"
+      ],
+      "view_count": 190,
+      "promoted": false,
+      "date": "2008-12-29T01:00:00.000+01:00",
+      "release_date": "2009-01-18T01:00:00.000+01:00",
+      "updated_at": "2026-11-12T19:00:08.902+01:00",
+      "tags": [
+        "25c3",
+        "Hacking"
+      ],
+      "length": 2646,
+      "duration": 2646,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2008/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2008/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2008/import-bad5c7ffff3e2cea52-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2008/import-bad5c7ffff3e2cea52-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn",
+      "url": "https://api.media.ccc.de/public/events/import-bad5c7ffff3e2cea52",
+      "conference_title": "25C3: nothing to hide",
+      "conference_url": "https://api.media.ccc.de/public/conferences/25c3",
+      "related": [
+        {
+          "event_id": 305,
+          "event_guid": "import-bb301389c089779102",
+          "weight": 1
+        },
+        {
+          "event_id": 581,
+          "event_guid": "import-de1b0eff10c8cb5c93",
+          "weight": 2
+        },
+        {
+          "event_id": 754,
+          "event_guid": "import-f4e0b835ae0c12299f",
+          "weight": 1
+        },
+        {
+          "event_id": 794,
+          "event_guid": "import-df3783d5d17fb941e9",
+          "weight": 1
+        },
+        {
+          "event_id": 1054,
+          "event_guid": "import-4be8d960e783fac67d",
+          "weight": 1
+        },
+        {
+          "event_id": 1297,
+          "event_guid": "import-c79f29b863ed441daf",
+          "weight": 2
+        },
+        {
+          "event_id": 1301,
+          "event_guid": "import-eac758740ecd962c0b",
+          "weight": 1
+        },
+        {
+          "event_id": 1350,
+          "event_guid": "import-bbaef39cd440f712fd",
+          "weight": 1
+        },
+        {
+          "event_id": 1425,
+          "event_guid": "import-323048cb5a520dac74",
+          "weight": 2
+        },
+        {
+          "event_id": 1674,
+          "event_guid": "import-0657639f3aaa512fd5",
+          "weight": 1
+        },
+        {
+          "event_id": 2778,
+          "event_guid": "3d7c4272-7e31-11e5-b91e-aaaeb62766e3",
+          "weight": 1
+        },
+        {
+          "event_id": 2938,
+          "event_guid": "03c8501f-d327-4228-a9fe-2635370d25d2",
+          "weight": 1
+        },
+        {
+          "event_id": 3818,
+          "event_guid": "adb3ca92-d333-4a8d-b44a-09b3bbb75656",
+          "weight": 1
+        },
+        {
+          "event_id": 5222,
+          "event_guid": "42464643-3358-2020-2020-202020202020",
+          "weight": 3
+        }
+      ],
+      "recordings": [
+        {
+          "length": 2646,
+          "mime_type": "audio/ogg",
+          "language": "eng",
+          "filename": "25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.ogg",
+          "state": "downloaded",
+          "folder": "audio_only",
+          "high_quality": true,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2014-05-10T15:26:46.070+02:00",
+          "label": "eng 576p",
+          "size": 18,
+          "recording_url": "https://cdn.media.ccc.de/congress/2008/audio_only/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.ogg",
+          "url": "https://api.media.ccc.de/public/recordings/2268",
+          "event_url": "https://api.media.ccc.de/public/events/import-bad5c7ffff3e2cea52",
+          "conference_url": "https://api.media.ccc.de/public/conferences/25c3"
+        },
+        {
+          "length": 2646,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.webm",
+          "state": "downloaded",
+          "folder": "webm",
+          "high_quality": true,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-01-27T11:03:32.660+01:00",
+          "label": "eng 576p",
+          "size": 230,
+          "recording_url": "https://cdn.media.ccc.de/congress/2008/webm/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.webm",
+          "url": "https://api.media.ccc.de/public/recordings/2266",
+          "event_url": "https://api.media.ccc.de/public/events/import-bad5c7ffff3e2cea52",
+          "conference_url": "https://api.media.ccc.de/public/conferences/25c3"
+        },
+        {
+          "length": 2646,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.mp4",
+          "state": "downloaded",
+          "folder": "video_h264_720x576",
+          "high_quality": true,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2016-01-27T11:03:32.631+01:00",
+          "label": "eng 576p",
+          "size": 338,
+          "recording_url": "https://cdn.media.ccc.de/congress/2008/video_h264_720x576/25c3-2828-en-onioncat_a_tor-based_anonymous_vpn.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/2267",
+          "event_url": "https://api.media.ccc.de/public/events/import-bad5c7ffff3e2cea52",
+          "conference_url": "https://api.media.ccc.de/public/conferences/25c3"
+        }
+      ]
+    },
+    {
+      "guid": "42464643-3358-2020-2020-202020202020",
+      "title": "Wireguard - Fast, Modern, Secure VPN Tunnel",
+      "subtitle": null,
+      "slug": "BFFC3X",
+      "link": "https://c3voc.de",
+      "description": "Wireguard ist ein VPN Tunnel basierend auf dem Noise Protokoll. https://www.wireguard.com/\n\nIm Workshop wird Wireguard kurz beschrieben und auf den aktuellen Zustand eingegangen. Um bei der anschließenden Live Demo teil zu nehmen ist ein aktueller Linux Kernel nötig.",
+      "original_language": "deu",
+      "persons": [
+        "lemmi"
+      ],
+      "view_count": 1972,
+      "promoted": false,
+      "date": "2018-03-30T00:00:00.000+02:00",
+      "release_date": "2018-03-30T02:00:00.000+02:00",
+      "updated_at": "2026-11-18T15:45:08.450+01:00",
+      "tags": [
+        "eh18",
+        "66"
+      ],
+      "length": 1660,
+      "duration": 1660,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/eh2018/66-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/eh2018/66-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/eh2018/42464643-3358-2020-2020-202020202020-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/eh2018/42464643-3358-2020-2020-202020202020-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/BFFC3X",
+      "url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+      "conference_title": "Easterhegg 2018",
+      "conference_url": "https://api.media.ccc.de/public/conferences/eh18",
+      "related": [
+        {
+          "event_id": 2773,
+          "event_guid": "3d7c46bd-7e31-11e5-b91e-d5b71048004c",
+          "weight": 9
+        },
+        {
+          "event_id": 4839,
+          "event_guid": "81530917-cfdd-4a08-bf29-9b71fafb1bc1",
+          "weight": 10
+        },
+        {
+          "event_id": 5214,
+          "event_guid": "611faad1-716b-41c9-b9fa-28ab95cda126",
+          "weight": 11
+        },
+        {
+          "event_id": 5217,
+          "event_guid": "42433839-4355-2020-2020-202020202020",
+          "weight": 40
+        },
+        {
+          "event_id": 5218,
+          "event_guid": "51454a55-534a-2020-2020-202020202020",
+          "weight": 24
+        },
+        {
+          "event_id": 5219,
+          "event_guid": "47334342-424d-2020-2020-202020202020",
+          "weight": 10
+        },
+        {
+          "event_id": 5220,
+          "event_guid": "57533942-4659-2020-2020-202020202020",
+          "weight": 98
+        },
+        {
+          "event_id": 5221,
+          "event_guid": "58524548-4a4c-2020-2020-202020202020",
+          "weight": 55
+        },
+        {
+          "event_id": 5223,
+          "event_guid": "4647424c-5553-2020-2020-202020202020",
+          "weight": 125
+        },
+        {
+          "event_id": 5224,
+          "event_guid": "3944414e-3841-2020-2020-202020202020",
+          "weight": 53
+        },
+        {
+          "event_id": 5225,
+          "event_guid": "57423939-4845-2020-2020-202020202020",
+          "weight": 24
+        },
+        {
+          "event_id": 5226,
+          "event_guid": "334d374d-5652-2020-2020-202020202020",
+          "weight": 19
+        },
+        {
+          "event_id": 5227,
+          "event_guid": "544e5950-4642-2020-2020-202020202020",
+          "weight": 29
+        },
+        {
+          "event_id": 5228,
+          "event_guid": "44434a47-4b41-2020-2020-202020202020",
+          "weight": 99
+        },
+        {
+          "event_id": 5229,
+          "event_guid": "53464646-4151-2020-2020-202020202020",
+          "weight": 115
+        },
+        {
+          "event_id": 5230,
+          "event_guid": "444a3850-455a-2020-2020-202020202020",
+          "weight": 24
+        },
+        {
+          "event_id": 5231,
+          "event_guid": "38433858-5443-2020-2020-202020202020",
+          "weight": 78
+        },
+        {
+          "event_id": 5232,
+          "event_guid": "57485454-3356-2020-2020-202020202020",
+          "weight": 16
+        },
+        {
+          "event_id": 5233,
+          "event_guid": "4a433356-4456-2020-2020-202020202020",
+          "weight": 112
+        },
+        {
+          "event_id": 5234,
+          "event_guid": "43435a46-5951-2020-2020-202020202020",
+          "weight": 36
+        },
+        {
+          "event_id": 5235,
+          "event_guid": "52535255-5245-2020-2020-202020202020",
+          "weight": 45
+        },
+        {
+          "event_id": 5238,
+          "event_guid": "48334a59-4e4a-2020-2020-202020202020",
+          "weight": 25
+        },
+        {
+          "event_id": 5239,
+          "event_guid": "524a3859-5641-2020-2020-202020202020",
+          "weight": 18
+        },
+        {
+          "event_id": 5240,
+          "event_guid": "39474e46-4733-2020-2020-202020202020",
+          "weight": 116
+        },
+        {
+          "event_id": 5241,
+          "event_guid": "43335341-4154-2020-2020-202020202020",
+          "weight": 15
+        },
+        {
+          "event_id": 5242,
+          "event_guid": "374a5739-4b48-2020-2020-202020202020",
+          "weight": 13
+        },
+        {
+          "event_id": 5243,
+          "event_guid": "41524d50-3344-2020-2020-202020202020",
+          "weight": 22
+        },
+        {
+          "event_id": 5244,
+          "event_guid": "4a473753-5039-2020-2020-202020202020",
+          "weight": 54
+        },
+        {
+          "event_id": 5245,
+          "event_guid": "56385739-444c-2020-2020-202020202020",
+          "weight": 27
+        },
+        {
+          "event_id": 5246,
+          "event_guid": "33515633-5950-2020-2020-202020202020",
+          "weight": 18
+        },
+        {
+          "event_id": 5247,
+          "event_guid": "48454348-4e44-2020-2020-202020202020",
+          "weight": 24
+        },
+        {
+          "event_id": 5271,
+          "event_guid": "3af88c8a-b051-4691-9c3e-f518f42ca5d3",
+          "weight": 9
+        }
+      ],
+      "recordings": [
+        {
+          "length": 1660,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2018-03-30T21:55:46.932+02:00",
+          "label": "deu 1080p",
+          "size": 160,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/h264-hd/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/24177",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        },
+        {
+          "length": 1648,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2018-03-30T22:02:42.494+02:00",
+          "label": "deu",
+          "size": 13,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/opus/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/24184",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        },
+        {
+          "length": 1648,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2018-03-30T22:03:37.620+02:00",
+          "label": "deu",
+          "size": 25,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/mp3/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/24185",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        },
+        {
+          "length": 1660,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2018-03-30T22:04:08.514+02:00",
+          "label": "deu 576p",
+          "size": 53,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/h264-sd/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/24186",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        },
+        {
+          "length": 1660,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2018-03-30T22:09:38.571+02:00",
+          "label": "deu 576p",
+          "size": 73,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/webm-sd/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/24191",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        },
+        {
+          "length": 1660,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2018-03-30T22:33:12.863+02:00",
+          "label": "deu 1080p",
+          "size": 208,
+          "recording_url": "https://cdn.media.ccc.de/events/eh2018/webm-hd/eh18-66-deu-Wireguard_-_Fast_Modern_Secure_VPN_Tunnel_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/24193",
+          "event_url": "https://api.media.ccc.de/public/events/42464643-3358-2020-2020-202020202020",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh18"
+        }
+      ]
+    },
+    {
+      "guid": "46590360-c43a-4b65-9eab-214b87e3ad58",
+      "title": "VirtIO-GPU is coming to Qubes OS",
+      "subtitle": "",
+      "slug": "qubesos26-110896-virtio-gpu-is-coming-to",
+      "link": "https://pretalx.com/qubes-os-summit-2026/talk/UEB9QQ/",
+      "description": "It's been a long time coming, but we're on track to ship a beta preview of the next-gen desktop integration, with the modern experience provided by the Wayland protocol and —finally— GPU-accelerated rendering through paravirtualization. In this talk, Val will (try to) explain the virtual contraption that makes it possible for guest apps to use the host desktop with near-zero overhead, the challenges of making it all work with Xen, and how to make it reasonably secure.\r\n\r\n",
+      "original_language": "eng",
+      "persons": [
+        "Val Packett"
+      ],
+      "view_count": 789,
+      "promoted": true,
+      "date": "2026-10-31T16:50:00.000+01:00",
+      "release_date": "2026-11-25T00:00:00.000+01:00",
+      "updated_at": "2026-12-10T10:00:10.777+01:00",
+      "tags": [
+        "110896",
+        "2026",
+        "qubesos26",
+        "qubesos26-eng"
+      ],
+      "length": 1892,
+      "duration": 1892,
+      "thumb_url": "https://static.media.ccc.de/media/events/qubesos/qubesos26/110896-46590360-c43a-4b65-9eab-214b87e3ad58.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/qubesos/qubesos26/110896-46590360-c43a-4b65-9eab-214b87e3ad58_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/qubesos/qubesos26/110896-46590360-c43a-4b65-9eab-214b87e3ad58.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/qubesos/qubesos26/110896-46590360-c43a-4b65-9eab-214b87e3ad58.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/qubesos26-110896-virtio-gpu-is-coming-to",
+      "url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+      "conference_title": "Qubes OS Summit 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26",
+      "related": [],
+      "recordings": [
+        {
+          "length": 1892,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2026-11-25T19:35:55.599+01:00",
+          "label": "eng 1080p",
+          "size": 161,
+          "recording_url": "https://cdn.media.ccc.de/events/qubesos/qubesos26/h264-hd/import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/107762",
+          "event_url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+          "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26"
+        },
+        {
+          "length": 1892,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2026-11-25T19:47:06.394+01:00",
+          "label": "eng 576p",
+          "size": 62,
+          "recording_url": "https://cdn.media.ccc.de/events/qubesos/qubesos26/h264-sd/import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/107808",
+          "event_url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+          "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26"
+        },
+        {
+          "length": 1892,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2026-11-25T19:47:01.956+01:00",
+          "label": "eng",
+          "size": 21,
+          "recording_url": "https://cdn.media.ccc.de/events/qubesos/qubesos26/opus/import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/107807",
+          "event_url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+          "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26"
+        },
+        {
+          "length": 1892,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2026-11-25T19:49:02.119+01:00",
+          "label": "eng",
+          "size": 29,
+          "recording_url": "https://cdn.media.ccc.de/events/qubesos/qubesos26/mp3/import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/107809",
+          "event_url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+          "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26"
+        },
+        {
+          "length": 1892,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2026-11-25T20:56:02.957+01:00",
+          "label": "eng 576p",
+          "size": 76,
+          "recording_url": "https://cdn.media.ccc.de/events/qubesos/qubesos26/webm-sd/import-110896-eng-VirtIO-GPU_is_coming_to_Qubes_OS_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/107834",
+          "event_url": "https://api.media.ccc.de/public/events/46590360-c43a-4b65-9eab-214b87e3ad58",
+          "conference_url": "https://api.media.ccc.de/public/conferences/qubesos26"
+        }
+      ]
+    },
+    {
+      "guid": "69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+      "title": "Extract: A PHP Foot-Gun Case Study",
+      "subtitle": null,
+      "slug": "god2025-56486-extract-a-php-foot-gun-cas",
+      "link": "https://c3voc.de",
+      "description": "Do you always read the documentation before using a function in your languages' standard library? This talk explores the attack surface of a special feature in PHP which is easy to misuse with unforseen consequences. The `extract` function allows to replace the value of local variables named after the keys in an array. Calling it with user-controlled input allows the attacker to change arbitrary variables in the program. The documentation warns against the dangers of using it with untrusted data, but our large-scale analysis on 28.325 PHP projects from GitHub shows, that this warning is ignored.\nThe talk walks through the process of identifing `extract`-based vulnerabilities and how they might have ended up the way they are by looking at the surrounding code. After introducing different levels of attacker-control guided by concrete exploits, listeners gain an intuition on what to look out for while reviewing code.\nAttending this talk, the audience will learn:\n\nRich ways users have control over input in PHP.\nHow to exploit insecure calls to `extract` given multiple real-world case-studies from the dataset of open source projects from GitHub.\nTips on how to avoid this and similar threats in new and legacy code.\nPossible changes to PHP itself for risk reduction.\n\nLicensed to the public under https://creativecommons.org/licenses/by-sa/4.0/",
+      "original_language": "eng",
+      "persons": [
+        "Jannik Hartung",
+        "Martin Johns",
+        "Simon Koch"
+      ],
+      "view_count": 205,
+      "promoted": false,
+      "date": "2025-11-26T14:30:00.000+01:00",
+      "release_date": "2025-11-26T00:00:00.000+01:00",
+      "updated_at": "2026-10-15T11:30:06.350+02:00",
+      "tags": [
+        "56486",
+        "2025",
+        "god2025",
+        "Track 1",
+        "god2025-eng",
+        "god2025",
+        "Day 1"
+      ],
+      "length": 1477,
+      "duration": 1477,
+      "thumb_url": "https://static.media.ccc.de/media/events/god/2025/56486-69326d17-20c7-4993-a8e1-3d3fa7c26b1f.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/god/2025/56486-69326d17-20c7-4993-a8e1-3d3fa7c26b1f_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/god/2025/56486-69326d17-20c7-4993-a8e1-3d3fa7c26b1f.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/god/2025/56486-69326d17-20c7-4993-a8e1-3d3fa7c26b1f.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/god2025-56486-extract-a-php-foot-gun-cas",
+      "url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+      "conference_title": "German OWASP Day 2025",
+      "conference_url": "https://api.media.ccc.de/public/conferences/god2025",
+      "related": [],
+      "recordings": [
+        {
+          "length": 1477,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2025-11-26T15:58:35.978+01:00",
+          "label": "eng",
+          "size": 23,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/mp3/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/93585",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        },
+        {
+          "length": 1477,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2025-11-26T16:07:03.637+01:00",
+          "label": "eng 576p",
+          "size": 49,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/webm-sd/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/93589",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        },
+        {
+          "length": 1477,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2025-11-26T15:47:54.268+01:00",
+          "label": "eng 1080p",
+          "size": 118,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/h264-hd/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/93579",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        },
+        {
+          "length": 1477,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2025-11-26T15:58:41.671+01:00",
+          "label": "eng 1080p",
+          "size": 121,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/webm-hd/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/93586",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        },
+        {
+          "length": 1477,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2025-11-26T16:12:46.712+01:00",
+          "label": "eng 576p",
+          "size": 46,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/h264-sd/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/93592",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        },
+        {
+          "length": 1477,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2025-11-26T15:58:32.238+01:00",
+          "label": "eng",
+          "size": 14,
+          "recording_url": "https://cdn.media.ccc.de/events/god/2025/opus/god2025-56486-eng-Extract_A_PHP_Foot-Gun_Case_Study_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/93584",
+          "event_url": "https://api.media.ccc.de/public/events/69326d17-20c7-4993-a8e1-3d3fa7c26b1f",
+          "conference_url": "https://api.media.ccc.de/public/conferences/god2025"
+        }
+      ]
+    },
+    {
+      "guid": "207e7724-8f58-4bfe-97bd-53894d797f37",
+      "title": "Next-Gen Desktops: Ublue-OS immutable desktop",
+      "subtitle": "Booten wir in einen Container",
+      "slug": "froscon2024-3039-next-gen_desktops_ublue-os_immutable_desktop",
+      "link": "https://programm.froscon.org/2024/events/3039.html",
+      "description": "Der Vortrag präsentiert den Immuntable Desktop mit Ublue-OS als wegweisende Entwicklung im Bereich des Desktop-Computings. Ublue-OS bootet direkt in einen OCI-Container, was die Erstellung eines immuntable Desktops vereinfacht und für eine robuste Sicherheit und Stabilität sorgt. Durch die Trennung von Betriebssystem und Anwendungen mittels Technologien wie Flatpak sowie die Integration von Distrobox für die nahtlose Verwaltung von Anwendungen, bietet der Immuntable Desktop eine sichere, stabile und benutzerfreundliche Desktop-Umgebung. Praktische Demonstrationen verdeutlichen die einfache Erstellung und Anpassung des Desktops sowie die Durchführung von Updates und Rollbacks. Der Vortrag zeigt auf, wie Ublue-OS den Brückenschlag zwischen Desktop und Cloud-Technologien vollzieht und somit die Zukunft des Desktop-Computings maßgeblich gestaltet.\n\nDer Immuntable Desktop mit Ublue-OS markiert einen Wendepunkt in der Evolution des Desktop-Computings. In einer Zeit, in der Sicherheit und Stabilität oberste Priorität haben, bietet dieser Ansatz eine revolutionäre Lösung für die Herausforderungen, denen herkömmliche Desktop-Betriebssysteme gegenüberstehen.\n\nUblue-OS bootet direkt in einen OCI-Container, was bedeutet, dass die Erstellung eines immuntable Desktops kein spezielles Know-how erfordert, wie es bei NixOS der Fall ist. Stattdessen können Sie einfach ContainerFiles (Dockerfiles) verwenden, um Ihren individuellen Desktop nach Ihren Bedürfnissen zu erstellen und anzupassen.\n\nIm Rahmen dieses Vortrags erhalten Sie einen umfassenden Einblick in die Vorteile des Immuntable Desktops mit Ublue-OS:\n\n    Sicherheit: Durch die strikte Trennung von Betriebssystem und Anwendungen mittels Technologien wie Flatpak wird der Immuntable Desktop zu einer Festung gegenüber potenziellen Bedrohungen. Malware und unerwünschte Manipulationen haben keine Chance, das System zu kompromittieren.\n\n    Stabilität: Dank des immuntable Ansatzes bleiben Ihre Systeme konsistent und stabil, selbst nach Updates oder Änderungen. Rollbacks ermöglichen es, bei Bedarf schnell zu einer zuverlässigen vorherigen Version zurückzukehren, ohne dass dabei Datenverlust oder Unterbrechungen auftreten.\n\n    Benutzerfreundlichkeit: Die Erstellung und Anpassung eines immuntable Desktops mit Ublue-OS ist dank der Verwendung von ContainerFiles (Dockerfiles) einfach und zugänglich. Dies ermöglicht eine schnelle Bereitstellung und Verwaltung von individuellen Desktop-Konfigurationen, ohne dass spezielles technisches Know-how erforderlich ist. Zusätzlich ermöglicht Distrobox die nahtlose Integration von Anwendungen durch die Nutzung von Containern, was die Bereitstellung und Verwaltung weiter vereinfacht.\n\nIn diesem Vortrag werden auch praktische Demonstrationen durchgeführt, um Ihnen einen realistischen Einblick in die Funktionsweise des Immuntable Desktops mit Ublue-OS zu geben. Sie werden sehen, wie einfach es ist, einen individuellen Desktop zu erstellen, Updates durchzuführen, Rollbacks durchzuführen und Anwendungen sicher und effizient zu nutzen.\n\nDer Immuntable Desktop mit Ublue-OS bietet eine Antwort auf die wachsenden Anforderungen an Sicherheit, Stabilität, Benutzerfreundlichkeit und erleichtert die Verwaltung von Anwendungen durch die Integration von Distrobox.",
+      "original_language": "deu",
+      "persons": [
+        "Christoph Stoettner (stoeps)"
+      ],
+      "view_count": 658,
+      "promoted": false,
+      "date": "2024-08-17T16:30:00.000+02:00",
+      "release_date": "2024-08-17T00:00:00.000+02:00",
+      "updated_at": "2026-11-24T08:45:04.560+01:00",
+      "tags": [
+        "froscon2024",
+        "3039",
+        "2024",
+        "Cloud"
+      ],
+      "length": 3519,
+      "duration": 3519,
+      "thumb_url": "https://static.media.ccc.de/media/events/froscon/2024/3039-207e7724-8f58-4bfe-97bd-53894d797f37.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/froscon/2024/3039-207e7724-8f58-4bfe-97bd-53894d797f37_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/froscon/2024/3039-207e7724-8f58-4bfe-97bd-53894d797f37.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/froscon/2024/3039-207e7724-8f58-4bfe-97bd-53894d797f37.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/froscon2024-3039-next-gen_desktops_ublue-os_immutable_desktop",
+      "url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+      "conference_title": "FrOSCon 2024",
+      "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024",
+      "related": [],
+      "recordings": [
+        {
+          "length": 3519,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2024-08-17T20:22:55.723+02:00",
+          "label": "deu",
+          "size": 31,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/opus/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/78795",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        },
+        {
+          "length": 3519,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2024-08-17T20:38:46.143+02:00",
+          "label": "deu 576p",
+          "size": 141,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/h264-sd/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/78804",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        },
+        {
+          "length": 3519,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2024-08-17T21:28:19.274+02:00",
+          "label": "deu 576p",
+          "size": 133,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/webm-sd/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/78812",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        },
+        {
+          "length": 3519,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2024-08-17T22:09:17.742+02:00",
+          "label": "deu 1080p",
+          "size": 451,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/webm-hd/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/78826",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        },
+        {
+          "length": 3519,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2024-08-17T20:22:23.797+02:00",
+          "label": "deu 1080p",
+          "size": 681,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/h264-hd/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/78793",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        },
+        {
+          "length": 3519,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2024-08-17T20:22:27.452+02:00",
+          "label": "deu",
+          "size": 54,
+          "recording_url": "https://cdn.media.ccc.de/events/froscon/2024/mp3/froscon2024-3039-deu-Next-Gen_Desktops_Ublue-OS_immutable_desktop_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/78794",
+          "event_url": "https://api.media.ccc.de/public/events/207e7724-8f58-4bfe-97bd-53894d797f37",
+          "conference_url": "https://api.media.ccc.de/public/conferences/froscon2024"
+        }
+      ]
+    },
+    {
+      "guid": "091c4fd5-c38d-51a8-a528-352381006cdd",
+      "title": "Rosenpass – Ein VPN zum Schutz vor Quantencomputern",
+      "subtitle": null,
+      "slug": "eh20-4-rosenpass-ein-vpn-zum-schutz-vor-quantencomputern",
+      "link": "https://cfp.eh20.easterhegg.eu/eh20/talk/7HDPSA/",
+      "description": "Post Quantum Crypto für WireGuard VPN\n\nRosenpass ist ein neues FOSS Projekt, in dem wir ein Add-on für WireGuard entwickeln, das Post-Quantum-Sicherheit ermöglicht.\n\nModerne asymmetrische Kryptografie basiert auf mathematischen Problemen, die von heutigen Computern nicht effizient gelöst werden können. Quantencomputer könnten diese Probleme mit Hilfe von Shors Algorithmus lösen, damit werden viele der modernen Kryptosysteme unbrauchbar. Zum Glück hat es aber noch niemand geschafft, einen Quantencomputer zu bauen, der ausreichend mächtig ist, um in der Praxis kryptografische Verfahren brechen zu können.\n\nDennoch ist es wichtig kryptografische Verfahren zu entwickeln, die auch von Quantencomputer nicht angegriffen werden können, um vorbereitet zu sein, sobald Quantencomputer einsatzfähig sind. Insbesondere Angriffen, bei denen verschlüsselte Daten heute gespeichert werden, um sie, sobald das möglich wird, zu entschlüsseln, muss vorgebeugt werden.\n\nKryptograf\\*innen und Ingenieur\\*innen arbeiten also hart daran, unsere Kryptografie abzusichern und Rosenpass ist Teil dieses Prozesses. Wir haben den Stand der Kryptografischen Forschung und der Post-Quanten-Krypto Standardisierungsprozesse auf WireGuard angewendet und eine Methode genutzt um WireGuard absichern zu können ohne die WireGuard Implementierung selbst verändern zu müssen. Das ist wichtig, denn WireGuard läuft im Kernel und genießt viel Vertrauen in der FOSS-Community.\n\nGemeinsam sind WireGuard + Rosenpass so stark wie das stärkste Glied in der kryptografischen Kette.\n\nNeben der Implementierung in Rust setzt Rosenpass auch kryptografische Impulse; wir haben selbst einige Verbesserungen am Protokoll vorgenommen, um die Sicherheit gegen DOS-Angriffe zu verbessern und übertreffen in diesen Bereichen sogar das ursprüngliche WireGuard Protokoll. Wir haben mathematische Sicherheitsanalysen mithilfe von ProVerif angefertigt und sind dabei, einen vollwertigen Sicherheitsbeweis mithilfe des Beweisassistenten CryptoVerif anzufertigen.\n\nIn dem Vortrag stellen wir das Projekt und die Features von Rosenpass vor und geben Einblicke, in den Prozess kryptografische Protokolle zu entwickeln und mathematische Beweise über deren Sicherheit durchzuführen.\n\nEine Einführung in die Quantum-Hardening allgemein findet sich in unserem [DiVOC-19-Vortrag](https://media.ccc.de/v/DiVOC-19-quantum).",
+      "original_language": "deu",
+      "persons": [
+        "ajuvo",
+        "dakoraa"
+      ],
+      "view_count": 671,
+      "promoted": false,
+      "date": "2023-04-09T21:00:00.000+02:00",
+      "release_date": "2023-04-09T00:00:00.000+02:00",
+      "updated_at": "2026-12-10T10:00:10.234+01:00",
+      "tags": [
+        "eh20",
+        "4",
+        "2023"
+      ],
+      "length": 3821,
+      "duration": 3821,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/eh20/4-091c4fd5-c38d-51a8-a528-352381006cdd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/eh20/4-091c4fd5-c38d-51a8-a528-352381006cdd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/eh20/4-091c4fd5-c38d-51a8-a528-352381006cdd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/eh20/4-091c4fd5-c38d-51a8-a528-352381006cdd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/eh20-4-rosenpass-ein-vpn-zum-schutz-vor-quantencomputern",
+      "url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+      "conference_title": "Easterhegg 20 - Back to root",
+      "conference_url": "https://api.media.ccc.de/public/conferences/eh20",
+      "related": [],
+      "recordings": [
+        {
+          "length": 3821,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2023-04-09T23:04:23.077+02:00",
+          "label": "deu 1080p",
+          "size": 623,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/h264-hd/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/66106",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        },
+        {
+          "length": 3821,
+          "mime_type": "audio/mpeg",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2023-04-09T23:06:51.390+02:00",
+          "label": "deu",
+          "size": 58,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/mp3/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/66108",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        },
+        {
+          "length": 3821,
+          "mime_type": "audio/opus",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2023-04-09T23:07:23.292+02:00",
+          "label": "deu",
+          "size": 47,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/opus/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/66109",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        },
+        {
+          "length": 3821,
+          "mime_type": "video/mp4",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2023-04-09T23:12:32.508+02:00",
+          "label": "deu 576p",
+          "size": 166,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/h264-sd/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/66110",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        },
+        {
+          "length": 3821,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2023-04-09T23:31:08.482+02:00",
+          "label": "deu 576p",
+          "size": 187,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/webm-sd/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/66111",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        },
+        {
+          "length": 3821,
+          "mime_type": "video/webm",
+          "language": "deu",
+          "filename": "eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2023-04-10T01:22:15.090+02:00",
+          "label": "deu 1080p",
+          "size": 598,
+          "recording_url": "https://cdn.media.ccc.de/events/eh20/webm-hd/eh20-4-deu-Rosenpass_-_Ein_VPN_zum_Schutz_vor_Quantencomputern_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/66118",
+          "event_url": "https://api.media.ccc.de/public/events/091c4fd5-c38d-51a8-a528-352381006cdd",
+          "conference_url": "https://api.media.ccc.de/public/conferences/eh20"
+        }
+      ]
+    },
+    {
+      "guid": "cf478b49-315a-58c4-ad41-486bf540b946",
+      "title": "SSA-based Register Allocation for GPU Architectures",
+      "subtitle": null,
+      "slug": "xdc2021-19-ssa_based_register_allocation_for_gpu_architectures",
+      "link": "https://c3voc.de",
+      "description": "SSA-based register allocation is a new strategy for register allocation which decouples register allocation from spilling and guarantees predictable register usage. It holds special promise for GPUs due to common architectural features like dynamic register sharing, but there are also challenges in real-world implementations. After first being used in Mesa by the ACO compiler backend for AMD GPUs, it is now also in use by the Freedreno driver for Qualcomm Adreno GPUs. In this talk we will explain the basic concepts, considerations for real-world implementations, and implementation choices made in freedreno and ACO.",
+      "original_language": "eng",
+      "persons": [
+        "Connor Abbott",
+        "Daniel Schürmann"
+      ],
+      "view_count": 88,
+      "promoted": false,
+      "date": "2021-09-15T16:35:00.000+02:00",
+      "release_date": "2021-09-23T00:00:00.000+02:00",
+      "updated_at": "2026-12-03T01:30:05.131+01:00",
+      "tags": [
+        "xdc2021",
+        "19",
+        "2021",
+        "Main Track"
+      ],
+      "length": 2196,
+      "duration": 2196,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/19-cf478b49-315a-58c4-ad41-486bf540b946.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/19-cf478b49-315a-58c4-ad41-486bf540b946_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/19-cf478b49-315a-58c4-ad41-486bf540b946.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/XDevelopersConference/2021/19-cf478b49-315a-58c4-ad41-486bf540b946.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/xdc2021-19-ssa_based_register_allocation_for_gpu_architectures",
+      "url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+      "conference_title": "X Developers Conference 2021",
+      "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021",
+      "related": [],
+      "recordings": [
+        {
+          "length": 2196,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_hd.mp4",
+          "state": "new",
+          "folder": "h264-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2021-09-23T12:16:42.767+02:00",
+          "label": "eng 1080p",
+          "size": 61,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/h264-hd/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_hd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/55028",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2196,
+          "mime_type": "audio/mpeg",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_mp3.mp3",
+          "state": "new",
+          "folder": "mp3",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2021-09-23T12:48:05.198+02:00",
+          "label": "eng",
+          "size": 34,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/mp3/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_mp3.mp3",
+          "url": "https://api.media.ccc.de/public/recordings/55055",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2196,
+          "mime_type": "video/mp4",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_sd.mp4",
+          "state": "new",
+          "folder": "h264-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2021-09-23T12:48:33.913+02:00",
+          "label": "eng 576p",
+          "size": 44,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/h264-sd/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_sd.mp4",
+          "url": "https://api.media.ccc.de/public/recordings/55056",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2196,
+          "mime_type": "audio/opus",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_opus.opus",
+          "state": "new",
+          "folder": "opus",
+          "high_quality": false,
+          "width": 0,
+          "height": 0,
+          "updated_at": "2021-09-23T12:48:53.046+02:00",
+          "label": "eng",
+          "size": 20,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/opus/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_opus.opus",
+          "url": "https://api.media.ccc.de/public/recordings/55057",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2196,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_webm-sd.webm",
+          "state": "new",
+          "folder": "webm-sd",
+          "high_quality": false,
+          "width": 720,
+          "height": 576,
+          "updated_at": "2021-09-23T12:55:05.273+02:00",
+          "label": "eng 576p",
+          "size": 52,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/webm-sd/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_webm-sd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/55061",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        },
+        {
+          "length": 2196,
+          "mime_type": "video/webm",
+          "language": "eng",
+          "filename": "xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_webm-hd.webm",
+          "state": "new",
+          "folder": "webm-hd",
+          "high_quality": true,
+          "width": 1920,
+          "height": 1080,
+          "updated_at": "2021-09-23T13:31:07.404+02:00",
+          "label": "eng 1080p",
+          "size": 93,
+          "recording_url": "https://cdn.media.ccc.de/events/XDevelopersConference/2021/webm-hd/xdc2021-19-eng-SSA-based_Register_Allocation_for_GPU_Architectures_webm-hd.webm",
+          "url": "https://api.media.ccc.de/public/recordings/55073",
+          "event_url": "https://api.media.ccc.de/public/events/cf478b49-315a-58c4-ad41-486bf540b946",
+          "conference_url": "https://api.media.ccc.de/public/conferences/xdc2021"
+        }
+      ]
+    }
+  ]
+}

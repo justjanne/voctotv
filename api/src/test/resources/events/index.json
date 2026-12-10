@@ -1,0 +1,3161 @@
+{
+  "events": [
+    {
+      "guid": "import-2dc695f835ff877849",
+      "title": "Deployment ohne Ziepen",
+      "subtitle": null,
+      "slug": "hs6_-_2013-08-24_15:15_-_deployment_ohne_ziepen_-_sebastian_schulze_-_1266",
+      "link": null,
+      "description": "Trotz push-to-deploy und CI via travis.yaml werden unsere Projekte schnell zu groß für »einfache« Deployment-Lösungen. Sobald die eigene App aus den Heroku-Schuhen wächst, beginnen sich die technischen Schulden zu häufen. Lasst uns versuchen, den Spaß zurück ins Deployment zu bringen. Egal ob ihr Chef, Puppet oder die gute alte Doppelläufige verwendet: Mit wenigen Handgriffen und den richtigen Ruby Werkzeugen könnt ihr euch eine Deployment-Pipeline zurechtbiegen, auf die sogar Fowler stolz wäre.\n",
+      "original_language": "eng",
+      "persons": [
+        "Sebastian Schulze"
+      ],
+      "view_count": 66,
+      "promoted": false,
+      "date": "2013-08-24T02:00:00.000+02:00",
+      "release_date": "2013-09-08T02:00:00.000+02:00",
+      "updated_at": "2025-04-01T16:45:03.894+02:00",
+      "tags": [
+        "froscon2013",
+        "RedFrogConf"
+      ],
+      "length": 2253,
+      "duration": 2253,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/froscon/2013/hs6_-_2013-08-24_15_15_-_deployment_ohne_ziepen_-_sebastian_schulze_-_1266.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/froscon/2013/hs6_-_2013-08-24_15_15_-_deployment_ohne_ziepen_-_sebastian_schulze_-_1266_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/froscon/2013/import-2dc695f835ff877849-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/froscon/2013/import-2dc695f835ff877849-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/hs6_-_2013-08-24_15:15_-_deployment_ohne_ziepen_-_sebastian_schulze_-_1266",
+      "url": "https://api.media.ccc.de/public/events/import-2dc695f835ff877849",
+      "conference_title": "FrOSCon 2013",
+      "conference_url": "https://api.media.ccc.de/public/conferences/froscon2013",
+      "related": [
+        {
+          "event_id": 2931,
+          "event_guid": "5f7d945f-872f-4951-a95d-8b78558159f8",
+          "weight": 1
+        },
+        {
+          "event_id": 4426,
+          "event_guid": "21c4794b-1dbb-4c28-a48a-bdc5d4455cde",
+          "weight": 1
+        },
+        {
+          "event_id": 4431,
+          "event_guid": "50b2cf5f-cc9b-49ef-bc7b-39bb383bf253",
+          "weight": 2
+        },
+        {
+          "event_id": 4461,
+          "event_guid": "489dc194-4c5d-45ee-a062-dd6098255ae0",
+          "weight": 1
+        },
+        {
+          "event_id": 6474,
+          "event_guid": "f58a2b6d-bde0-483b-a8db-043ea9371cb6",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e",
+      "title": "Die \"Freies Lastenrad\"-Bewegung: Sharing, Commons und hyperlokale Marken",
+      "subtitle": null,
+      "slug": "bitsundbaeume-20874-die-freies-lastenrad-bewegung-sharing-commons-und-hyperlokale-marken",
+      "link": "https://fahrplan22.bits-und-baeume.org/bitsundbaeume/talk/E7W7SN/",
+      "description": "Das \"Commons Cargobike\" Netzwerk ist ein Zusammenschluss von über 150 Graswurzelintiativen,die mehr als 450 angebotenen Lastenräder der größte Lastenrad-Sharing Anbieter in Deutschland geworden sind. Wie konnte ein Netzwerk aus unabhängigen Initiativen mithilfe von digitalen Commons sich deartig schnell entwickeln? Welche Rolle spielt dabei die Dezentralisierung und Regionalisierung der Projekte?\n\n\"Commons Cargobike/Freies Lastenrad\" ist ein Netzwerk von über 150 Graswurzelintiativen, die Lastenräder auf Spendenbasis mit ihrer lokalen Gemeinschaft teilen. Die Bewegung wurde 2013 von der gemmeinnützigen Organisation \"wielebenwir\" in Köln ins Leben gerufen und breitete sich von da aus rasant aus.\n\nDie Initiativen teilen nicht Lastenräder und das Ziel, die Verkehrswende voranzubringen, sondern auch eigens entwickelte digitale Werkzeuge und Wissen und Know-How: Das Open-Source Buchungssystem \"CommonsBooking\" dient zur Buchungsabwicklung, das umfangreiches Online-WIKI sammelt alle Informationen zum Start und Betrieb eines Projektes. \n\nDerzeit werden mehr als 500 Lastenräder von Initiativen in Österreich, Deutschland, Ungarn, dem Vereinigten Königreich und Schweden angeboten. In Deutschland sind die meisten Lastenräder, die von der breiten Öffentlichkeit ausgeliehen werden können, freie Lastenräder.\n\nIn unserem Vortrag möchten wir speziell die dezentralisierte Natur der Bewegung beleuchten, die sich in unabhängigen Marken, Buchungsportalen und Organisationsstrukturen wiederspiegelt – wie kann ein Netzwerk aus unabhängigen Initiativen zum größten Sharing-Anbieter von Lastenrädern werden?",
+      "original_language": "deu",
+      "persons": [
+        "Hans Morbach",
+        "Florian Egermann"
+      ],
+      "view_count": 119,
+      "promoted": false,
+      "date": "2022-10-02T15:40:00.000+02:00",
+      "release_date": "2022-10-02T00:00:00.000+02:00",
+      "updated_at": "2026-11-18T16:00:10.382+01:00",
+      "tags": [
+        "bub2022",
+        "20874",
+        "2022",
+        "Digital und Nachhaltig – Transformative Geschäftsmodelle"
+      ],
+      "length": 1529,
+      "duration": 1529,
+      "thumb_url": "https://static.media.ccc.de/media/events/bitsundbaeume/2022/20874-6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/bitsundbaeume/2022/20874-6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/bitsundbaeume/2022/20874-6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/bitsundbaeume/2022/20874-6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/bitsundbaeume-20874-die-freies-lastenrad-bewegung-sharing-commons-und-hyperlokale-marken",
+      "url": "https://api.media.ccc.de/public/events/6d3fa621-d0bc-53ed-b0a6-f80f2e6c303e",
+      "conference_title": "Bits & Bäume 2022",
+      "conference_url": "https://api.media.ccc.de/public/conferences/bub2022",
+      "related": []
+    },
+    {
+      "guid": "c2bb02e5-8199-4158-a68d-bd8c5e7c0f15",
+      "title": "OpenStreetMap in Israel und Palästina – zwei ungleiche Geschichten",
+      "subtitle": null,
+      "slug": "2018-5273-openstreetmap_in_israel_und_palastina_zwei_ungleiche_geschichten",
+      "link": "https://c3voc.de",
+      "description": "Dieser Vortrag präsentiert Forschungen zu OSM in Israel und Palästina. Es zeigt sich, dass OSM in Israel, ähnlich wie in vielen europäischen Ländern, von einer sehr aktiven lokalen community getragen wird. Eine palästinensische OSM-community hat sich jedoch bislang nicht gebildet. In Israel sind die OSM-Daten daher tendenziell auch dichter und reichhaltiger als in Palästina. Neben sozioökonomischen Strukturen scheint hier auch die Agenda von OSM eine Rolle für diese Ungleichheiten zu spielen.\n\nDieser Vortrag berichtet aus einer abgeschlossenen Doktorarbeit zu sozialen Dimensionen von web 2.0-Kartographien am Beispiel von OpenStreetMap in Israel und Palästina. Ausgehend von der Beobachtung, dass Karten und Geodaten in Israel und Palästina äußerst politisiert und umstritten sind, ist die Arbeit der Frage nachgegangen, inwiefern diese Konflikthaftigkeiten für kolloborative online-Kartographien eine Rolle spielen. Durch einen Methodenmix aus qualitativen Interviews und Dokumentenanalysen einerseits und quantitativen Datenbankauswertungen andererseits wurde die Entstehungsgeschichte von OSM in der Region aufgearbeitet. Es zeigt sich, dass OSM in Israel, ähnlich wie in vielen europäischen Ländern, von einer sehr aktiven lokalen community getragen wird. In Palästina jedoch sind die OSM-Daten in erster Linie durch externe Initiativen aus den Bereichen der Entwicklungs- und Katastrophenhilfe entstanden. Eine palästinensische OSM-community hat sich bislang nicht gebildet. In Israel sind die OSM-Daten daher tendenziell auch dichter und reichhaltiger als in Palästina. Auf den ersten Blick scheinen diese Ergebnisse durch sozio-ökonomische Ungleichheiten erklärbar zu sein, wie wir sie aus den digital divide-Debatten kennen. Der Vortrag führt die Abwesenheit einer palästinensischen community jedoch auch auf den Ansatz von OSM zurück, die Dinge so zu kartieren „wie sie in der Realität sind“ Denn dieser scheinbar unpolitische Ansatz, so das Argument, reproduziert zu einem gewissen Grad bestehende Raumordnungen und Herrschaftsverhältnisse.",
+      "original_language": "deu",
+      "persons": [
+        "Christian Bittner"
+      ],
+      "view_count": 161,
+      "promoted": false,
+      "date": "2018-03-23T00:00:00.000+01:00",
+      "release_date": "2018-03-23T01:00:00.000+01:00",
+      "updated_at": "2026-12-05T14:30:06.499+01:00",
+      "tags": [
+        "fossgis18",
+        "5273",
+        "Freie Daten"
+      ],
+      "length": 2039,
+      "duration": 2039,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2018/5273-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2018/5273-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2018/c2bb02e5-8199-4158-a68d-bd8c5e7c0f15-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2018/c2bb02e5-8199-4158-a68d-bd8c5e7c0f15-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/2018-5273-openstreetmap_in_israel_und_palastina_zwei_ungleiche_geschichten",
+      "url": "https://api.media.ccc.de/public/events/c2bb02e5-8199-4158-a68d-bd8c5e7c0f15",
+      "conference_title": "FOSSGIS 2018",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2018",
+      "related": [
+        {
+          "event_id": 5111,
+          "event_guid": "bd72859a-4d37-4aba-a490-e9fa24e6a789",
+          "weight": 5
+        },
+        {
+          "event_id": 5115,
+          "event_guid": "34f98461-b30a-4903-97cb-10208ea98981",
+          "weight": 3
+        },
+        {
+          "event_id": 5152,
+          "event_guid": "e99dfc74-3f09-4272-a6f3-6bc9a041c7c5",
+          "weight": 4
+        },
+        {
+          "event_id": 5160,
+          "event_guid": "3e838ae1-cc4b-4be3-9460-7bb698089b25",
+          "weight": 4
+        },
+        {
+          "event_id": 5168,
+          "event_guid": "df189682-5d65-4326-bfa1-6c016d098a4c",
+          "weight": 5
+        },
+        {
+          "event_id": 5171,
+          "event_guid": "39a8a331-03d7-4727-aa7e-365751f0e0c7",
+          "weight": 6
+        },
+        {
+          "event_id": 5174,
+          "event_guid": "dbbbefff-e3d8-4023-ba6a-ca56b368dd2e",
+          "weight": 2
+        },
+        {
+          "event_id": 5177,
+          "event_guid": "87a16dd2-ee09-4995-9c53-507344be1217",
+          "weight": 10
+        },
+        {
+          "event_id": 5196,
+          "event_guid": "3e0b6a3c-b2fa-4fa4-9bbe-1304808b2591",
+          "weight": 3
+        },
+        {
+          "event_id": 5197,
+          "event_guid": "061fe21f-a1b4-434b-8386-bde835ef2966",
+          "weight": 14
+        },
+        {
+          "event_id": 5202,
+          "event_guid": "ce286b5c-8d2c-42a4-ae1c-2ec7cf7327e3",
+          "weight": 7
+        },
+        {
+          "event_id": 5204,
+          "event_guid": "376ecc3e-3e92-4c5a-a49e-506709d8d915",
+          "weight": 1
+        },
+        {
+          "event_id": 5206,
+          "event_guid": "8e7da51e-a6d2-4814-b546-9d24cb3f52f7",
+          "weight": 4
+        },
+        {
+          "event_id": 5210,
+          "event_guid": "877ed9cc-7968-4d95-ab82-b62c1fc1c9f3",
+          "weight": 7
+        },
+        {
+          "event_id": 5211,
+          "event_guid": "c8810c03-2b4f-4be2-9775-212731960d88",
+          "weight": 5
+        },
+        {
+          "event_id": 5212,
+          "event_guid": "ba5df8c6-414b-44e5-8e29-b9dcd2f39f48",
+          "weight": 3
+        },
+        {
+          "event_id": 5213,
+          "event_guid": "704e73d5-8c26-468e-8734-d84c9a54b7a0",
+          "weight": 5
+        },
+        {
+          "event_id": 5214,
+          "event_guid": "611faad1-716b-41c9-b9fa-28ab95cda126",
+          "weight": 10
+        },
+        {
+          "event_id": 5215,
+          "event_guid": "cf04265c-7732-421f-bec3-08c62cee752d",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "guid": "e5303844-639b-5196-b591-9c4fb47a24a4",
+      "title": "Warum selbst Signal bei Google und Apple anklopft",
+      "subtitle": null,
+      "slug": "clt26-143-warum-selbst-signal-bei-google-und-apple-anklopft",
+      "link": "https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/143",
+      "description": "Ich wollte nur Zulip-Notifications auf dem Handy. Also habe ich angefangen, selbst was zu bauen – und bin in ein Rabbit Hole gefallen.\n\nDieser Vortrag erzählt die Geschichte, wie ich versucht habe, ein Problem zu lösen – und dabei verstanden habe, wie Push-Notifications wirklich funktionieren. Warum mein erster Ansatz nicht skaliert. Warum fast jede App Firebase oder APNs nutzt. Warum selbst Signal bei Google anklopft. Und warum das seit dem Wyden-Brief von 2023 ein dokumentiertes Privacy-Problem ist: »We kill people based on metadata.«\n\nIch zeige, welche Alternativen es mit UnifiedPush und ntfy gibt, wie ich eine Bridge für Zulip gebaut habe, und warum das gleiche Problem auch für Prometheus-Alerts, Grafana-Notifications und CI/CD-Pipelines gilt. Und was das mit digitaler Souveränität zu tun hat.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "deu",
+      "persons": [
+        "Merle Fäller"
+      ],
+      "view_count": 1508,
+      "promoted": false,
+      "date": "2026-03-29T11:00:00.000+02:00",
+      "release_date": "2026-03-29T00:00:00.000+01:00",
+      "updated_at": "2026-12-10T01:15:24.674+01:00",
+      "tags": [
+        "68",
+        "2026",
+        "clt26",
+        "Vortrag",
+        "V7",
+        "clt26-deu",
+        "Day 2"
+      ],
+      "length": 2703,
+      "duration": 2703,
+      "thumb_url": "https://static.media.ccc.de/media/events/clt/2026/68-e5303844-639b-5196-b591-9c4fb47a24a4.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/clt/2026/68-e5303844-639b-5196-b591-9c4fb47a24a4_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/clt/2026/68-e5303844-639b-5196-b591-9c4fb47a24a4.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/clt/2026/68-e5303844-639b-5196-b591-9c4fb47a24a4.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/clt26-143-warum-selbst-signal-bei-google-und-apple-anklopft",
+      "url": "https://api.media.ccc.de/public/events/e5303844-639b-5196-b591-9c4fb47a24a4",
+      "conference_title": "Chemnitzer Linux-Tage 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/clt26",
+      "related": []
+    },
+    {
+      "guid": "dbf88dfa-dfcb-54c5-99c6-00ba50543484",
+      "title": "Handys ohne Big Tech - geht das?",
+      "subtitle": "",
+      "slug": "eh23-handys-ohne-big-tech-geht-das",
+      "link": "https://pretalx.eh23.easterhegg.eu/eh23/talk/QTXWWB/",
+      "description": "Viele Menschen versuchen aktuell Ihre digitale Souveränität zu stärken, doch in einem Bereich scheint das schwerer als in vielen anderen: das Handy Betriebssystem. In diesem Talk schauen wir uns die Alternativen zu Android und iOS an.\r\n\r\nWährend im PC-Markt ein gewisser Aufwärtstrend bei den nicht-Windows/Apple Betriebssystemen erkennbar ist, ist dies auf dem Handymarkt noch ein Nieschenthema - selbst hier im Chaos verwenden einige Menschen, die auf Computern ihre Linux-Distros lieben, weiter Android/iOS.\r\n\r\nDoch auch auf dem Handy gibt es einige interessante Alternativen - mit verschiedenen Stärken und Schwächen. Welche das genau sind und welches OS ich auf meinem Handy benutze zeige ich Euch in diesem Talk. \r\n\r\nKommt mit auf eine Reise durch meine Erfahrungen mit Alternativen wie Ubuntu Touch, /e/ und Graphene. Weiter schauen wir uns an welche Probleme bei der Installation auftreten können und worauf Ihr bei der Hardwareauswahl achten solltet.\r\n\r\nThis work is licensed under CC BY-NC 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "j0nas"
+      ],
+      "view_count": 1578,
+      "promoted": false,
+      "date": "2026-04-04T15:45:00.000+02:00",
+      "release_date": "2026-04-04T00:00:00.000+02:00",
+      "updated_at": "2026-12-09T13:15:14.354+01:00",
+      "tags": [
+        "54",
+        "2026",
+        "eh23",
+        "The Rabbit Hole",
+        "Digitale Unabhängigkeit",
+        "eh23-deu",
+        "Day 2"
+      ],
+      "length": 3575,
+      "duration": 3575,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/eh2026/54-dbf88dfa-dfcb-54c5-99c6-00ba50543484.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/eh2026/54-dbf88dfa-dfcb-54c5-99c6-00ba50543484_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/eh2026/54-dbf88dfa-dfcb-54c5-99c6-00ba50543484.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/eh2026/54-dbf88dfa-dfcb-54c5-99c6-00ba50543484.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/eh23-handys-ohne-big-tech-geht-das",
+      "url": "https://api.media.ccc.de/public/events/dbf88dfa-dfcb-54c5-99c6-00ba50543484",
+      "conference_title": "EasterHegg 2026: The Bunny Is A Lie",
+      "conference_url": "https://api.media.ccc.de/public/conferences/eh23",
+      "related": []
+    },
+    {
+      "guid": "21cedeb7-6474-5080-a59f-8b2761200585",
+      "title": "Developing harmonized CRA standards",
+      "subtitle": null,
+      "slug": "2025-598-developing-harmonized-cra-standards",
+      "link": "https://talks.mrmcd.net/2025/talk/H7LLQF/",
+      "description": "The presentation will give a short introduction to the New Legislative Framework (NLF) and Cyber Resilience Act (CRA) to discuss the current state of development of harmonized European standards at Cen-Cenelec and ETSI. It will also dip into [Cyberstand](https://cyberstand.eu/) and {Stan4CRA](https://www.stan4cra.eu/), which are co-funded by the EU and EFTA to support this effort.\n\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+      "original_language": "eng",
+      "persons": [
+        "fukami"
+      ],
+      "view_count": 139,
+      "promoted": false,
+      "date": "2025-09-13T13:30:00.000+02:00",
+      "release_date": "2025-09-14T00:00:00.000+02:00",
+      "updated_at": "2026-10-13T15:45:11.842+02:00",
+      "tags": [
+        "598",
+        "2025",
+        "mrmcd25",
+        "C120 - Art. 15 DSGVO",
+        "mrmcd25-eng",
+        "Darmstadt",
+        "mrmcd25",
+        "Day 2"
+      ],
+      "length": 2889,
+      "duration": 2889,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/598-21cedeb7-6474-5080-a59f-8b2761200585.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/598-21cedeb7-6474-5080-a59f-8b2761200585_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/598-21cedeb7-6474-5080-a59f-8b2761200585.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/598-21cedeb7-6474-5080-a59f-8b2761200585.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/2025-598-developing-harmonized-cra-standards",
+      "url": "https://api.media.ccc.de/public/events/21cedeb7-6474-5080-a59f-8b2761200585",
+      "conference_title": "MRMCD 2025 - Volle Transparenz",
+      "conference_url": "https://api.media.ccc.de/public/conferences/mrmcd25",
+      "related": []
+    },
+    {
+      "guid": "6512be33-401d-5040-9f0d-bd9f7bdfdee2",
+      "title": "Observability is just Contextualized Monitoring. Change my mind.",
+      "subtitle": null,
+      "slug": "38c3-observability-is-just-contextualized-monitoring-change-my-mind",
+      "link": "https://events.ccc.de/congress/2024/hub/event/observability-is-just-contextualized-monitoring-change-my-mind/",
+      "description": "The infrastructure industry has recently started co-opting a well-established software engineering practice and is doing so badly. Observability is being overhyped as something revolutionary that you can only practice using the latest new shiny tool. Real observability provides insight only when we take the time to understand what we’re monitoring, why it matters to our organization, and how each metric connects to our goals.\n\nThis talk critiques the tool-centric approach that has taken over infrastructure monitoring, encouraging infrastructure teams to step out of their offices, touch grass, and talk with their organizations to answer the essential question: What is it you want monitored anyway and why?\n\nWe’ll explore the power of applying observability as a practice, not just a product, and highlight F/L/OSS tools that offer powerful, adaptable solutions without the hype. \n\nIf you’re tired of replacing one flashy dashboard with the next, or if you’ve ever wondered whether observability is really the game-changer it’s made out to be, this talk is for you. Let’s take a cue from our software engineering friends and approach observability as a collaborative, cross-functional practice that builds on strategy rather than the next tool.\n\nThe term “observability” is everywhere, packaged as the next game-changer for infrastructure. But beneath the hype, it’s little more than contextualized monitoring—and the infrastructure industry has co-opted it badly. This talk takes a critical look at the tool-centric approach to observability that’s dominating the market and offers an alternative: an approach to observability based on strategy, not the latest tool.\nWe’ll explore the origins of observability as a software engineering practice, where things went wrong as it moved into infrastructure, and how tool-driven marketing misses the point. From understanding why we’re monitoring to identifying what actually matters to our organizations, this session challenges infrastructure teams to rethink observability and ask essential questions that can transform monitoring into a true asset.\nFinally, we’ll dig into powerful F/L/OSS tools that already do the job well, without the hype or the hefty price tag, and consider how infrastructure teams can use and contribute to open-source observability practices that support genuine insight. Join me in side-stepping the hype, and discover how real observability could mean thinking like a hacker—using practical, adaptable, and community-driven solutions that prioritize understanding over just another flashy dashboard.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "eng",
+      "persons": [
+        "Obsidian (he/him)"
+      ],
+      "view_count": 1031,
+      "promoted": false,
+      "date": "2024-12-30T14:45:00.000+01:00",
+      "release_date": "2024-12-30T00:00:00.000+01:00",
+      "updated_at": "2026-10-14T14:45:09.146+02:00",
+      "tags": [
+        "38c3",
+        "799",
+        "2024",
+        "Stage HUFF"
+      ],
+      "length": 1950,
+      "duration": 1950,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2024/799-6512be33-401d-5040-9f0d-bd9f7bdfdee2.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2024/799-6512be33-401d-5040-9f0d-bd9f7bdfdee2_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2024/799-6512be33-401d-5040-9f0d-bd9f7bdfdee2.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2024/799-6512be33-401d-5040-9f0d-bd9f7bdfdee2.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/38c3-observability-is-just-contextualized-monitoring-change-my-mind",
+      "url": "https://api.media.ccc.de/public/events/6512be33-401d-5040-9f0d-bd9f7bdfdee2",
+      "conference_title": "38C3: Illegal Instructions",
+      "conference_url": "https://api.media.ccc.de/public/conferences/38c3",
+      "related": []
+    },
+    {
+      "guid": "import-3a4109a3ae368e3b29",
+      "title": "Protesting in the new Millenium",
+      "subtitle": "The Use of Electronic Communications to Protest",
+      "slug": "138_Protesting_in_the_new_Millenium",
+      "link": "http://www.ccc.de/congress/2004/fahrplan/event/138.en.html",
+      "description": "Emmanuel Goldstein describes the changing times in the United States. While hackers were always looked upon with suspicion, they are now seen as a very definite threat on the order of terrorists. Add activism into the mix and there's no end to the potential for trouble.\n",
+      "original_language": "eng",
+      "persons": [
+        "Emmanuel Goldstein"
+      ],
+      "view_count": 2,
+      "promoted": false,
+      "date": "2004-12-29T01:00:00.000+01:00",
+      "release_date": "2008-01-05T01:00:00.000+01:00",
+      "updated_at": "2019-09-29T01:17:56.813+02:00",
+      "tags": [
+        "21c3",
+        "Society"
+      ],
+      "length": 3409,
+      "duration": 3409,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2004/138 Protesting in the new Millenium.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2004/138 Protesting in the new Millenium_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2004/import-3a4109a3ae368e3b29-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2004/import-3a4109a3ae368e3b29-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/138_Protesting_in_the_new_Millenium",
+      "url": "https://api.media.ccc.de/public/events/import-3a4109a3ae368e3b29",
+      "conference_title": "21C3: The Usual Suspects",
+      "conference_url": "https://api.media.ccc.de/public/conferences/21c3",
+      "related": [
+        {
+          "event_id": 824,
+          "event_guid": "import-64c7badad4a7f2761e",
+          "weight": 1
+        },
+        {
+          "event_id": 834,
+          "event_guid": "import-a5e037ae18a0585a58",
+          "weight": 1
+        },
+        {
+          "event_id": 863,
+          "event_guid": "import-5a4a8c1099b9cb88ee",
+          "weight": 1
+        },
+        {
+          "event_id": 1513,
+          "event_guid": "import-2be92c4b683e5c9a1c",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "1fe84c49-49c9-54ec-815b-f95ccefe4234",
+      "title": "Analyzing network reliability up to 800G - Impact of SNR thresholds on BER for Coherent (16QAM) and Non-Coherent (PAM4) high speed transceivers under environmental variations",
+      "subtitle": null,
+      "slug": "denog16-55842-analyzing-network-reliability-up-to-800g-impact-of-snr-thresholds-on-ber-for-coherent-16qam-and-non-coherent-pam4-high-speed-transceivers-under-environmental-variations",
+      "link": "https://pretalx.com/denog16/talk/KBFMT3/",
+      "description": "This presentation investigates the proximity to a low Signal-to-Noise Ratio (SNR) threshold that can still maintain a tolerable Bit Error Rate (BER) in 100G / 400G / 800G network links. Additionally, we account for factors such as temperature and cable length to predict the duration for which a reliable network connection can be sustained between transceivers. The analysis, based on data retrieved using a Flexbox, focuses on comparing the reliability of coherent (16QAM) and non-coherent (PAM4) transceivers, with a detailed discussion on the implications of these technologies on network performance. For a better understanding of the correlation between these factors, Machine Learning techniques were used.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "eng",
+      "persons": [
+        "Dr. Gerhard Stein",
+        "Thomas Weible"
+      ],
+      "view_count": 84,
+      "promoted": false,
+      "date": "2024-11-18T17:30:00.000+01:00",
+      "release_date": "2024-11-19T00:00:00.000+01:00",
+      "updated_at": "2026-12-09T13:15:14.392+01:00",
+      "tags": [
+        "55842",
+        "denog16",
+        "Auditorium",
+        "2024",
+        "Day 1"
+      ],
+      "length": 1813,
+      "duration": 1813,
+      "thumb_url": "https://static.media.ccc.de/media/events/denog/denog16/55842-1fe84c49-49c9-54ec-815b-f95ccefe4234.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/denog/denog16/55842-1fe84c49-49c9-54ec-815b-f95ccefe4234_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/denog/denog16/55842-1fe84c49-49c9-54ec-815b-f95ccefe4234.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/denog/denog16/55842-1fe84c49-49c9-54ec-815b-f95ccefe4234.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/denog16-55842-analyzing-network-reliability-up-to-800g-impact-of-snr-thresholds-on-ber-for-coherent-16qam-and-non-coherent-pam4-high-speed-transceivers-under-environmental-variations",
+      "url": "https://api.media.ccc.de/public/events/1fe84c49-49c9-54ec-815b-f95ccefe4234",
+      "conference_title": "DENOG16",
+      "conference_url": "https://api.media.ccc.de/public/conferences/denog16",
+      "related": []
+    },
+    {
+      "guid": "bf911ac3-8287-58aa-b6b7-8b94c66f91f2",
+      "title": "(Post-)colonial perspectives on international law – Welcome",
+      "subtitle": "",
+      "slug": "kolo-1-post_colonial_perspectives_on_international_law_welcome",
+      "link": "https://c3voc.de",
+      "description": "With the Colonial Repercussions/Koloniales Erbe event series, the Akademie der Künste examines the structures of colonial power relations, which continue to impact on science, art and society today. From January to June 2018, three multi-day symposia will address the blind spots of the colonial legacies during lectures, panels, performances, artistic interventions and workshops.\r\n\r\nOpening\r\n\r\n\r\n\r\n\r\nJohannes Odenthal (Programme Director\r\nAkademie der Künste\r\nGermany)\r\nThomas Krüger (President\r\nFederal Agency for Civic Education\r\nbpb\r\nGermany)\r\nNikita Dhawan (Professor of Political Theory and Gender Studies\r\nUniversität Innsbruck\r\nAustria / India)\r\nWolfgang Kaleck (General Secretary\r\nEuropean Center for Constitutional and Human Rights\r\nECCHR\r\nGermany)",
+      "original_language": "eng",
+      "persons": [
+        "Johannes Odenthal",
+        "Thomas Krüger",
+        "Nikita Dhawan",
+        "Wolfgang Kaleck"
+      ],
+      "view_count": 26,
+      "promoted": false,
+      "date": "2018-01-26T00:00:00.000+01:00",
+      "release_date": "2018-03-18T01:00:00.000+01:00",
+      "updated_at": "2025-08-26T18:30:03.151+02:00",
+      "tags": [
+        "kolo",
+        "1"
+      ],
+      "length": 1801,
+      "duration": 1801,
+      "thumb_url": "https://static.media.ccc.de/media/events/koloniales_erbe/1-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/koloniales_erbe/1-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/koloniales_erbe/bf911ac3-8287-58aa-b6b7-8b94c66f91f2-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/koloniales_erbe/bf911ac3-8287-58aa-b6b7-8b94c66f91f2-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/kolo-1-post_colonial_perspectives_on_international_law_welcome",
+      "url": "https://api.media.ccc.de/public/events/bf911ac3-8287-58aa-b6b7-8b94c66f91f2",
+      "conference_title": "Koloniales Erbe",
+      "conference_url": "https://api.media.ccc.de/public/conferences/kolo",
+      "related": [
+        {
+          "event_id": 22,
+          "event_guid": "import-d9fdeee55d49ce271e",
+          "weight": 1
+        },
+        {
+          "event_id": 26,
+          "event_guid": "import-7546b8f6ee2d14b2e6",
+          "weight": 1
+        },
+        {
+          "event_id": 3042,
+          "event_guid": "6f99831e-89d9-4a9f-ab7e-9712d596227d",
+          "weight": 1
+        },
+        {
+          "event_id": 4127,
+          "event_guid": "5cd06be6-1796-4768-83fe-fbde436724bb",
+          "weight": 1
+        },
+        {
+          "event_id": 4756,
+          "event_guid": "ff07fa0e-c32a-11e7-b8e4-fb6414355a49",
+          "weight": 1
+        },
+        {
+          "event_id": 4763,
+          "event_guid": "2ef3b60f-6e5c-4c23-a145-d263685ec13e",
+          "weight": 1
+        },
+        {
+          "event_id": 4936,
+          "event_guid": "fa2a2506-f54d-4e3f-9fc2-e808d0a580b6",
+          "weight": 1
+        },
+        {
+          "event_id": 5094,
+          "event_guid": "b2cecbd5-68bf-523a-81b2-4c49bdcaccf0",
+          "weight": 1
+        },
+        {
+          "event_id": 5095,
+          "event_guid": "fe2fd1f8-0b82-5eff-b249-a01dbd291eea",
+          "weight": 1
+        },
+        {
+          "event_id": 5099,
+          "event_guid": "2950a688-49e0-5b7f-bcb3-2c8338d20430",
+          "weight": 1
+        },
+        {
+          "event_id": 6460,
+          "event_guid": "a8605e7e-438f-5fb2-9b16-a054469fba8e",
+          "weight": 1
+        },
+        {
+          "event_id": 6486,
+          "event_guid": "7ebee226-66bc-558f-b76f-435a8ce91543",
+          "weight": 1
+        },
+        {
+          "event_id": 7049,
+          "event_guid": "12604a94-71d9-11e9-83b2-273cc25ecd6f",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "84aca65d-603a-4fc1-844e-061cdeb14f71",
+      "title": "shutdown",
+      "subtitle": null,
+      "slug": "froscon2019-2515-shutdown",
+      "link": "https://programm.froscon.de/2019/events/2515.html",
+      "description": null,
+      "original_language": "deu",
+      "persons": [
+        "ScottyTM",
+        "Boernd"
+      ],
+      "view_count": 173,
+      "promoted": false,
+      "date": "2019-08-11T00:00:00.000+02:00",
+      "release_date": "2019-08-11T02:00:00.000+02:00",
+      "updated_at": "2024-08-19T10:15:03.024+02:00",
+      "tags": [
+        "froscon2019",
+        "2515",
+        "other"
+      ],
+      "length": 602,
+      "duration": 602,
+      "thumb_url": "https://static.media.ccc.de/media/events/froscon/2019/2515-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/froscon/2019/2515-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/froscon/2019/2515-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/froscon/2019/2515-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/froscon2019-2515-shutdown",
+      "url": "https://api.media.ccc.de/public/events/84aca65d-603a-4fc1-844e-061cdeb14f71",
+      "conference_title": "FrOSCon 2019",
+      "conference_url": "https://api.media.ccc.de/public/conferences/froscon2019",
+      "related": [
+        {
+          "event_id": 7268,
+          "event_guid": "7007a0ab-a90c-4c5a-8ff2-e9faa6eba646",
+          "weight": 12
+        },
+        {
+          "event_id": 7281,
+          "event_guid": "bb5b04bd-9599-4d93-bd12-c779f381cf5e",
+          "weight": 8
+        },
+        {
+          "event_id": 7287,
+          "event_guid": "0ff8cbfa-b751-4107-beec-33a2678939d8",
+          "weight": 7
+        },
+        {
+          "event_id": 7294,
+          "event_guid": "e442db46-0a05-4439-9bcf-21bca6f714a0",
+          "weight": 8
+        },
+        {
+          "event_id": 7295,
+          "event_guid": "1804f134-5ee8-46ff-8ea0-279350304c2a",
+          "weight": 7
+        },
+        {
+          "event_id": 7301,
+          "event_guid": "6413e0b9-d88c-4a3c-a0a5-d4b3a0224a98",
+          "weight": 2
+        },
+        {
+          "event_id": 7325,
+          "event_guid": "9279d4b2-71f4-4b6a-8b65-d40cdeb75b1a",
+          "weight": 9
+        },
+        {
+          "event_id": 7332,
+          "event_guid": "50ad5991-1b2f-4a92-ba87-dec6456f085a",
+          "weight": 15
+        },
+        {
+          "event_id": 7336,
+          "event_guid": "0ef5f8b9-03f7-484b-9659-f754e8261910",
+          "weight": 8
+        },
+        {
+          "event_id": 7341,
+          "event_guid": "7100ad0c-e4f3-4784-b707-46759cd3cb6a",
+          "weight": 22
+        },
+        {
+          "event_id": 7355,
+          "event_guid": "a160f9d4-663b-4237-b56a-20d065ade180",
+          "weight": 5
+        },
+        {
+          "event_id": 7357,
+          "event_guid": "38775ee6-c151-4cc6-974c-4d121f95b159",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "guid": "7d2e79be-5d42-425b-a335-c41fd18431fb",
+      "title": "rad1o++",
+      "subtitle": "half a year later",
+      "slug": "32c3-7153-rad1o",
+      "link": "https://events.ccc.de/congress/2015/Fahrplan/events/7153.html",
+      "description": "News about the rad1o half a year later – cool stuff that happened, and why you need an SDR.",
+      "original_language": "eng",
+      "persons": [
+        "Sec",
+        "schneider"
+      ],
+      "view_count": 22790,
+      "promoted": false,
+      "date": "2015-12-27T14:00:00.000+01:00",
+      "release_date": "2015-12-27T01:00:00.000+01:00",
+      "updated_at": "2026-12-04T01:15:06.120+01:00",
+      "tags": [
+        "Hardware & Making"
+      ],
+      "length": 3502,
+      "duration": 3502,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2015/7153-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2015/7153-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2015/7d2e79be-5d42-425b-a335-c41fd18431fb-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2015/7d2e79be-5d42-425b-a335-c41fd18431fb-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/32c3-7153-rad1o",
+      "url": "https://api.media.ccc.de/public/events/7d2e79be-5d42-425b-a335-c41fd18431fb",
+      "conference_title": "32C3: gated communities",
+      "conference_url": "https://api.media.ccc.de/public/conferences/32c3",
+      "related": [
+        {
+          "event_id": 2302,
+          "event_guid": "rHjqtfbslD_ucUr8kW5wcQ",
+          "weight": 2
+        },
+        {
+          "event_id": 2326,
+          "event_guid": "870e6541-0633-4a92-a1a6-7f9b5480c838",
+          "weight": 2
+        },
+        {
+          "event_id": 2332,
+          "event_guid": "c8fe75dc-bc24-4bf7-8b6d-a5ac76c48d0e",
+          "weight": 8
+        },
+        {
+          "event_id": 2466,
+          "event_guid": "882370ef-642d-43ba-b91d-22e9e87e9a1f",
+          "weight": 18
+        },
+        {
+          "event_id": 2662,
+          "event_guid": "ce74d9d3-fdfe-4fe6-9b4c-acdebbcbea2e",
+          "weight": 4
+        },
+        {
+          "event_id": 2811,
+          "event_guid": "fa0727ab-81a7-4197-bc7d-0ce5e9dc4526",
+          "weight": 4
+        },
+        {
+          "event_id": 2814,
+          "event_guid": "3cb4101c-2042-4883-b6fb-6591994a70c0",
+          "weight": 8
+        },
+        {
+          "event_id": 2815,
+          "event_guid": "6ef3da22-6e38-4997-b44d-e279907be98d",
+          "weight": 2
+        },
+        {
+          "event_id": 2827,
+          "event_guid": "f79c744f-30d1-4175-a173-2e760049337d",
+          "weight": 2
+        },
+        {
+          "event_id": 2832,
+          "event_guid": "489a414b-2d6b-4f20-8187-813169ca19c9",
+          "weight": 4
+        },
+        {
+          "event_id": 2837,
+          "event_guid": "9f2e9ff0-1555-470b-8743-9f07f54e9097",
+          "weight": 3
+        },
+        {
+          "event_id": 2844,
+          "event_guid": "b753dbd8-32bb-437c-9f15-db0d7ac1811a",
+          "weight": 2
+        },
+        {
+          "event_id": 2869,
+          "event_guid": "e6217eeb-68ef-44b4-8e6e-beebe6a5195c",
+          "weight": 5
+        },
+        {
+          "event_id": 2871,
+          "event_guid": "74515f8e-a752-4cbb-b407-3a70fca5b0b3",
+          "weight": 2
+        },
+        {
+          "event_id": 2902,
+          "event_guid": "930673b3-4f75-40eb-8be5-574469c3920f",
+          "weight": 3
+        },
+        {
+          "event_id": 2907,
+          "event_guid": "3b16ddc9-499b-44b1-9084-b3e328daea30",
+          "weight": 4
+        },
+        {
+          "event_id": 2944,
+          "event_guid": "5fb6f7b5-c237-4b64-b786-85e4c95f13ad",
+          "weight": 4
+        },
+        {
+          "event_id": 2946,
+          "event_guid": "45a2ba85-564b-4d94-9bef-db32b59d7602",
+          "weight": 3
+        },
+        {
+          "event_id": 3601,
+          "event_guid": "5a517be2-220b-4eb6-88c3-e7ef08c98ace",
+          "weight": 3
+        },
+        {
+          "event_id": 3640,
+          "event_guid": "700a07e7-a9c4-437b-a4c5-4491b23a9b4a",
+          "weight": 4
+        },
+        {
+          "event_id": 3662,
+          "event_guid": "8c32309e-7136-4899-8ee4-1558e63ad137",
+          "weight": 3
+        },
+        {
+          "event_id": 3678,
+          "event_guid": "47eedd9d-adf7-40d6-80fa-40f560fd3794",
+          "weight": 2
+        },
+        {
+          "event_id": 3761,
+          "event_guid": "b598ebbf-0fc6-4127-bb9d-20ae18f1171d",
+          "weight": 2
+        },
+        {
+          "event_id": 3814,
+          "event_guid": "60b4de59-a9e2-4999-a3a8-3c3a8422adf6",
+          "weight": 3
+        },
+        {
+          "event_id": 4545,
+          "event_guid": "33434748-4148-2020-2020-202020202020",
+          "weight": 3
+        },
+        {
+          "event_id": 4870,
+          "event_guid": "2cb8f405-10be-40f5-ae95-579f024a0c84",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "guid": "80b96d2c-5d1f-5ae9-abc5-0e7ed7281462",
+      "title": "Walt Disney World: This was supposed to be the future",
+      "subtitle": null,
+      "slug": "emf2014-50-walt-disney-world-this-was-supposed-to-be-the-future",
+      "link": "https://c3voc.de",
+      "description": "A short talk on the legislative history of Disney World. It's not *quite* as boring as it sounds.",
+      "original_language": "eng",
+      "persons": [
+        "Dan W"
+      ],
+      "view_count": 7,
+      "promoted": false,
+      "date": "2014-08-30T14:00:00.000+02:00",
+      "release_date": "2024-08-27T00:00:00.000+02:00",
+      "updated_at": "2025-12-15T13:45:08.666+01:00",
+      "tags": [
+        "emf2014",
+        "50",
+        "2014"
+      ],
+      "length": 481,
+      "duration": 481,
+      "thumb_url": "https://static.media.ccc.de/media/events/emf/2014/50-80b96d2c-5d1f-5ae9-abc5-0e7ed7281462.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/emf/2014/50-80b96d2c-5d1f-5ae9-abc5-0e7ed7281462_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/emf/2014/50-80b96d2c-5d1f-5ae9-abc5-0e7ed7281462.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/emf/2014/50-80b96d2c-5d1f-5ae9-abc5-0e7ed7281462.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/emf2014-50-walt-disney-world-this-was-supposed-to-be-the-future",
+      "url": "https://api.media.ccc.de/public/events/80b96d2c-5d1f-5ae9-abc5-0e7ed7281462",
+      "conference_title": "Electromagnetic Field 2014",
+      "conference_url": "https://api.media.ccc.de/public/conferences/emf2014",
+      "related": []
+    },
+    {
+      "guid": "0e811fad-2b34-56d6-8550-5299d37cd596",
+      "title": "Das StadtWiki TÜpedia – ein digitaler Wissensbaum wächst, verwurzelt sich und kann viel Lokales verbinden",
+      "subtitle": null,
+      "slug": "tdf4-9-das-stadtwiki-tpedia-ein-digitaler-wissensbaum-wchst-verwurzelt-sich-und-kann-viel-lokales-verbinden",
+      "link": "https://cfp.cttue.de/tdf4/talk/7C7RAF/",
+      "description": "Ein Stadtwiki bietet einen digitalen Raum für alles, was einen Bezug zu der Stadt und ihren Räumen hat, sich niederzuschlagen und in ein Wissensnetz (oder Gespinst, ähnlich einer Zuckerwatte oder der Darstellung eines Gehirns mit seinen Neuronen, Snyapsen und nervenverbindungen) eingebunden zu sein. Grundlage ist das Leben vor Ort - \nAngebote, \"Was  hier ist\" (im Falle einer Straße also Läden, Einrichtungen, Bäume, etc), Ereignisse, Akteure (Menschen, Vereine, Initiativen etc.), Feste mit all seinen Ausprägungen und seine Einbettung in die Kategorien von Raum (Straßen, Plätze, Geäude, Berge, Flüsse, Seen etc.) und Zeit (Jahrestage, Jahre, konkretes Datum, aber auch Epoche, Jahrzehnt) und seine Verbindung zu den anderen Lebenserscheinungen. Ähnlich wie Wikipedia ist das eine Langfristprojekt, lebt vom Mitmachen, erlebt Konflikte, aber auch viel Zuspruch, und bietet - anders und zusätzlich zum Belege-orientierten Wissenspool die Möglichkeit der Augenzeugenschaft, also als jemand der sagt: ich war dabei, ich  muss nicht warten, bis jemand mit Professorentitel (aka ein Wissens-Hierarchie-Gatekeeper) etwas darüber schreibt, um das ergänzen zu dürfen.\n\nein StadtWiki hat etwas von einer Pflanze, am besten, man gießt es regelmäßig (...mit Beiträgen), schaut regelmäßig, am besten täglich rein in die \"Letzte Änderungen\"-Seite - da sieht man die \"Lebendigkeit\" des Wikis... und wenn man Glück hat, entwickelt sich nach und nach ein lokaler \"Baum des Wissens\" mit Stamm (Straßen, Plätze, Berge, Flüsse, Seen, Parks, öffentliche Gebäude etc.), Wurzeln (Jahreszahlen, ehemalige Ereignisse, Firmen, Gastronomie etc), Ästen (Kategorien: Leute, Stadtteile, Läden, Ereignisse, Märkte etc), Blättern (Individuen, einzelne Leute, Läden etc) und Blüten (Ereignisse, Konzerte, Stimmen zu etwas, Farbe, Bilder etc). Danke für 18 Jahre Tüpedia\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "Fabian Betz"
+      ],
+      "view_count": 105,
+      "promoted": false,
+      "date": "2025-07-27T11:00:00.000+02:00",
+      "release_date": "2025-08-23T00:00:00.000+02:00",
+      "updated_at": "2026-11-30T18:00:06.990+01:00",
+      "tags": [
+        "9",
+        "2025",
+        "tdf2025",
+        "Ethik, Politik und Gesellschaft",
+        "Bühne 2 (6. OG)",
+        "tdf2025-deu",
+        "Day 2"
+      ],
+      "length": 2995,
+      "duration": 2995,
+      "thumb_url": "https://static.media.ccc.de/media/events/tdf/2025/9-0e811fad-2b34-56d6-8550-5299d37cd596.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/tdf/2025/9-0e811fad-2b34-56d6-8550-5299d37cd596_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/tdf/2025/9-0e811fad-2b34-56d6-8550-5299d37cd596.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/tdf/2025/9-0e811fad-2b34-56d6-8550-5299d37cd596.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/tdf4-9-das-stadtwiki-tpedia-ein-digitaler-wissensbaum-wchst-verwurzelt-sich-und-kann-viel-lokales-verbinden",
+      "url": "https://api.media.ccc.de/public/events/0e811fad-2b34-56d6-8550-5299d37cd596",
+      "conference_title": "4. Tübinger Tage der digitalen Freiheit",
+      "conference_url": "https://api.media.ccc.de/public/conferences/tdf2025",
+      "related": []
+    },
+    {
+      "guid": "5aaab022-3cb6-5d1a-9326-eec204bbb8f1",
+      "title": "1965 + 60 Years of Algorithmic Art with Computers",
+      "subtitle": null,
+      "slug": "39c3-1965-60-years-of-algorithmic-art-with-computers",
+      "link": "https://events.ccc.de/congress/2025/hub/event/detail/1965-60-years-of-algorithmic-art-with-computers",
+      "description": "What power structures are inherent to the field of computer-generated art? In the year 1965, so 60 years ago, the first three exhibitions of art created with the help of computers took place - in part independently of each other. We want to present the interesting aspects of developments since then and discuss them with Frieder Nake, one of the people who exhibited in those very beginnings and followed those developments with a critical attitude.\n\nWe want to look at the complex topic of art created with computers, beginning with some careful and barely noticed first experiments and emerging into an ever more diverse and creative field, from different angles. In particular, we want to focus on the dynamics of power and how these developments were influenced by their context - from social movements to political pressure.\n\nWe want to start with explaining how the initial developments, both from an artistic - concrete art - and technological - the evolution of computers and the creation of the drawing machine Zuse Z64 in Germany and film techniques in the US, respectively - took place. We will do so in the context of the first three exhibitions that all took place in the year 1965. Their artworks were created by Georg Nees in Stuttgart, A. Michael Noll with Béla Julesz in New York and Frieder Nake with Georg Nees, again in Stuttgart.\n\nIn the following, we will try to give an outline of further developments. We provide examples how hierachies in art and science have developed and played a role in different events. In the domain of computer-generated art, similar to other art, there are two large influences hidden for the typical recipent of this art - galleries and critics. We will discuss this exemplary with early exhibitions of Frieder Nake being described by the FAZ and later on, how the east-west conflict has influenced the art and its exhibitions. Among other issues, we discuss patriarchal structures, the commercial side of art, how old tech is sold as revolutionary and how progress is still as connected with threatening feelings as in the early years.\n\nLooking back at the beginnings, it is interesting to observe how artists - also with an artistic, rather than technical background - worked with the limitations and overcame them. Fortunately, the technological entry barrier to create algorithmic art yourself has drastically decreased over time and we want to encourage you to experiment yourself!\n\nFrieder Nake is creating algorithmic drawings and doing visual research since 1964. In 1971, he published the influential essay \"there should be no computer art\" and he has been teaching computer graphics at the University of Bremen for decades. Enna Gerhard is pursuing a PhD in theory of computer science and creates algorithmic drawings in the meantime.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "eng",
+      "persons": [
+        "Enna Gerhard",
+        "Frieder Nake"
+      ],
+      "view_count": 2895,
+      "promoted": false,
+      "date": "2025-12-27T19:15:00.000+01:00",
+      "release_date": "2025-12-30T00:00:00.000+01:00",
+      "updated_at": "2026-12-08T22:30:12.732+01:00",
+      "tags": [
+        "1931",
+        "2025",
+        "39c3",
+        "Art & Beauty",
+        "Zero",
+        "39c3-eng",
+        "39c3-deu",
+        "Day 1"
+      ],
+      "length": 3039,
+      "duration": 3039,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2025/1931-5aaab022-3cb6-5d1a-9326-eec204bbb8f1.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2025/1931-5aaab022-3cb6-5d1a-9326-eec204bbb8f1_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2025/1931-5aaab022-3cb6-5d1a-9326-eec204bbb8f1.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2025/1931-5aaab022-3cb6-5d1a-9326-eec204bbb8f1.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/39c3-1965-60-years-of-algorithmic-art-with-computers",
+      "url": "https://api.media.ccc.de/public/events/5aaab022-3cb6-5d1a-9326-eec204bbb8f1",
+      "conference_title": "39C3: Power Cycles",
+      "conference_url": "https://api.media.ccc.de/public/conferences/39c3",
+      "related": []
+    },
+    {
+      "guid": "E95sP8WH8tLiiJj2SBAA1A",
+      "title": "osmo-gmr: What's up with sat-phones ?",
+      "subtitle": "Piecing together the missing bits",
+      "slug": "31c3_-_6267_-_en_-_saal_g_-_201412271600_-_osmo-gmr_what_s_up_with_sat-phones_-_sylvain_munaut",
+      "link": "http://events.ccc.de/congress/2014/Fahrplan/events/6267.html",
+      "description": "At 28C3 we introduced the very first steps of the osmo-gmr projects. During this talk, we will present the various advances that have been made in this project on various aspects (voice codec, crypto algorithm, ...)",
+      "original_language": "eng",
+      "persons": [
+        "Sylvain Munaut"
+      ],
+      "view_count": 4496,
+      "promoted": false,
+      "date": "2014-12-27T16:00:00.000+01:00",
+      "release_date": "2014-12-28T01:00:00.000+01:00",
+      "updated_at": "2026-11-24T11:15:08.432+01:00",
+      "tags": [
+        "Security & Hacking"
+      ],
+      "length": 3600,
+      "duration": 3600,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2014/6267-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2014/6267-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2014/E95sP8WH8tLiiJj2SBAA1A-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2014/E95sP8WH8tLiiJj2SBAA1A-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/31c3_-_6267_-_en_-_saal_g_-_201412271600_-_osmo-gmr_what_s_up_with_sat-phones_-_sylvain_munaut",
+      "url": "https://api.media.ccc.de/public/events/E95sP8WH8tLiiJj2SBAA1A",
+      "conference_title": "31C3: a new dawn",
+      "conference_url": "https://api.media.ccc.de/public/conferences/31c3",
+      "related": [
+        {
+          "event_id": 1315,
+          "event_guid": "import-317788719156ce0058",
+          "weight": 2
+        },
+        {
+          "event_id": 1520,
+          "event_guid": "import-70c32b8bc4f7a9b0a7",
+          "weight": 1
+        },
+        {
+          "event_id": 1541,
+          "event_guid": "import-8fd39363e733cd1101",
+          "weight": 1
+        },
+        {
+          "event_id": 1587,
+          "event_guid": "import-a54618b083eeb9fc4d",
+          "weight": 1
+        },
+        {
+          "event_id": 1612,
+          "event_guid": "import-708b15f151751c94c5",
+          "weight": 24
+        },
+        {
+          "event_id": 1630,
+          "event_guid": "import-196baee714b3785cfb",
+          "weight": 1
+        },
+        {
+          "event_id": 1806,
+          "event_guid": "IE5aOu8FUaPfpFv5v4rtJg",
+          "weight": 1
+        },
+        {
+          "event_id": 1835,
+          "event_guid": "xdX27wLbHpeOU_dSgBO4Hg",
+          "weight": 1
+        },
+        {
+          "event_id": 2156,
+          "event_guid": "-n9QScyDLXMEwkqrCHASYw",
+          "weight": 2
+        },
+        {
+          "event_id": 2291,
+          "event_guid": "2f68e356-6c3f-4034-9640-c06d717ed96b",
+          "weight": 1
+        },
+        {
+          "event_id": 2302,
+          "event_guid": "rHjqtfbslD_ucUr8kW5wcQ",
+          "weight": 2
+        },
+        {
+          "event_id": 2861,
+          "event_guid": "01da121b-bd49-4805-aaaf-a6ec1f4f941f",
+          "weight": 1
+        },
+        {
+          "event_id": 2869,
+          "event_guid": "e6217eeb-68ef-44b4-8e6e-beebe6a5195c",
+          "weight": 3
+        },
+        {
+          "event_id": 3596,
+          "event_guid": "b8e0eb47-4832-4726-bc9b-9015bd96becf",
+          "weight": 1
+        },
+        {
+          "event_id": 3832,
+          "event_guid": "a5b04a64-cecf-58f8-a97f-39fed89f8ca1",
+          "weight": 2
+        },
+        {
+          "event_id": 4259,
+          "event_guid": "b5a645a9-bbdc-433e-a77c-b416074a92ea",
+          "weight": 1
+        },
+        {
+          "event_id": 4260,
+          "event_guid": "4b37af17-01a3-4bf8-9023-2d55076ebe65",
+          "weight": 2
+        },
+        {
+          "event_id": 4261,
+          "event_guid": "3852e448-f6cf-4bfe-8b14-12d590075bd6",
+          "weight": 2
+        },
+        {
+          "event_id": 4296,
+          "event_guid": "0eff8b32-bd9e-4a69-b704-70171ca0e83e",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "459ec3bc-72c7-5632-99c0-2bc026c2fe3f",
+      "title": "Omnisec, Infoguard und der \"Geheimdienst im Geheimdienst\"- alles zu #cryptoleaks",
+      "subtitle": null,
+      "slug": "wk04-7288-omnisec-infoguard-und-der-geheimdienst-im-geheimdienst-alles-zu-cryptoleaks",
+      "link": "https://cfp.digitale-gesellschaft.ch/wk04/talk/XEBWKJ/",
+      "description": "Seit vielen Monaten forschen wir – ein dreiköpfiges Reporterinnen­team der Republik und von «Le Temps» – in der Vergangenheit des Schweizer Geheimdiensts und untersuchen mehrere Schweizer Firmen, die ebenfalls im Dienste ausländischer Mächte handelten. Dazu haben wir drei Teile publiziert: Über die Firmen Infoguard, Omnisec und über den SND-Chef der 90er Jahre, Peter Regli.  Wir sprechen über die Hintergründe, über unsere Recherchemethode \"Follow the technology\" und die Herausforderung, ein obskures Kapitel der Schweiz zu untersuchen, das die meisten Politikerinnen lieber verdrängen wollen.\n\nReferentInnen: Mehdi Atmani, Adrienne Fichter und Sylke Gruhnwald",
+      "original_language": "deu",
+      "persons": [
+        "Adrienne Fichter",
+        "Sylke Gruhnwald",
+        "Mehdi Atmani"
+      ],
+      "view_count": 405,
+      "promoted": false,
+      "date": "2021-02-26T20:15:00.000+01:00",
+      "release_date": "2021-03-06T00:00:00.000+01:00",
+      "updated_at": "2026-11-15T23:00:11.663+01:00",
+      "tags": [
+        "dgwk2021",
+        "7288",
+        "2021",
+        "Netzwerke, Security, Hard- & Software"
+      ],
+      "length": 2013,
+      "duration": 2013,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/dgwk/2021/7288-459ec3bc-72c7-5632-99c0-2bc026c2fe3f.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/dgwk/2021/7288-459ec3bc-72c7-5632-99c0-2bc026c2fe3f_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/dgwk/2021/7288-459ec3bc-72c7-5632-99c0-2bc026c2fe3f.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/dgwk/2021/7288-459ec3bc-72c7-5632-99c0-2bc026c2fe3f.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/wk04-7288-omnisec-infoguard-und-der-geheimdienst-im-geheimdienst-alles-zu-cryptoleaks",
+      "url": "https://api.media.ccc.de/public/events/459ec3bc-72c7-5632-99c0-2bc026c2fe3f",
+      "conference_title": "Winterkongress 2021",
+      "conference_url": "https://api.media.ccc.de/public/conferences/dgwk2021",
+      "related": []
+    },
+    {
+      "guid": "641f2cd4-5a49-5663-8105-0b4e2c13a724",
+      "title": "Dezentrale soziale Netzwerke",
+      "subtitle": "Theorie und Praxis",
+      "slug": "gpn18-175-dezentrale-soziale-netzwerke-theorie-und-praxis",
+      "link": "https://c3voc.de",
+      "description": "ActivityPub, Mastodon, und 1 Jahr chaos.social",
+      "original_language": "deu",
+      "persons": [
+        "rixx"
+      ],
+      "view_count": 1674,
+      "promoted": false,
+      "date": "2018-05-12T00:00:00.000+02:00",
+      "release_date": "2018-05-13T02:00:00.000+02:00",
+      "updated_at": "2026-10-13T01:15:03.554+02:00",
+      "tags": [
+        "gpn18",
+        "175"
+      ],
+      "length": 2387,
+      "duration": 2387,
+      "thumb_url": "https://static.media.ccc.de/media/events/gpn/gpn18/175-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/gpn/gpn18/175-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/gpn/gpn18/641f2cd4-5a49-5663-8105-0b4e2c13a724-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/gpn/gpn18/641f2cd4-5a49-5663-8105-0b4e2c13a724-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/gpn18-175-dezentrale-soziale-netzwerke-theorie-und-praxis",
+      "url": "https://api.media.ccc.de/public/events/641f2cd4-5a49-5663-8105-0b4e2c13a724",
+      "conference_title": "Gulaschprogrammiernacht 18",
+      "conference_url": "https://api.media.ccc.de/public/conferences/gpn18",
+      "related": [
+        {
+          "event_id": 3881,
+          "event_guid": "f42269d1-0c07-4bac-8251-de779d65cde8",
+          "weight": 34
+        },
+        {
+          "event_id": 5012,
+          "event_guid": "0e036430-d97f-4e54-b2b8-149e0e9d3d58",
+          "weight": 19
+        },
+        {
+          "event_id": 5325,
+          "event_guid": "dda720ca-f11b-5ef5-beeb-5e33d2ed3e53",
+          "weight": 38
+        },
+        {
+          "event_id": 5326,
+          "event_guid": "ca1800bf-221d-5084-86ea-cbf946d18e04",
+          "weight": 18
+        },
+        {
+          "event_id": 5332,
+          "event_guid": "ea7536ab-518e-5ec3-a897-7de5b1cc90cf",
+          "weight": 25
+        },
+        {
+          "event_id": 5337,
+          "event_guid": "50c2af4c-4826-50ee-bde7-cbed07d3bf2e",
+          "weight": 26
+        },
+        {
+          "event_id": 5349,
+          "event_guid": "16a1a1ce-98ce-5d69-9af1-49ca4f154640",
+          "weight": 46
+        },
+        {
+          "event_id": 5350,
+          "event_guid": "47b7888b-3379-53e2-b2c8-6b004ae00550",
+          "weight": 21
+        },
+        {
+          "event_id": 5354,
+          "event_guid": "bc2263a7-7870-55d5-9458-63c8d51c2036",
+          "weight": 15
+        },
+        {
+          "event_id": 5355,
+          "event_guid": "8afc16c2-d76a-53f6-85e4-90494665835d",
+          "weight": 30
+        },
+        {
+          "event_id": 5358,
+          "event_guid": "25047665-60e0-5bbb-bd15-d5937103dc24",
+          "weight": 40
+        },
+        {
+          "event_id": 5359,
+          "event_guid": "42019c8e-4b3d-51a3-833c-0f83c0f543d5",
+          "weight": 28
+        },
+        {
+          "event_id": 5366,
+          "event_guid": "95457cf6-6e5c-530c-8ce8-8bf9662cb90a",
+          "weight": 29
+        },
+        {
+          "event_id": 5370,
+          "event_guid": "ea068ddc-aef6-5367-ba79-cd90ddbf8353",
+          "weight": 45
+        },
+        {
+          "event_id": 5378,
+          "event_guid": "379ee1b1-ef9a-5572-8e9d-4c9d365278b4",
+          "weight": 15
+        },
+        {
+          "event_id": 5379,
+          "event_guid": "a3bda554-eb73-5a33-a14c-6303f83cc451",
+          "weight": 25
+        },
+        {
+          "event_id": 5380,
+          "event_guid": "acc35999-4707-5ef9-a8af-f3b197f09704",
+          "weight": 15
+        },
+        {
+          "event_id": 5381,
+          "event_guid": "2b148a03-ea3f-5aa8-8a6d-9cb7624f303e",
+          "weight": 35
+        },
+        {
+          "event_id": 5390,
+          "event_guid": "5821f506-1609-55b5-a58d-2ae972df0f78",
+          "weight": 37
+        },
+        {
+          "event_id": 5391,
+          "event_guid": "93474b10-fc14-5cd4-b316-77ffc49ff668",
+          "weight": 26
+        },
+        {
+          "event_id": 5393,
+          "event_guid": "faea7134-21b2-5264-9e02-a8706b63e7fc",
+          "weight": 44
+        },
+        {
+          "event_id": 5394,
+          "event_guid": "2c46ce35-9267-5c2a-9c45-0a7acd4406a4",
+          "weight": 38
+        },
+        {
+          "event_id": 5400,
+          "event_guid": "17a278b3-34af-5a04-92d8-e3e26165b410",
+          "weight": 15
+        },
+        {
+          "event_id": 5401,
+          "event_guid": "a8a4d912-70e6-5c64-b3dc-c55e4ecf292f",
+          "weight": 21
+        },
+        {
+          "event_id": 5403,
+          "event_guid": "1c78884b-36cd-5600-8ee6-df144c004259",
+          "weight": 17
+        },
+        {
+          "event_id": 5407,
+          "event_guid": "682090d6-32cf-52cd-9c58-c49a9c732200",
+          "weight": 21
+        },
+        {
+          "event_id": 6378,
+          "event_guid": "15f4e5c5-40e1-4c73-8da0-4cc2a773ab13",
+          "weight": 60
+        }
+      ]
+    },
+    {
+      "guid": "0e18f624-64f9-5a3a-b4ae-28c70ccfda0e",
+      "title": "Indoor Routing in Gebäuden des öffentlichen Verkehrs auf Basis von OpenStreetMap Daten",
+      "subtitle": null,
+      "slug": "fossgis2015-804-indoor-routing-in-gebaud",
+      "link": "https://fossgis-konferenz.de/2015/programm/events/804.de.html",
+      "description": "In unserem Vortrag möchten wir unser Konzept der Indoor Navigation vorstellen und Erfahrungen und „Best Practices“ präsentieren die wir bei der Indoor Erfassung von Gebäuden des öffentlichen Verkehrs gemacht haben.\n\nIn den letzten Jahren sind immer mehr Bestrebungen zu sehen, das Innenleben von öffentlichen Gebäuden kartografisch darzustellen. Gleichzeitig wird es natürlich auch immer interessanter diese zusätzlichen Informationen weiter zu verarbeiten. Ein für die Anwendbarkeit dieser Daten prädestiniertes Feld ist die Navigation innerhalb von Gebäuden des öffentlichen Verkehrs. Der Bedarf an genauer schneller und vor allem individueller Orientierungshilfe ist in solchen Gebäuden besonders hoch.\nWir, die Mentz Datenverarbeitung GmbH (mdv), sind ein Dienstleister für Informationstechnologie im Bereich öffentlicher Verkehr. Die Verwendung von OSM Daten erlaubt es uns auch bei den räumlichen Daten in den kompletten Prozess von der Datenerfassung über die Datenverarbeitung bis zur Ausgabe involviert zu sein. Unser Ziel ist hier die bestmögliche Integration der räumlichen Daten und der Datenmodelle des öffentlichen Verkehrs zu erreichen , auf deren Basis die Navigation erfolgen soll.\nDie Navigation innerhalb von komplexen Umsteigebauwerken hat großes Potential die Nutzung von öffentlichen Verkehrsmitteln, gerade auch für Personen mit speziellen Mobilitätsanforderungen zu vereinfachen. Bisher sind viele der relevanten Gebäude in OSM nur teilweise als Indoor Bauwerk erfasst. \nIn unserem Vortrag möchten wir unser Konzept der Indoor Navigation vorstellen und Erfahrungen und „Best Practices“ präsentieren die wir bei der Indoor Erfassung von Gebäuden des öffentlichen Verkehrs gemacht haben.",
+      "original_language": "deu",
+      "persons": [
+        "Thomas Jakubicka"
+      ],
+      "view_count": 2,
+      "promoted": false,
+      "date": "2015-03-13T09:45:00.000+01:00",
+      "release_date": "2026-05-13T00:00:00.000+02:00",
+      "updated_at": "2026-11-26T13:15:09.289+01:00",
+      "tags": [
+        "804",
+        "2015",
+        "fossgis2015",
+        "Vorträge (OSM)",
+        "S1",
+        "fossgis2015-deu"
+      ],
+      "length": 1447,
+      "duration": 1447,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2015/804-0e18f624-64f9-5a3a-b4ae-28c70ccfda0e.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2015/804-0e18f624-64f9-5a3a-b4ae-28c70ccfda0e_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2015/804-0e18f624-64f9-5a3a-b4ae-28c70ccfda0e.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2015/804-0e18f624-64f9-5a3a-b4ae-28c70ccfda0e.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2015-804-indoor-routing-in-gebaud",
+      "url": "https://api.media.ccc.de/public/events/0e18f624-64f9-5a3a-b4ae-28c70ccfda0e",
+      "conference_title": "FOSSGIS 2015",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2015",
+      "related": []
+    },
+    {
+      "guid": "begruessung",
+      "title": "Begrüßung",
+      "subtitle": null,
+      "slug": "vcfb2015_-_34_-_de_-_medientheater_-_201510030930_-_begruessung_-_prof_dr_wolfgang_ernst_-_dr_stefan_hoeltgen",
+      "link": "http://vcfb.de/2015/events/34.html",
+      "description": null,
+      "original_language": "eng",
+      "persons": [
+        "Prof. Dr. Wolfgang Ernst",
+        "Dr. Stefan Höltgen"
+      ],
+      "view_count": 105,
+      "promoted": false,
+      "date": "2015-10-03T09:30:00.000+02:00",
+      "release_date": "2015-10-03T02:00:00.000+02:00",
+      "updated_at": "2022-02-14T19:30:06.668+01:00",
+      "tags": [],
+      "length": 819,
+      "duration": 819,
+      "thumb_url": "https://static.media.ccc.de/media/events/vcfb/2014/34-sd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/vcfb/2014/34-sd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/vcfb/2014/begruessung-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/vcfb/2014/begruessung-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/vcfb2015_-_34_-_de_-_medientheater_-_201510030930_-_begruessung_-_prof_dr_wolfgang_ernst_-_dr_stefan_hoeltgen",
+      "url": "https://api.media.ccc.de/public/events/begruessung",
+      "conference_title": "Vintage Computing Festival Berlin 2015",
+      "conference_url": "https://api.media.ccc.de/public/conferences/vcfb15",
+      "related": [
+        {
+          "event_id": 1507,
+          "event_guid": "import-5abb31379fa9080171",
+          "weight": 1
+        },
+        {
+          "event_id": 2101,
+          "event_guid": "forth",
+          "weight": 1
+        },
+        {
+          "event_id": 2102,
+          "event_guid": "giga",
+          "weight": 2
+        },
+        {
+          "event_id": 5709,
+          "event_guid": "cbe1f8bd-13bb-5ff3-965f-c1e5e2c2abd8",
+          "weight": 1
+        },
+        {
+          "event_id": 5722,
+          "event_guid": "906c5611-7e85-4593-8a4e-b33dedfce19e",
+          "weight": 1
+        },
+        {
+          "event_id": 6503,
+          "event_guid": "d0d6d058-f117-4ccb-ba6a-c41d9290a287",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "FAUGJFdw06rGrJBzs9I8WQ",
+      "title": "Porting openSUSE to MIPS",
+      "subtitle": "",
+      "slug": "770-porting-opensuse-to-mips",
+      "link": "https://c3voc.de",
+      "description": "PowerPC and ARM ports exist for some time already, as well as unofficial SPARC and Motorola 68k efforts. This talk will go into details of how to start such a port with OBS and give an update on the progress made for mipsel.",
+      "original_language": "eng",
+      "persons": [
+        "Andreas Färber"
+      ],
+      "view_count": 37,
+      "promoted": false,
+      "date": "2016-06-25T00:00:00.000+02:00",
+      "release_date": "2016-06-25T02:00:00.000+02:00",
+      "updated_at": "2025-07-05T05:45:02.449+02:00",
+      "tags": [
+        "osc16"
+      ],
+      "length": 3974,
+      "duration": 3974,
+      "thumb_url": "https://static.media.ccc.de/media/events/osc/2016/770-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/osc/2016/770-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/osc/2016/FAUGJFdw06rGrJBzs9I8WQ-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/osc/2016/FAUGJFdw06rGrJBzs9I8WQ-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/770-porting-opensuse-to-mips",
+      "url": "https://api.media.ccc.de/public/events/FAUGJFdw06rGrJBzs9I8WQ",
+      "conference_title": "openSUSE Conference 2016",
+      "conference_url": "https://api.media.ccc.de/public/conferences/osc16",
+      "related": [
+        {
+          "event_id": 2788,
+          "event_guid": "d2328de5-84a4-11e5-9649-adf34cd290c2",
+          "weight": 1
+        },
+        {
+          "event_id": 2791,
+          "event_guid": "d23291a5-84a4-11e5-9649-bdfcf8623229",
+          "weight": 1
+        },
+        {
+          "event_id": 3147,
+          "event_guid": "MvDEUEd240rFYyOokI_1eQ",
+          "weight": 1
+        },
+        {
+          "event_id": 3166,
+          "event_guid": "LpuYnAfj4Zh7imchKOxLDg",
+          "weight": 2
+        },
+        {
+          "event_id": 3168,
+          "event_guid": "Jm8GI5VhZH0dwtwRfnNH0g",
+          "weight": 1
+        },
+        {
+          "event_id": 3631,
+          "event_guid": "c5d3d09f-f024-45e3-8ed3-07d44d327e0e",
+          "weight": 1
+        },
+        {
+          "event_id": 3795,
+          "event_guid": "fe6af5ce-7bba-4aa6-af9e-dea7a176ec3c",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "e0337ddf-5927-50c4-a49c-6763d3a3eb55",
+      "title": "How Thermonuclear fusion works, free energy without waste",
+      "subtitle": null,
+      "slug": "2025-203-how-thermonuclear-fusion-works-free-energy-without-waste",
+      "link": "https://pretalx.hackerhotel.nl/2025/talk/YJZ9KL/",
+      "description": "Nuclear fusion is a clean safe energy. Fusing hydrogen nuclei to release an enormous amount of energy. This talk will cover:\n- A recap of the physics that makes fusion work\n- How to build a fusion reactor at home\n- How nuclei collide and what is needed to the coulomb barrier\n- Challenges in how to scale it up and make it generate more power \n- How far are we to have fusion energy on the power grid\n- Current technical challenges in fusion\n- How we can solve problems using machine learning\n\nNuclear fusion promises a clean, safe, and abundant source of energy by fusing hydrogen isotopes to release more power than is put in. In this talk, we will start by clarifying the fundamental physics of fusion—how overcoming the Coulomb barrier allows two hydrogen nuclei to fuse.\n\nWe will then explore the path to industrial-scale fusion power, focusing on international prototypes such as ITER, designed to demonstrate an energy output of Q=10 (50 MW in, 500 MW out). Alongside the incredible engineering achievements involved in building such large machines, we will discuss the complexities of controlling high-temperature plasmas, mitigating disruptions, and managing edge-localized modes (ELMs).\n\nThroughout the talk, we will highlight novel control and diagnostic strategies, including machine-learning-based models that can aid real-time plasma monitoring and regulation. Ultimately, we will address how these technologies, with deeper physical understanding, can bring us closer to fusion’s full potential as a reliable and low-waste energy source.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "eng",
+      "persons": [
+        "Richard Kraaijenhagen"
+      ],
+      "view_count": 274,
+      "promoted": false,
+      "date": "2025-02-16T14:30:00.000+01:00",
+      "release_date": "2025-02-16T00:00:00.000+01:00",
+      "updated_at": "2026-11-23T09:15:07.486+01:00",
+      "tags": [
+        "203",
+        "2025",
+        "hackerhotel2025",
+        "Talks",
+        "Willem van Oranje",
+        "hackerhotel2025-eng",
+        "Day 3"
+      ],
+      "length": 2230,
+      "duration": 2230,
+      "thumb_url": "https://static.media.ccc.de/media/events/hackerhotel/2025/203-e0337ddf-5927-50c4-a49c-6763d3a3eb55.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/hackerhotel/2025/203-e0337ddf-5927-50c4-a49c-6763d3a3eb55_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/hackerhotel/2025/203-e0337ddf-5927-50c4-a49c-6763d3a3eb55.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/hackerhotel/2025/203-e0337ddf-5927-50c4-a49c-6763d3a3eb55.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/2025-203-how-thermonuclear-fusion-works-free-energy-without-waste",
+      "url": "https://api.media.ccc.de/public/events/e0337ddf-5927-50c4-a49c-6763d3a3eb55",
+      "conference_title": "HackerHotel 2025",
+      "conference_url": "https://api.media.ccc.de/public/conferences/hackerhotel2025",
+      "related": []
+    },
+    {
+      "guid": "56b14cea-b352-5484-8308-8c53aaf5c0b9",
+      "title": "How to make a humanoid using a 3D printer, wheelchair, and ROS!",
+      "subtitle": null,
+      "slug": "emf2018-455-how-to-make-a-humanoid-using-a-3d-printer-wheelchair-and-ros",
+      "link": "https://c3voc.de",
+      "description": "During my PhD, I spent my free time building an InMoov, which is a life-size 3D printed humanoid robot. I tweaked the original designs a bit to make it run on the Robot Operating System (ROS) and added a powered wheelchair base to give it mobility. Kermit, as it was named by the first human who saw it, now lives in fizzPOP in Birmingham and aspires to be the world's first 3D printed robot butler*.\n\nIn this talk, I'll present the story and future plans for Kermit as a how to guide to printing the robot's mechanisms, choosing actuators, and adapting a powered wheeled base to give the robot mobility. I will also talk about using ROS to operate the robot, enable it to perceive the environment and navigate autonomously, and execute useful tasks.\n\nDuring my PhD, I spent my free time building an InMoov, which is a life-size 3D printed humanoid robot. I tweaked the original designs a bit to make it run on the Robot Operating System (ROS) and added a powered wheelchair base to give it mobility. Kermit, as it was named by the first human who saw it, now lives in fizzPOP in Birmingham and aspires to be the world's first 3D printed robot butler*.\n\nIn this talk, I'll present the story and future plans for Kermit as a how to guide to printing the robot's mechanisms, choosing actuators, and adapting a powered wheeled base to give the robot mobility. I will also talk about using ROS to operate the robot, enable it to perceive the environment and navigate autonomously, and execute useful tasks.",
+      "original_language": "eng",
+      "persons": [
+        "Muhammad Sayed"
+      ],
+      "view_count": 96,
+      "promoted": false,
+      "date": "2018-08-31T00:00:00.000+02:00",
+      "release_date": "2018-09-01T02:00:00.000+02:00",
+      "updated_at": "2026-02-04T13:00:11.163+01:00",
+      "tags": [
+        "emf2018",
+        "455"
+      ],
+      "length": 1670,
+      "duration": 1670,
+      "thumb_url": "https://static.media.ccc.de/media/events/emf/2018/455-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/emf/2018/455-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/emf/2018/56b14cea-b352-5484-8308-8c53aaf5c0b9-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/emf/2018/56b14cea-b352-5484-8308-8c53aaf5c0b9-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/emf2018-455-how-to-make-a-humanoid-using-a-3d-printer-wheelchair-and-ros",
+      "url": "https://api.media.ccc.de/public/events/56b14cea-b352-5484-8308-8c53aaf5c0b9",
+      "conference_title": "Electromagnetic Field 2018",
+      "conference_url": "https://api.media.ccc.de/public/conferences/emf2018",
+      "related": [
+        {
+          "event_id": 5833,
+          "event_guid": "57c53ddd-36aa-5578-80e2-44d85a51a172",
+          "weight": 1
+        },
+        {
+          "event_id": 5841,
+          "event_guid": "471420c9-3ba2-5cea-a4f6-e37768bb4258",
+          "weight": 1
+        },
+        {
+          "event_id": 5843,
+          "event_guid": "ff73e095-c70b-59a9-8ad3-5f72743be004",
+          "weight": 1
+        },
+        {
+          "event_id": 5845,
+          "event_guid": "0b16f931-d146-54d8-8114-bc28d56980b7",
+          "weight": 1
+        },
+        {
+          "event_id": 5847,
+          "event_guid": "7651c657-a86b-5de8-a82a-6d0f8a5eef8c",
+          "weight": 2
+        },
+        {
+          "event_id": 5858,
+          "event_guid": "4339da85-f3d3-559d-8e1f-d7d0f93708f6",
+          "weight": 2
+        },
+        {
+          "event_id": 5863,
+          "event_guid": "42163914-9c80-5fdb-b322-eefd772041c6",
+          "weight": 2
+        },
+        {
+          "event_id": 5866,
+          "event_guid": "9fd35e81-99c9-5a4c-baa4-eb75e8ddc571",
+          "weight": 1
+        },
+        {
+          "event_id": 5869,
+          "event_guid": "a67bb0b5-cc04-549e-82ba-d4baaf452d77",
+          "weight": 1
+        },
+        {
+          "event_id": 5874,
+          "event_guid": "80f53abf-637a-58f1-88c4-ac6ca350e26b",
+          "weight": 1
+        },
+        {
+          "event_id": 5877,
+          "event_guid": "e73fa5e6-2054-5e59-98e4-f75ae0ef7e38",
+          "weight": 1
+        },
+        {
+          "event_id": 5878,
+          "event_guid": "345f57b7-c955-51ab-a19d-2f4d5dd63932",
+          "weight": 1
+        },
+        {
+          "event_id": 5882,
+          "event_guid": "5d51e9a5-ea43-5c16-b3e3-ca9d44f95795",
+          "weight": 1
+        },
+        {
+          "event_id": 5884,
+          "event_guid": "19410fc9-3856-5142-b8e0-97dff6c415ad",
+          "weight": 1
+        },
+        {
+          "event_id": 5887,
+          "event_guid": "2c8fac7f-38b0-57df-99b1-2dd60d97ddc2",
+          "weight": 1
+        },
+        {
+          "event_id": 5888,
+          "event_guid": "2822f17d-9f0b-5119-abfd-b04c7a431024",
+          "weight": 2
+        },
+        {
+          "event_id": 5898,
+          "event_guid": "75d5f015-a01c-5ca9-a009-313702fa88ba",
+          "weight": 2
+        },
+        {
+          "event_id": 5901,
+          "event_guid": "5ac91dfd-e039-598f-ad70-2a31526d265d",
+          "weight": 3
+        },
+        {
+          "event_id": 5903,
+          "event_guid": "cef28a66-1a2a-55af-a9a1-b82aefcc672e",
+          "weight": 2
+        },
+        {
+          "event_id": 5909,
+          "event_guid": "b5d0edb3-0cb1-51a4-af20-b255f7175c2f",
+          "weight": 1
+        },
+        {
+          "event_id": 5913,
+          "event_guid": "996785ea-5073-5ce6-9ee5-702840d83eee",
+          "weight": 1
+        },
+        {
+          "event_id": 5916,
+          "event_guid": "df8636ef-3857-5336-b31f-b2c248426ca4",
+          "weight": 1
+        },
+        {
+          "event_id": 5917,
+          "event_guid": "50e2efb7-6d8b-5043-b60c-260cb7cb22d9",
+          "weight": 2
+        },
+        {
+          "event_id": 5918,
+          "event_guid": "d447f2db-1856-5a84-832b-6fda61baaccf",
+          "weight": 1
+        },
+        {
+          "event_id": 5920,
+          "event_guid": "14a2abe5-b0cf-5e8b-96af-9184a3b71237",
+          "weight": 1
+        },
+        {
+          "event_id": 5924,
+          "event_guid": "c9e7be7e-b9c7-5052-a12f-b845e5001bf2",
+          "weight": 1
+        },
+        {
+          "event_id": 5939,
+          "event_guid": "db039986-0912-5f95-8cbf-172f1dcc9c73",
+          "weight": 2
+        },
+        {
+          "event_id": 5941,
+          "event_guid": "bf3544cc-06a2-5ca2-8a0d-b1d2155092eb",
+          "weight": 3
+        },
+        {
+          "event_id": 5942,
+          "event_guid": "75b9fb3e-9525-5769-a1b9-fdf257a275bc",
+          "weight": 1
+        },
+        {
+          "event_id": 5943,
+          "event_guid": "fe89cd83-dd0e-5e8a-8a75-7053ab46a70b",
+          "weight": 1
+        },
+        {
+          "event_id": 5944,
+          "event_guid": "5ff23308-fbbd-57ca-9393-8996d56678e1",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "2286a0a6-a9bd-54c4-8803-22699de1fb77",
+      "title": "Openmoko 2008",
+      "subtitle": "Zwischen Experiment und Massenmarkt",
+      "slug": "HS1_-_Openmoko 2008_-_220",
+      "link": "https://c3voc.de",
+      "description": "Was ist Openmoko?\nWie weit ist Openmoko?\nDer offene Komponentenmarkt.\nDer Markt freier Komponenten.\n15 Monate Experimente oder die Frage, wie man ein Haus baut.\nOpenmoko Framework -- dbus APIs für Entwickler.\nWas kommt nach GTA02?",
+      "original_language": "deu",
+      "persons": [
+        "Michael Lauer"
+      ],
+      "view_count": 12,
+      "promoted": false,
+      "date": "2008-08-23T00:00:00.000+02:00",
+      "release_date": "2017-07-12T02:00:00.000+02:00",
+      "updated_at": "2026-08-14T19:00:05.779+02:00",
+      "tags": [
+        "froscon2008",
+        "220"
+      ],
+      "length": 3435,
+      "duration": 3435,
+      "thumb_url": "https://static.media.ccc.de/media/events/froscon/2008/220-sd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/froscon/2008/220-sd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/froscon/2008/2286a0a6-a9bd-54c4-8803-22699de1fb77-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/froscon/2008/2286a0a6-a9bd-54c4-8803-22699de1fb77-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/HS1_-_Openmoko%202008_-_220",
+      "url": "https://api.media.ccc.de/public/events/2286a0a6-a9bd-54c4-8803-22699de1fb77",
+      "conference_title": "FrOSCon 2008",
+      "conference_url": "https://api.media.ccc.de/public/conferences/froscon2008",
+      "related": [
+        {
+          "event_id": 241,
+          "event_guid": "import-d0fd11f70b2157c0b3",
+          "weight": 1
+        },
+        {
+          "event_id": 254,
+          "event_guid": "import-06faa3abce7aab27fe",
+          "weight": 1
+        },
+        {
+          "event_id": 1892,
+          "event_guid": "98b17d0799a31053",
+          "weight": 1
+        },
+        {
+          "event_id": 1900,
+          "event_guid": "305a20dbdb0a965b",
+          "weight": 1
+        },
+        {
+          "event_id": 2971,
+          "event_guid": "2a70a73e-f526-4550-956d-a637d05fd2cd",
+          "weight": 1
+        },
+        {
+          "event_id": 3059,
+          "event_guid": "fdf7190b-554d-49d8-bc51-4c7bafca0032",
+          "weight": 1
+        },
+        {
+          "event_id": 3062,
+          "event_guid": "f30baa0f-e541-4dc7-88cb-c6617efe659d",
+          "weight": 1
+        },
+        {
+          "event_id": 3103,
+          "event_guid": "25a44513-208d-46ce-9b84-9b6839d942ef",
+          "weight": 1
+        },
+        {
+          "event_id": 3226,
+          "event_guid": "0e0f7d50-f281-428f-9e68-311d9b1a9fe3",
+          "weight": 1
+        },
+        {
+          "event_id": 3228,
+          "event_guid": "51fd6faf-f1ff-4e76-80cd-e2154da8c045",
+          "weight": 1
+        },
+        {
+          "event_id": 3229,
+          "event_guid": "ae936299-51ad-44ba-9590-cf9c5bb0f812",
+          "weight": 1
+        },
+        {
+          "event_id": 3341,
+          "event_guid": "343b5c9d-c4fa-5aa4-8563-1e271c788435",
+          "weight": 1
+        },
+        {
+          "event_id": 3860,
+          "event_guid": "03059218-e5f8-4404-9d6b-f41e7f26ef55",
+          "weight": 1
+        },
+        {
+          "event_id": 3870,
+          "event_guid": "0134fe5e-500b-4595-93e4-2c8e5ba3ddca",
+          "weight": 1
+        },
+        {
+          "event_id": 3894,
+          "event_guid": "d7c3b762-a657-4670-a41b-3a8829a6bb13",
+          "weight": 1
+        },
+        {
+          "event_id": 3923,
+          "event_guid": "1281cbca-b4f1-45f5-b385-75fd69d7879e",
+          "weight": 1
+        },
+        {
+          "event_id": 4030,
+          "event_guid": "9da3b2ae-4a0f-5911-bb32-4c79e35b1584",
+          "weight": 1
+        },
+        {
+          "event_id": 4033,
+          "event_guid": "d15e2bbe-dd81-5726-874b-de312bfb9676",
+          "weight": 1
+        },
+        {
+          "event_id": 4039,
+          "event_guid": "a743b5d8-89ed-58c2-bce7-c8e423d61ec0",
+          "weight": 1
+        },
+        {
+          "event_id": 4073,
+          "event_guid": "9b9297b4-6c7e-5bed-9d4f-9e86a91e730f",
+          "weight": 1
+        },
+        {
+          "event_id": 4103,
+          "event_guid": "c18f4bd2-50bc-5214-9f08-522812731b5e",
+          "weight": 1
+        },
+        {
+          "event_id": 4119,
+          "event_guid": "4b01cdf9-a9c9-5fc8-8b8a-44ba1c17f22e",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "guid": "85d76a77-0d89-4820-8d99-8c5a8509eb24",
+      "title": "Modern key distribution with ClaimChain",
+      "subtitle": "A decentralized Public Key Infrastructure that supports privacy-friendly social verification",
+      "slug": "34c3-9094-modern_key_distribution_with_claimchain",
+      "link": "https://fahrplan.events.ccc.de/congress/2017/Fahrplan/events/9094.html",
+      "description": "ClaimChain is a Public Key Infrastructure unique in that it can operate in fully decentralized settings with no trusted parties. A vouching mechanism among users, similar to the Web of Trust, assists with social authentication but without revealing the users' social graph. High-integrity data structures prevent equivocation and help detect compromises; the protocol can support generic claims (conventional PGP, modern OTR/Signal etc.); and a prototype evaluation indicates that ClaimChain can scale.\n\nBlockchain holds a big promise for Public Key Infrastructure (PKI) designs. Prominent systems, such as Keybase and CONIKS, tend to be centralized, something that eases the update of keys and provides good availability. Centralized designs, however, require users to trust that the source of authority acts honestly at all times, and does not perform surveillance.<br>\n\nClaimChain is a decentralized PKI design, where users maintain repositories of claims implemented as hash chains: data structures that allow for efficient verification of the integrity and authenticity of their content. Claims relate to the key material of the owners, or their beliefs about public keys of others. In the latter case, cross-referencing serves as a way of efficient and verifiable vouching about states of other users. In practice, such information would reveal the social graph of the chain owners and even their communication patterns. To solve this privacy issue, we use cryptographic verifiable random functions to derive private identifiers that are re-randomized on each chain update, encrypted to a given set of authorized readers. In that way, chain owners can not present different views to authorized readers of the same contact. ClaimChain allows to detect chain compromises, manifested as forks of hash chains, and to implement various social policies for deriving decisions about the latest state of users in the system.<br>\n\nEvaluation of a prototype implementation indicates that ClaimChain can scale to accommodate the needs of large groups at an acceptable computational and bandwidth overhead cost. Interoperability with PGP makes it possible for users to gradually deploy ClaimChain locally. Email providers that wish to adopt ClaimChain will participate as an additional factor in the social authentication process. Arguably, ClaimChain constitutes an example that decentralization in combination with modern cryptography allow for increased robustness to adversarial central authorities, and offer comparable availability, as well as more options for supporting privacy.",
+      "original_language": "eng",
+      "persons": [
+        "prometheas"
+      ],
+      "view_count": 836,
+      "promoted": false,
+      "date": "2017-12-30T00:00:00.000+01:00",
+      "release_date": "2017-12-30T01:00:00.000+01:00",
+      "updated_at": "2026-11-13T13:15:08.210+01:00",
+      "tags": [
+        "34c3",
+        "9094",
+        "Resilience"
+      ],
+      "length": 1971,
+      "duration": 1971,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2017/9094-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2017/9094-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2017/85d76a77-0d89-4820-8d99-8c5a8509eb24-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2017/85d76a77-0d89-4820-8d99-8c5a8509eb24-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/34c3-9094-modern_key_distribution_with_claimchain",
+      "url": "https://api.media.ccc.de/public/events/85d76a77-0d89-4820-8d99-8c5a8509eb24",
+      "conference_title": "34C3: TUWAT",
+      "conference_url": "https://api.media.ccc.de/public/conferences/34c3",
+      "related": [
+        {
+          "event_id": 4763,
+          "event_guid": "2ef3b60f-6e5c-4c23-a145-d263685ec13e",
+          "weight": 23
+        },
+        {
+          "event_id": 4826,
+          "event_guid": "16645200-2036-4a3c-a44d-a5ff44ac2991",
+          "weight": 14
+        },
+        {
+          "event_id": 4866,
+          "event_guid": "117a52b4-f675-49dd-aafe-659c07b6bc9c",
+          "weight": 32
+        },
+        {
+          "event_id": 4876,
+          "event_guid": "dec6a7e0-2651-4bb5-8300-977795e901ed",
+          "weight": 9
+        },
+        {
+          "event_id": 4879,
+          "event_guid": "73bcc647-faa3-4c6c-8a48-8d540de454ee",
+          "weight": 23
+        },
+        {
+          "event_id": 4893,
+          "event_guid": "6c4b2648-3840-476c-b966-c008010bca66",
+          "weight": 26
+        },
+        {
+          "event_id": 4902,
+          "event_guid": "c02bcac2-4df7-4264-83e3-c7277913cbd8",
+          "weight": 9
+        },
+        {
+          "event_id": 4903,
+          "event_guid": "f68f2747-1c57-4531-a574-3ebe77d80135",
+          "weight": 42
+        },
+        {
+          "event_id": 4907,
+          "event_guid": "1a4ac7bc-1ca5-4674-a736-38d796b0c36a",
+          "weight": 27
+        },
+        {
+          "event_id": 4908,
+          "event_guid": "39564fce-b35b-4f9e-a976-ef71c1fa21e8",
+          "weight": 22
+        },
+        {
+          "event_id": 4910,
+          "event_guid": "264c9958-ba75-487e-b23f-703e837336de",
+          "weight": 38
+        },
+        {
+          "event_id": 4913,
+          "event_guid": "aa99c1b2-80cf-4a67-8106-55e7a097294e",
+          "weight": 48
+        },
+        {
+          "event_id": 4917,
+          "event_guid": "9e774be1-eb68-4ccc-94bd-a65f9abd752d",
+          "weight": 25
+        },
+        {
+          "event_id": 4924,
+          "event_guid": "51b646f8-7afc-46be-8f77-50f7787c1f5d",
+          "weight": 23
+        },
+        {
+          "event_id": 4926,
+          "event_guid": "1e5e3f78-dfbe-4aeb-9565-73c395c9f8fc",
+          "weight": 25
+        },
+        {
+          "event_id": 4929,
+          "event_guid": "8e222759-cd6b-403b-8fe1-3517bf7d2802",
+          "weight": 40
+        },
+        {
+          "event_id": 4930,
+          "event_guid": "9a0efbf6-94d6-4c86-864c-caa1f3e929c7",
+          "weight": 5
+        },
+        {
+          "event_id": 4931,
+          "event_guid": "8720ee73-f47b-4594-bfab-26206c0d6cfc",
+          "weight": 12
+        }
+      ]
+    },
+    {
+      "guid": "2a172470-42d1-5813-91f9-d8754db27a2f",
+      "title": "PostGIS 2.0 - Was bringt die neue Version?",
+      "subtitle": null,
+      "slug": "fossgis2012-337-postgis-20-was-bringt-di",
+      "link": "https://fossgis-konferenz.de/2012/programm/events/337.de.html",
+      "description": "Die Version 2.0 wird für März 2011 erwartet. Anhand von einigen Beispielen sollen die Neuerungen der PostGIS Version 2.0 vorgestellt werden. Welche neuen Funktionen wird es geben? Neue Funktionen zur Datenbereinigung. Rasterunterstützung. Topologien. TypMod.\n\nDie PostGIS Version 2.0.0 wurde für das erste Quartal 2012 angekündigt. Nur noch wenige offene Tickets verhindern die Veröffentlichung. Die Entwickler haben über 900 Tickets für die Version 2.0.0 bearbeitet. Zahlreiche Neuerungen erwarten uns mit diesem Release.\n\nDie Liste der Neuerungen in der Version 2.0 ist sehr lang, und zu Recht wurde hier der Hauptversionssprung gewählt.\nNachfolgend werden einige Neuerungen aufgeführt, die im Vortrag vorgestellt werden sollen. Natürlich kann hier nur eine kleine Auswahl präsentiert werden. Außerdem wird vorgestellt, was beim Wechsel nach PostGIS 2.0.0 zu beachten ist. \n\n* geometry_columns ist nun eine Sicht (wie auch geography_columns), die aus dem Systemkatalog aufgebaut wird, und keine Tabelle mehr \n* Unterstützung der Installation von PostGIS über CREATE EXTENSION (ab PostgreSQL 9.1)\n* neue Unterstützung für Raster [5]\n* Topologie-Unterstützung – setzt die SQL/MM Vorgaben um und stellt weitere Funktionen bereit\n* verbesserte 3D Unterstützung\n* N-dimensionaler räumlicher Index\n* neue 3D Typen TIN und PolyHedralSurface\n* viele tolle neue Funktionen\n** ST_Split \n** ST_Snap \n** Datenbereinigung: ST_IsValidDetail, ST_MakeValid, ST_RemoveRepeatedPoints \n* KNN Gist Index (K Nearest Neighbor Index) für schnellere Distanzabfragen mit Limit\n* der Shapefile Loader kann nun mehrere Shape-Dateien laden\n\n",
+      "original_language": "deu",
+      "persons": [
+        "Astrid Emde"
+      ],
+      "view_count": 6,
+      "promoted": false,
+      "date": "2012-03-21T13:00:00.000+01:00",
+      "release_date": "2026-04-27T00:00:00.000+02:00",
+      "updated_at": "2026-10-02T18:30:07.248+02:00",
+      "tags": [
+        "337",
+        "2012",
+        "fossgis2012",
+        "Vorträge (GIS)",
+        "Hörsaal 08",
+        "fossgis2012-deu"
+      ],
+      "length": 1517,
+      "duration": 1517,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2012/337-2a172470-42d1-5813-91f9-d8754db27a2f.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2012/337-2a172470-42d1-5813-91f9-d8754db27a2f_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2012/337-2a172470-42d1-5813-91f9-d8754db27a2f.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2012/337-2a172470-42d1-5813-91f9-d8754db27a2f.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2012-337-postgis-20-was-bringt-di",
+      "url": "https://api.media.ccc.de/public/events/2a172470-42d1-5813-91f9-d8754db27a2f",
+      "conference_title": "FOSSGIS 2012",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2012",
+      "related": []
+    },
+    {
+      "guid": "682090d6-32cf-52cd-9c58-c49a9c732200",
+      "title": "Hacking relationships",
+      "subtitle": null,
+      "slug": "gpn18-117-hacking-relationships",
+      "link": "https://c3voc.de",
+      "description": "Liebe, Regeln, Sex, Menschen\n\n... oder was man in zwischenmenschlichen Beziehungen noch außer Monogamie anstellen kann.\n\nPolyamorie, offene Beziehung, Relationship Anarchy - Was ist das? Wie funktioniert das? Und warum sollten wir darüber reden?\n\nWir geben einen Überblick über das Thema und die Begriffe. Zudem geben wir unsere eigenen Erfahrungen wieder und erzählen was man unserer Meinung nach tun sollte und was man lieber bleiben lässt.\n\nDer Vortrag ist was für dich wenn du nur neugierig bist, dich schon etwas mehr mit dem Thema beschäftigt hast, du schon mit Polybeziehungen in Berührung gekommen bist oder ...",
+      "original_language": "deu",
+      "persons": [
+        "Vera & Martin"
+      ],
+      "view_count": 1226,
+      "promoted": false,
+      "date": "2018-05-11T00:00:00.000+02:00",
+      "release_date": "2018-05-15T02:00:00.000+02:00",
+      "updated_at": "2026-08-27T16:15:05.745+02:00",
+      "tags": [
+        "gpn18",
+        "117"
+      ],
+      "length": 3493,
+      "duration": 3493,
+      "thumb_url": "https://static.media.ccc.de/media/events/gpn/gpn18/117-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/gpn/gpn18/117-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/gpn/gpn18/682090d6-32cf-52cd-9c58-c49a9c732200-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/gpn/gpn18/682090d6-32cf-52cd-9c58-c49a9c732200-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/gpn18-117-hacking-relationships",
+      "url": "https://api.media.ccc.de/public/events/682090d6-32cf-52cd-9c58-c49a9c732200",
+      "conference_title": "Gulaschprogrammiernacht 18",
+      "conference_url": "https://api.media.ccc.de/public/conferences/gpn18",
+      "related": [
+        {
+          "event_id": 5325,
+          "event_guid": "dda720ca-f11b-5ef5-beeb-5e33d2ed3e53",
+          "weight": 37
+        },
+        {
+          "event_id": 5329,
+          "event_guid": "33c0a435-974b-5a65-9798-81ee2bfb925b",
+          "weight": 15
+        },
+        {
+          "event_id": 5332,
+          "event_guid": "ea7536ab-518e-5ec3-a897-7de5b1cc90cf",
+          "weight": 19
+        },
+        {
+          "event_id": 5337,
+          "event_guid": "50c2af4c-4826-50ee-bde7-cbed07d3bf2e",
+          "weight": 17
+        },
+        {
+          "event_id": 5343,
+          "event_guid": "41f8b9a3-6245-5cf4-9c36-abfa5ffbd666",
+          "weight": 18
+        },
+        {
+          "event_id": 5345,
+          "event_guid": "d72cca24-92a0-50d6-8a89-52fcfaca062a",
+          "weight": 13
+        },
+        {
+          "event_id": 5349,
+          "event_guid": "16a1a1ce-98ce-5d69-9af1-49ca4f154640",
+          "weight": 29
+        },
+        {
+          "event_id": 5350,
+          "event_guid": "47b7888b-3379-53e2-b2c8-6b004ae00550",
+          "weight": 23
+        },
+        {
+          "event_id": 5354,
+          "event_guid": "bc2263a7-7870-55d5-9458-63c8d51c2036",
+          "weight": 24
+        },
+        {
+          "event_id": 5355,
+          "event_guid": "8afc16c2-d76a-53f6-85e4-90494665835d",
+          "weight": 32
+        },
+        {
+          "event_id": 5358,
+          "event_guid": "25047665-60e0-5bbb-bd15-d5937103dc24",
+          "weight": 23
+        },
+        {
+          "event_id": 5359,
+          "event_guid": "42019c8e-4b3d-51a3-833c-0f83c0f543d5",
+          "weight": 23
+        },
+        {
+          "event_id": 5366,
+          "event_guid": "95457cf6-6e5c-530c-8ce8-8bf9662cb90a",
+          "weight": 22
+        },
+        {
+          "event_id": 5370,
+          "event_guid": "ea068ddc-aef6-5367-ba79-cd90ddbf8353",
+          "weight": 34
+        },
+        {
+          "event_id": 5379,
+          "event_guid": "a3bda554-eb73-5a33-a14c-6303f83cc451",
+          "weight": 17
+        },
+        {
+          "event_id": 5380,
+          "event_guid": "acc35999-4707-5ef9-a8af-f3b197f09704",
+          "weight": 18
+        },
+        {
+          "event_id": 5381,
+          "event_guid": "2b148a03-ea3f-5aa8-8a6d-9cb7624f303e",
+          "weight": 20
+        },
+        {
+          "event_id": 5388,
+          "event_guid": "98391d79-4f04-5043-966b-25e33ce1bc37",
+          "weight": 20
+        },
+        {
+          "event_id": 5389,
+          "event_guid": "7de8a55e-c46b-504d-babe-4a25730417cd",
+          "weight": 27
+        },
+        {
+          "event_id": 5390,
+          "event_guid": "5821f506-1609-55b5-a58d-2ae972df0f78",
+          "weight": 34
+        },
+        {
+          "event_id": 5391,
+          "event_guid": "93474b10-fc14-5cd4-b316-77ffc49ff668",
+          "weight": 15
+        },
+        {
+          "event_id": 5393,
+          "event_guid": "faea7134-21b2-5264-9e02-a8706b63e7fc",
+          "weight": 47
+        },
+        {
+          "event_id": 5394,
+          "event_guid": "2c46ce35-9267-5c2a-9c45-0a7acd4406a4",
+          "weight": 18
+        },
+        {
+          "event_id": 5395,
+          "event_guid": "79bc8dc8-d493-5370-a094-4afe80d94715",
+          "weight": 13
+        },
+        {
+          "event_id": 5398,
+          "event_guid": "641f2cd4-5a49-5663-8105-0b4e2c13a724",
+          "weight": 21
+        },
+        {
+          "event_id": 5401,
+          "event_guid": "a8a4d912-70e6-5c64-b3dc-c55e4ecf292f",
+          "weight": 13
+        },
+        {
+          "event_id": 5402,
+          "event_guid": "25be26ce-ea41-5555-b757-798370e9fac4",
+          "weight": 2
+        },
+        {
+          "event_id": 5403,
+          "event_guid": "1c78884b-36cd-5600-8ee6-df144c004259",
+          "weight": 15
+        },
+        {
+          "event_id": 5406,
+          "event_guid": "49508056-f5f5-51b5-80d0-01bb0bdba841",
+          "weight": 31
+        },
+        {
+          "event_id": 6383,
+          "event_guid": "7177142b-6f15-4fac-af62-c45df7a377a9",
+          "weight": 17
+        },
+        {
+          "event_id": 6400,
+          "event_guid": "527b56af-8d56-4edb-9027-9ca60767c742",
+          "weight": 15
+        },
+        {
+          "event_id": 6406,
+          "event_guid": "686c1387-e761-4df6-b395-f9ddf92d46e7",
+          "weight": 16
+        },
+        {
+          "event_id": 6411,
+          "event_guid": "42650545-4394-4455-a5f5-9efad111fedc",
+          "weight": 25
+        },
+        {
+          "event_id": 6430,
+          "event_guid": "462f9320-3a0e-4785-82de-15343803c2ba",
+          "weight": 25
+        },
+        {
+          "event_id": 6462,
+          "event_guid": "23e85d7a-9645-4ae2-9954-63b71abc08d4",
+          "weight": 20
+        },
+        {
+          "event_id": 6471,
+          "event_guid": "f17d3060-fb3d-4d73-b1e3-8bd5ec4d4d12",
+          "weight": 15
+        },
+        {
+          "event_id": 6474,
+          "event_guid": "f58a2b6d-bde0-483b-a8db-043ea9371cb6",
+          "weight": 21
+        },
+        {
+          "event_id": 6543,
+          "event_guid": "48ed6dea-e67d-4866-8c35-318e9d892363",
+          "weight": 30
+        },
+        {
+          "event_id": 6603,
+          "event_guid": "ea00d1e0-a580-415f-a8cf-f02883d939dc",
+          "weight": 32
+        },
+        {
+          "event_id": 6611,
+          "event_guid": "b1b28bd0-5279-4950-8385-9ee8a57187f9",
+          "weight": 23
+        },
+        {
+          "event_id": 6617,
+          "event_guid": "ccd8a229-cf7c-5ed8-8fe8-9e388009743b",
+          "weight": 25
+        }
+      ]
+    },
+    {
+      "guid": "359718ba-d431-5e9e-8b7c-66535e2b5603",
+      "title": "TrailScan: QGIS-Plugin zur Kartierung forstlicher Rückegassen in Laserscanning Daten",
+      "subtitle": null,
+      "slug": "fossgis2026-84107-trailscan-qgis-plugin-zur-kartierung-forstlicher-ruckegassen-in-laserscanning-daten",
+      "link": "https://pretalx.com/fossgis2026/talk/QZQKDW/",
+      "description": "Im Waldbodenschutz spielen Rückegassen eine wichtige Rolle, da sie die Befahrung mit schweren Maschinen auf festgelegte Bereiche reduzieren sollen. Mit dem neuen **QGIS-Plugin TrailScan** können diese Flächen im Wald automatisiert kartiert werden. Für die Anwendung werden **frei verfügbare Airborne Laserscanning Daten** verwendet. Das Plugin nutzt **PDAL** zur Prozessierung der 3D-Punktwolken. Mithilfe eines **CNN-Modells** werden dann Raster-Karten mit den Rückegassen ausgegeben.\n\n#### Über TrailScan\nTrailScan ist ein QGIS-Plugin, das im Rahmen des gleichnamigen Forschungsprojekts vom Forest Monitoring Lab der HAWK Göttingen entwickelt wurde. Gefördert wurde das Projekt durch die pfälzische Sattelmühle Stiftung. [Projektwebsite](https://www.hawk.de/de/forschung/forschungsprojekte/trailscan)\n\n#### Autor:innen\nTanja Kempen, Maximilian Freudenberg, Mathias Gröbe, Paul Magdon \n\n#### Hintergrund: Waldböden unter Druck\nZur Waldbewirtschaftung werden häufig Erntemaschinen eingesetzt, die auf sogenannten Rückegassen fahren. Durch ihr hohes Gewicht verdichten diese Maschinen den Boden und können ihn dauerhaft schädigen. Um bestehende Rückegassen dauerhaft nutzen zu können, und somit die Schädigung des Waldbodens zu minimieren, ist es nötig, die Rückegassen zu kartieren. Gängige Praxis ist das Markieren von Gassenrandbäumen mit Sprühfarbe. So können die Rückegassen auch dann noch gefunden werden, wenn sie von junger Vegetation überwachsen und für das menschliche Auge unsichtbar werden. Zunehmend zeigt sich aber, dass diese Form der Markierung nicht dauerhaft ist. Wo in Folge des Klimawandels ganze Wälder durch Dürre und Borkenkäfer absterben oder von Stürmen und Waldbränden quasi über Nacht vernichtet werden, gehen auch die Markierungen der Rückegassen verloren. Sollen diese später erneut genutzt werden, sind sie häufig unter dichter Bodenvegetation verborgen und nicht mehr auffindbar. Eine digitale Erfassung der Rückegassen im forstlichen Geoinformationssystem könnte eine dauerhafte Verortung gewährleisten. Die manuelle Vermessung der Rückegassen z. B. mit GNSS-Geräten, ist jedoch sehr zeitaufwändig.\n\n#### Laserscan-Daten für viele Bundesländer frei verfügbar\nMit Hilfe der Fernerkundung können Informationen über Waldbestände großflächig und effizient erhoben werden. Airborne Laserscanning (ALS) ist eine besonders geeignete Methode, da sie - im Gegensatz zu photogrammetrischen Verfahren - in der Lage ist, die Bestände zu durchdringen. ALS-Daten werden in vielen Bundesländern Deutschlands regelmäßig erhoben und sind häufig als offene Daten über die Geoportale der Länder erhältlich. \n\n#### Automatisierte Kartierung in QGIS\nAusgehend von der ALS-Punktwolke werden auf Basis von PDAL und Python Skripten sowohl Lücken des Kronendaches, die Dichte der Vegetation sowie die Bodenoberfläche und ihr Mikrorelief ausgewertet. Mit im Feld erhobenen Trainingsdaten aus verschiedenen Waldgebieten Deutschlands wurde ein CNN-Modell  trainiert, Rückegassen zu erkennen. Dieses kommt im TrailScan-Plugin für QGIS zum Einsatz. Das Ergebnis ist eine digitale, georeferenzierte Karte der erkannten Rückegassen im Rasterformat.\nDie Karte zeigt anhand eines Farbverlaufs die Wahrscheinlichkeiten, mit der das trainierte TrailScan-Modell eine Rückegasse erkannt hat. Erste Auswertungen haben ergeben, dass weniger hell dargestellte Linien alte Fahrspuren sein können, die schon länger nicht mehr genutzt wurden. Jedoch können in Einzelfällen auch Gräben, Wanderwege oder alte Hohlwege vom Algorithmus fälschlicherweise als Rückegasse erkannt werden. Tests in der Praxis haben gezeigt, dass auch im Gelände schwer auffindbare Rückegassen anhand der Karte identifiziert werden können. Auch bei der Erschließungsplanung kann die Karte genutzt werden. Sind in einem Bestand bereits alte Fahrspuren vorhanden, können sie ggf. in die neu anzulegende Feinerschließung integriert werden. So kann die Befahrung des Waldbodens weiter reduziert werden.\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "Tanja Kempen"
+      ],
+      "view_count": 297,
+      "promoted": false,
+      "date": "2026-03-26T09:00:00.000+01:00",
+      "release_date": "2026-03-26T00:00:00.000+01:00",
+      "updated_at": "2026-12-09T19:30:11.623+01:00",
+      "tags": [
+        "QZQKDW",
+        "2026",
+        "fossgis2026",
+        "3D, Drohnen, LIDAR, Geo-AR/VR",
+        "HS2 (ZHG 010)",
+        "fossgis2026-deu",
+        "Day 3"
+      ],
+      "length": 1539,
+      "duration": 1539,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2026/84107-359718ba-d431-5e9e-8b7c-66535e2b5603.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2026/84107-359718ba-d431-5e9e-8b7c-66535e2b5603_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2026/84107-359718ba-d431-5e9e-8b7c-66535e2b5603.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2026/84107-359718ba-d431-5e9e-8b7c-66535e2b5603.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2026-84107-trailscan-qgis-plugin-zur-kartierung-forstlicher-ruckegassen-in-laserscanning-daten",
+      "url": "https://api.media.ccc.de/public/events/359718ba-d431-5e9e-8b7c-66535e2b5603",
+      "conference_title": "FOSSGIS 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2026",
+      "related": []
+    },
+    {
+      "guid": "9d48772b-7633-586d-ad1e-90164a59dbb3",
+      "title": "Exploring TP-Link m7350 & porting ‚rayhunter‘",
+      "subtitle": null,
+      "slug": "2025-537-exploring-tp-link-m7350-porting-rayhunter",
+      "link": "https://talks.mrmcd.net/2025/talk/LUUXMD/",
+      "description": "Wir haben uns im „chaospott“ mit dem TP-Link m7350 beschäftigt und viel über das Gerät gelernt. Dann hat die EFF ‚rayhunter‘ entwickelt und wir haben die Software auf den TP-Link portiert.\n\n‚rayhunter‘ warnt User*innen anhand von Heuristik vor IMSI Catchern und kann .pcap Dateien mit dem eigenen Modemtraffic aufnehmen.\n\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "m0veax"
+      ],
+      "view_count": 447,
+      "promoted": false,
+      "date": "2025-09-13T11:50:00.000+02:00",
+      "release_date": "2025-09-13T00:00:00.000+02:00",
+      "updated_at": "2026-12-05T14:00:10.535+01:00",
+      "tags": [
+        "537",
+        "2025",
+        "mrmcd25",
+        "C110 - Kleine Anfrage",
+        "mrmcd25-deu",
+        "Darmstadt",
+        "mrmcd25",
+        "Day 2"
+      ],
+      "length": 1557,
+      "duration": 1557,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/537-9d48772b-7633-586d-ad1e-90164a59dbb3.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/537-9d48772b-7633-586d-ad1e-90164a59dbb3_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/537-9d48772b-7633-586d-ad1e-90164a59dbb3.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/mrmcd/mrmcd25/537-9d48772b-7633-586d-ad1e-90164a59dbb3.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/2025-537-exploring-tp-link-m7350-porting-rayhunter",
+      "url": "https://api.media.ccc.de/public/events/9d48772b-7633-586d-ad1e-90164a59dbb3",
+      "conference_title": "MRMCD 2025 - Volle Transparenz",
+      "conference_url": "https://api.media.ccc.de/public/conferences/mrmcd25",
+      "related": []
+    },
+    {
+      "guid": "9dfe56b0-be29-5d35-81ea-b5e77275e583",
+      "title": "Valhalla - Flexibles Open-Source Routing",
+      "subtitle": null,
+      "slug": "fossgis2022-13975-valhalla-flexibles-open-source-routing",
+      "link": "https://pretalx.com/fossgis2022/talk/KRVKLW/",
+      "description": "Der Vortrag wird Valhalla ganzheitlich vorstellen: ein wenig technischer Hintergrund und dessen besondere Funktionalitäten.\n\nAls jüngstes Softwareprojekt das seit Ende 2021 auf Servern des FOSSGIS e.V gehostet wird, würden wir, als Co-Maintainer, Valhalla gerne näher vorstellen. Eins von Valhalla’s besonderen Merkmalen ist die Kachelung des Routing Graphen, inspiriert von Map Vector Tiles, dank dessen es sich gut eignet zum Betrieb auf schwächerer Hardware wie älteren Mobiltelefonen und Infotainment Systemen. Eine Routenanfrage kann dynamisch auf unterschiedlichsten Routingmodellen (Auto, LKW, Fahrrad, Motorrad, Transit etc) erfolgen und zusätzlich mit einer Vielzahl an Einstellungen beeinflusst werden wie etwa Grenzüberschreitungskosten oder Verbotszonen. Zusammen mit Berücksichtigung von Verkehrsdaten (Live & Historisch), Multimodalität, Isochronen und vielem mehr bietet Valhalla eine umfangreiche Funktionalität bei hoher Performance.",
+      "original_language": "deu",
+      "persons": [
+        "Nils Nolde"
+      ],
+      "view_count": 363,
+      "promoted": false,
+      "date": "2022-03-09T11:30:00.000+01:00",
+      "release_date": "2022-03-10T00:00:00.000+01:00",
+      "updated_at": "2026-10-07T19:45:07.927+02:00",
+      "tags": [
+        "fossgis2022",
+        "13975",
+        "2022",
+        "Routing und Mobilität",
+        "Geo",
+        "OpenStreeetMap",
+        "FOSS",
+        "Online"
+      ],
+      "length": 1512,
+      "duration": 1512,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2022/13975-9dfe56b0-be29-5d35-81ea-b5e77275e583.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2022/13975-9dfe56b0-be29-5d35-81ea-b5e77275e583_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2022/13975-9dfe56b0-be29-5d35-81ea-b5e77275e583.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2022/13975-9dfe56b0-be29-5d35-81ea-b5e77275e583.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2022-13975-valhalla-flexibles-open-source-routing",
+      "url": "https://api.media.ccc.de/public/events/9dfe56b0-be29-5d35-81ea-b5e77275e583",
+      "conference_title": "FOSSGIS 2022",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2022",
+      "related": []
+    },
+    {
+      "guid": "9c0d99e7-478d-5051-94ca-4e58d77ce6d0",
+      "title": "Erfahrungen mit QEP 179: Über Paketierung, Abhängigkeiten, ungenutztes technisches Potential sowie die Notwendigkeit von fundierten Programmierkenntnissen bei der Benutzung von GUI-Anwendungen",
+      "subtitle": null,
+      "slug": "fossgis2021-9034-erfahrungen-mit-qep-179-ber-paketierung-abhngigkeiten-ungenutztes-technisches-potential-sowie-die-notwendigkeit-von-fundierten-programmierkenntnissen-bei-der-benutzung-von-gui-anwendungen",
+      "link": "https://pretalx.com/fossgis2021/talk/DF3TGM/",
+      "description": "QGIS-Plugins werden primär in Python geschrieben. Sie sind dadurch Python-Module, jedoch keine Python-Pakete, und fallen dadurch – unnötigerweise – weit hinter die heutigen Möglichkeiten des Python-Ökosystems zurück. QGIS-Plugins könnten mehr, wenn man sie ließe, doch dies wirft einige technische Fragen auf. Meine Analysen und eine mögliche Antwort dokumentierte ich Mai 2020 in QEP 179. Dies ist ein Erfahrungsbericht über die bis heute andauernde Diskussion, die darauf folgte.\n\nPython ist im Moment eine der wohl populärsten Programmiersprachen, die es gibt. Obwohl sie als dynamisch typisierte und interpretierte Sprache durchaus kontrovers diskutiert wird, ist ihre signifikante Rolle nicht mehr zu bestreiten. Das Python-Ökosystem bietet Möglichkeiten für faktisch jede technische und wissenschaftliche Disziplin. Python-Pakete sowie entsprechende Werkzeuge sind für das ganze Spektrum an Computern erhältlich, von Embedded-Systemen bis hin zu HPC-Clustern und diversen Hardware-Beschleunigern. Bemerkenswert ist, dass sich die meisten dieser Pakete relativ einfach bedienen lassen und für sich genommen, einmal installiert, relativ geringe Programmierkenntnisse erfordern. Gleichzeitig lässt sich QGIS durch in Python geschriebene Plugins ebenfalls relativ einfach erweitern. Es drängt sich eine eigentlich naheliegende Frage auf: Kann man QGIS mit alldem, was das heutige Python-Ökosystem anbietet, kombinieren? Die Antwort ist „im Prinzip ja“. Unglücklicherweise ist diese Form der Kombination zumeist äußerst komplex und nur technisch versierten Nutzern mit fundierten Kenntnissen über Software-Entwicklung und - Deployment vorbehalten. Die Weitergabe einer entsprechenden fertigen Lösung an dritte ist in den allermeisten Fällen kaum sinnvoll zu bewerkstelligen. Das Problem ist „einfach“ erklärt: QGIS-Plugins benutzen ihr eigenes, sehr eingeschränktes Paket-Format. Explizite Abhängigkeiten zu anderen „reinen“ Python-Paketen sind nicht vorgesehen, genauso wenig wie eine transparente Integration von relevanten Paket-Managern. Dies ließe sich ändern, wobei eine etwaige Änderung jedoch in jedem Fall sehr weitreichende technische Konsequenzen hätte. Die [Diskussion eines etwaigen Lösungsansatzes](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/179) mit den QGIS-Entwicklern hat gezeigt, dass überraschend viel grundlegender Aufklärungsbedarf über relevante Terminologie und betroffenen Technologien besteht. Der durchaus naheliegende Drang, eine möglichst einfache Lösung zu finden, ohne die jeweiligen Konsequenzen vollkommen zu durchdenken, erschwert den Prozess. Dieser Talk ist ein Erfahrungsbericht und -austausch: Über [QEP 179](https://github.com/qgist/pluginmanager-qep/blob/master/QEP.md) im Speziellen und Diskussionen in kommerziell orientierten Open-Source-Projekten im Allgemeinen.",
+      "original_language": "deu",
+      "persons": [
+        "Sebastian M. Ernst"
+      ],
+      "view_count": 29,
+      "promoted": false,
+      "date": "2021-06-08T10:10:00.000+02:00",
+      "release_date": "2021-06-08T00:00:00.000+02:00",
+      "updated_at": "2025-12-16T13:30:04.297+01:00",
+      "tags": [
+        "fossgis2021",
+        "9034",
+        "2021",
+        "Praxisberichte",
+        "Geo",
+        "OpenStreeetMap",
+        "FOSS",
+        "Online"
+      ],
+      "length": 313,
+      "duration": 313,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2021/9034-9c0d99e7-478d-5051-94ca-4e58d77ce6d0.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2021/9034-9c0d99e7-478d-5051-94ca-4e58d77ce6d0_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2021/9034-9c0d99e7-478d-5051-94ca-4e58d77ce6d0.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2021/9034-9c0d99e7-478d-5051-94ca-4e58d77ce6d0.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2021-9034-erfahrungen-mit-qep-179-ber-paketierung-abhngigkeiten-ungenutztes-technisches-potential-sowie-die-notwendigkeit-von-fundierten-programmierkenntnissen-bei-der-benutzung-von-gui-anwendungen",
+      "url": "https://api.media.ccc.de/public/events/9c0d99e7-478d-5051-94ca-4e58d77ce6d0",
+      "conference_title": "FOSSGIS 2021",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2021",
+      "related": []
+    },
+    {
+      "guid": "645aa6f2-f7b9-5642-baf7-4a99d12d5a26",
+      "title": "An Automated Approach to Identifying Corporate Editing Activity in OpenStreetMap",
+      "subtitle": null,
+      "slug": "sotm2021-academic-10425-an-automated-approach-to-identifying-corporate-editing-activity-in-openstreetmap",
+      "link": "https://2021.stateofthemap.org/sessions/XXFEXQ/",
+      "description": "The rise of organized editing practices in the OpenStreetMap community has outpaced research methods for identifying mappers participating in these efforts and evaluating their work. This research uses machine-learning to improve upon prior approaches to estimating corporate editing on OSM, contributing both a novel methodology as well as summary statistics that shed light on corporate editing behavior in OSM.\n\nIn the past five years, the OSM community has seen a dramatic rise in organized editing, including corporate, humanitarian, and educational, on the platform. These new actors have continued the ongoing debate surrounding OSM’s relationship with organized editing, with new rules and best-practices being implemented to align the interests of the organizations with those of the community. \nWe became interested to study how the editing habits of these new actors differed from the community as a whole, but were quickly confronted by the challenge of producing accurate measures of their activities. In this paper we aim to fill this gap by creating computational methods of understanding different editing behaviours on OSM to classify editors as being corporate or volunteer. Classifying individual editors has been done in the past, on a more local level, for example in the recent analysis on editing in Mozambique. [1]\nStudying corporate editing behaviour, first requires a list of corporate editors. In the past, researchers have searched individual \"organized editing team” webpages. Instead, our paper presents a novel method for classifying users on the platform, by scraping user profiles. There are two possible approaches to extract corporate mappers based on user profiles. The first approach uses a clustering of the keywords within the profiles. Though effective at uncovering relations between users (like students, programmers, Garmin editors, Colorado mappers), this method failed to properly capture all known corporate groups. Instead we did a keyword search for corporations listed on the Organized Editing List and classified similar users together. We then divided this list into corporate or non-corporate. This simplification was done to align with past research into corporate editing [2]. \nUsing this extracted list, we discern features that could act as “signals” for organized editors. Explicitly, which features from the changesets can point to an editor being corporate or volunteer. Do corporate editors edit specific types of items? Do their time series signatures differ? \nFor the creation of these features, we relied on Jennings Anderson’s past work on corporate editing for inspiration [2]. The first set of features came from OSM changeset metadata which is rich with user descriptive data like the editor used, comments, and source. We find that most organizations use editors like JSOM and iD. Next, we attempted to model which objects corporations edit by finding descriptive words like “service”, “road”, and “building” in the comments of the changeset. We observed that most corporations focus on services and roads, as opposed to buildings which tend to be dominated by volunteer mappers. \nThe third feature was motivated by the observation that as the interests of a corporation change, the editing of its mapping team can also change. This has led to the well documented phenomena of corporate mappers having a geographically dispersed editing pattern. This is markedly different from many volunteer mappers who often begin by mapping their local neighbourhoods. Using established metrics, we calculated the geographic dispersion for each user based on the latitude and longitude of their edits. \nThe metric we found most effective was the timeseries signature. Corporations have a traditional 9-5 mapping schedule, whereas non-corporate mappers tend to map far more haphazardly, including significant mapping on the weekend. When attempting to convert the timeseries signature into a usable metric, we came across a problem: timezones. All changesets in OSM are normalized to UTC time, this means that a user editing at 8am in Toronto, Canada and another user editing at 8pm in Beijing, China would in fact appear to be editing at the same time in OSM. Longitude and latitude data are not an effective method of extracting the mappers timezone, since editing on OSM is increasingly done remotely, through “armchair mapping”.\nTo utilize this strong signal, we developed a new method for normalizing a users time signature, and it was based on the observation that individual corporations have several key editing patterns, depending on where their employees are located. For example, Facebook has two such patterns, each displaced by around 8 hours. This motivated us to create a “corporate editing signature” and translate the corporate signatures to find the minimal distance between the two. After using this method of adjustment, we were able to significantly improve the alignment of the time-series. In other words, we were able to recover the local time zone of most of these corporate editors. Figure 1 illustrates corporate mappers before and after adjustment. \n\nFigure 1. This plot shows how corporate time zones were recovered after minimizing distance between corporate actors and a “corporate mapping signature”. \n\nOnce we realigned each user using this method, we calculated the distance between a user's adjusted time signature and the “corporate signature”. This feature ended up acting as a key determinant of the likelihood of a given editor being corporate. Out of the top 100 editors (who had the smallest distance to the corporate signature) all of them belonged to corporations. \nUtilizing the user features we predict whether an editor is corporate or not. We experimented with several classification algorithms, including logistic regression, k-nearest neighbours, support vector machines, and neural networks. The four most important features in the prediction task, ordered by impact on model, were the geo-score, time series score, first edit date, and the editor type. All models provided comparable results offering a high recall of 96%+ and predicting anywhere between 700 to 2,000 additional corporate mappers. Examining the newly predicted mappers reveals users that map for humanitarian groups like HOT, corporate mappers that the initial scrape didn’t pick up on, corporate mappers who reveal their association only in the hashtags, users who are likely corporate mappers with no ability to know for certain, and volunteers. We remove any “predicted mappers” who have known humanitarian associations because these users are beyond the breadth of this paper. We are now entering the stage of further validating the different models based on a manually annotated set of users that any of the models predicted to be corporate. We aim to find the model that predicts the most “corporate mappers” and the least volunteer mappers. \n\nReferences\n[1] Madubedube, A., Coetzee, S., & Rautenbach, V. (2021). A Contributor-Focused Intrinsic Quality Assessment of OpenStreetMap in Mozambique Using Unsupervised Machine Learning. ISPRS International Journal of Geo-Information, 10(3), 156. MDPI AG. Retrieved from http://dx.doi.org/10.3390/ijgi10030156\n[2]Anderson, J., Sarkar, D., & Palen, L. (2019). Corporate Editors in the Evolving Landscape of OpenStreetMap. ISPRS International Journal of Geo-Information, 8(5), 232. MDPI AG. Retrieved from http://dx.doi.org/10.3390/ijgi8050232",
+      "original_language": "eng",
+      "persons": [
+        "Veniamin Veselovsky"
+      ],
+      "view_count": 97,
+      "promoted": false,
+      "date": "2021-07-11T18:30:00.000+02:00",
+      "release_date": "2021-10-12T00:00:00.000+02:00",
+      "updated_at": "2025-10-14T15:30:03.832+02:00",
+      "tags": [
+        "sotm2021",
+        "10425",
+        "2021",
+        "OSM",
+        "OpenStreetMap"
+      ],
+      "length": 2014,
+      "duration": 2014,
+      "thumb_url": "https://static.media.ccc.de/media/events/sotm/2021/10425-645aa6f2-f7b9-5642-baf7-4a99d12d5a26.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/sotm/2021/10425-645aa6f2-f7b9-5642-baf7-4a99d12d5a26_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/sotm/2021/10425-645aa6f2-f7b9-5642-baf7-4a99d12d5a26.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/sotm/2021/10425-645aa6f2-f7b9-5642-baf7-4a99d12d5a26.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/sotm2021-academic-10425-an-automated-approach-to-identifying-corporate-editing-activity-in-openstreetmap",
+      "url": "https://api.media.ccc.de/public/events/645aa6f2-f7b9-5642-baf7-4a99d12d5a26",
+      "conference_title": "State of the Map 2021",
+      "conference_url": "https://api.media.ccc.de/public/conferences/sotm2021",
+      "related": []
+    },
+    {
+      "guid": "ab4dcabb-a13a-5e52-92ec-bf4f19c5e550",
+      "title": "GeoAI-as-a-Service - Transparent, Skalierbar, Amtlich",
+      "subtitle": null,
+      "slug": "fossgis2026-84287-geoai-as-a-service-transparent-skalierbar-amtlich",
+      "link": "https://pretalx.com/fossgis2026/talk/CXDRWY/",
+      "description": "GeoAI – die Verbindung von Geoinformatik und Künstlicher Intelligenz – ermöglicht auch im behördlichen Umfeld die automatisierte und reproduzierbare Verarbeitung großer Geodatensätze in kürzester Zeit. Das Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN) bietet GeoAI-as-a-Service an. Dadurch werden Entwicklung und Betrieb nachhaltiger Open Source Lösungen im Bereich GeoAI langfristig sichergestellt.\n\nAktuelle und fachlich verlässliche räumliche Daten sind Grundlage für zahlreiche Entscheidungen in der öffentlichen Verwaltung. Es gibt hohe Anforderungen an Aktualität, räumliche Abdeckung, sowie semantische und geometrische Vollständigkeit. Die Menge und Vielfalt der verfügbaren Geodaten übersteigt jedoch zunehmend die Möglichkeiten klassischer, rein regelbasierter Auswertungsverfahren.\n\nDeep Learning Verfahren können räumliche Muster in den Geodaten automatisiert, reproduzierbar und konsistent erkennen. Ihre technische Leistungsfähigkeit ist erprobt. Die Entwicklung eines Deep Learning Modells ist heute auch für Behörden machbar. Schwieriger ist jedoch der Schritt zu einer verlässlichen, dauerhaft nutzbaren Anwendung. Dafür sind stabile Datenpipelines, reproduzierbare Trainings- und Inferenzprozesse, die Versionierung von Modellen und Datensätzen, regelmäßiges Re-Training, Monitoring und fachliche Abnahmen im Betrieb erforderlich. Diese Anforderungen erzeugen einen kontinuierlichen und planbaren Betriebsaufwand. Es wäre für einzelne Behörden weder wirtschaftlich noch zielführend, diese Infrastrukturen jeweils separat aufzubauen.\n\nDas Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN) stellt GeoAI deshalb als Software-as-a-Service bereit. Die KI-Verfahren werden als dauerhaft betriebene, skalierbare Infrastruktur konzipiert und umgesetzt, mit klar geregelten Zuständigkeiten für Entwicklung, Betrieb, Aktualisierung und Qualitätssicherung.\n\nZentral dabei ist eine Open-Source-first-Strategie. Die Dienste basieren auf offenen Komponenten und transparenten Verarbeitungsketten. Nutzende bezahlen nicht für die Nutzung eines proprietären KI-Modells, sondern für Betrieb, Qualitätssicherung und Weiterentwicklung einer gemeinsamen, öffentlichen Lösung. Dadurch entsteht ein strukturiertes Finanzierungsmodell für Open Source: Die Nutzung der Services trägt zu ihrer Weiterentwicklung bei, statt öffentliche Mittel für nicht nachhaltige, kommerzielle Einzellösungen zu verwenden.\n\nDie Bereitstellung von GeoAI-as-a-Service erfolgt z.B. über die Deutsche Verwaltungscloud (DVC). Behörden nutzen dort standardisierte Vertrags- und Bezugsmodelle auf Basis bestehender Inhouse-Beziehungen. Das reduziert den Aufwand individueller Vergabeverfahren erheblich und ermöglicht einen schnellen und rechtssicheren Einsatz.\n\nAktuell betreibt das LGLN Dienste zur KI-Gebäudeerkennung, zur Analyse von Versiegelung und Entsiegelungspotenzialen sowie zum Vegetations- und Küstenmonitoring. Fachlich unterschiedliche Aufgaben teilen eine gemeinsame technische Grundlage. Rückmeldungen aus der täglichen Arbeit in den Ämtern fließen systematisch in die Weiterentwicklung ein.\n\nGeoAI zeigt in der öffentlichen Verwaltung Wirkung, wenn es als skalierbare, offene, weiterentwickelbare Infrastruktur verstanden und betrieben wird. GeoAI-as-a-Service schafft dafür die organisatorische, technische und finanzielle Basis.\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "Jonas Bostelmann",
+        "Valentina Schmidt"
+      ],
+      "view_count": 227,
+      "promoted": false,
+      "date": "2026-03-26T16:45:00.000+01:00",
+      "release_date": "2026-03-26T00:00:00.000+01:00",
+      "updated_at": "2026-11-11T10:45:05.610+01:00",
+      "tags": [
+        "CXDRWY",
+        "2026",
+        "fossgis2026",
+        "Geodatenmanagement",
+        "HS3 (ZHG 009)",
+        "fossgis2026-deu",
+        "Day 3"
+      ],
+      "length": 1600,
+      "duration": 1600,
+      "thumb_url": "https://static.media.ccc.de/media/events/fossgis/2026/84287-ab4dcabb-a13a-5e52-92ec-bf4f19c5e550.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/fossgis/2026/84287-ab4dcabb-a13a-5e52-92ec-bf4f19c5e550_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/fossgis/2026/84287-ab4dcabb-a13a-5e52-92ec-bf4f19c5e550.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/fossgis/2026/84287-ab4dcabb-a13a-5e52-92ec-bf4f19c5e550.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fossgis2026-84287-geoai-as-a-service-transparent-skalierbar-amtlich",
+      "url": "https://api.media.ccc.de/public/events/ab4dcabb-a13a-5e52-92ec-bf4f19c5e550",
+      "conference_title": "FOSSGIS 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fossgis2026",
+      "related": []
+    },
+    {
+      "guid": "75083d13-775c-56ca-a1f6-04d2e17cc861",
+      "title": "Catching OSM Up with External Data with a Workflow and Tools for Conflation and Validation",
+      "subtitle": null,
+      "slug": "sotm2024-49386-catching-osm-up-with-external-data-with-a-workflow-and-tools-for-conflation-and-validation",
+      "link": "https://2024.stateofthemap.org/sessions/N7TGMA/",
+      "description": "This report outlines a project to improve the workflow for integrating external open datasets into OpenStreetMap (OSM), ensuring compliance with import guidelines. The process includes tools for conflating data with OSM, supported by roles and tasks specific to this workflow. The AllThePlaces project supports this by extracting and mapping open (government) data to the OSM schema. A new tool, \"DiffedPlaces\", is proposed to automate diffs, perform data matching with an improved machine learning algorithm, and host the results. In addition, the existing OSM Conflator tool set, enhanced with a web-based data validation application, will be connected to DiffedPlaces.\n\nThis is a work-in-progress report on an applied university research project to improve the workflow for integrating external \"third party\" datasets into OSM to complete OSM while adhering to the the import guidelines. First, the workflow for conflating (merging, fusing) external data into OSM is outlined with the main roles and tasks involved. Then some existing and missing software tools and challenges are presented.\n\nAt the beginning there's data compliant to the ODbL license - especially selected open government data (OGD) - in raw format, or open data already mapped to the OSM schema from the existing AllThePlaces (ATP) project. ATP is a set of spiders and scrapers for extracting external open data. ATP implements periodic extraction, schema mapping, and hosting.\n\nA missing piece is the planned open source tool with the working title \"DiffedPlaces\", which will periodically process \"diffs\" from ATP and external data, i.e. OSM elements to be created, updated or deleted. DiffedPlaces will provide matching (incl. deduplication, record linkage, named entity resolution) and \"diffing\" external data to OSM as well as hosting. \n\nAnother existing tool set is the OSM Conflator web application originally implemented by Ilya Zverev. It implements extraction and schema mapping (like ATP) as well as diffing, validating and hosting. Part of OSM Conflator is the cf_audit GUI web application, which presents the diffed data to be validated by the mappers. It already gives an idea of how diffing reduces tedious manual validation. Only after several validations and communication with the community, the data is finally updated to OSM. This tool will be extended to replace Overpass and it's limited matching capabilities with a connection to DiffedPlaces. This will allow OSM Conflator to focus on validation and hosting, while the matching and diffing would be done in one place, in DiffedPlaces, where other OSM tools and data editors can also connect.\n\nOne of the challenges is data matching, which is being addressed with an extended random forest based algorithm from Piech et al. 2020. Another challenge is the management of the OSM elements to be deleted.\n\nCreative Commons Attribution 3.0 Unported https://creativecommons.org/licenses/by/3.0/",
+      "original_language": "eng",
+      "persons": [
+        "Stefan Keller"
+      ],
+      "view_count": 26,
+      "promoted": false,
+      "date": "2024-09-07T16:00:00.000+02:00",
+      "release_date": "2024-11-24T00:00:00.000+01:00",
+      "updated_at": "2026-08-08T02:30:03.180+02:00",
+      "tags": [
+        "49386",
+        "OSM",
+        "OpenStreetMap",
+        "sotm2024",
+        "Software Development",
+        "Tsavo Hall",
+        "2024",
+        "Day 2"
+      ],
+      "length": 1671,
+      "duration": 1671,
+      "thumb_url": "https://static.media.ccc.de/media/events/sotm/2024/49386-75083d13-775c-56ca-a1f6-04d2e17cc861.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/sotm/2024/49386-75083d13-775c-56ca-a1f6-04d2e17cc861_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/sotm/2024/49386-75083d13-775c-56ca-a1f6-04d2e17cc861.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/sotm/2024/49386-75083d13-775c-56ca-a1f6-04d2e17cc861.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/sotm2024-49386-catching-osm-up-with-external-data-with-a-workflow-and-tools-for-conflation-and-validation",
+      "url": "https://api.media.ccc.de/public/events/75083d13-775c-56ca-a1f6-04d2e17cc861",
+      "conference_title": "State of the Map 2024",
+      "conference_url": "https://api.media.ccc.de/public/conferences/sotm2024",
+      "related": []
+    },
+    {
+      "guid": "b8573cb9-aa5b-4dd1-b3de-4dfbdcd443ba",
+      "title": "Lightning Talk: Freies Wissen frei vermitteln – mit H5P",
+      "subtitle": "Ich zeige, wie ihr mit H5P Wissen mal anders unter Leute bringen könnt",
+      "slug": "lightning-talk-freies-wissen-frei-vermitteln---mit-h5p",
+      "link": "https://nook-luebeck.de/talks/lightning-talks-1/",
+      "description": "Manchmal staunt man, was es im Internet alles gibt: Lernvideos mit eingebauten Quizzes, interaktive Geschichten, bei denen man selbst entscheidet, wie es weitergeht, virtuelle Rundgänge durch Museen mit 360°-Fotos und einblendbaren Zusatzinformationen ... Medien zum Mitmachen. Wow. Wenn es doch bloß eine kostenlose und quelloffene Software gäbe, mit der man so etwas und viele andere Dinge einfach erstellen könnte!",
+      "original_language": "deu",
+      "persons": [
+        "Oliver Tacke"
+      ],
+      "view_count": 40,
+      "promoted": false,
+      "date": "2019-11-08T20:15:00.000+01:00",
+      "release_date": "2020-02-17T00:00:00.000+01:00",
+      "updated_at": "2026-01-08T01:45:13.861+01:00",
+      "tags": [
+        "metanook19",
+        "1",
+        "2019"
+      ],
+      "length": 601,
+      "duration": 601,
+      "thumb_url": "https://static.media.ccc.de/media/events/metanook/metanook-2019/1-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/metanook/metanook-2019/1-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/metanook/metanook-2019/1-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/metanook/metanook-2019/1-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/lightning-talk-freies-wissen-frei-vermitteln---mit-h5p",
+      "url": "https://api.media.ccc.de/public/events/b8573cb9-aa5b-4dd1-b3de-4dfbdcd443ba",
+      "conference_title": "MetaNook 2019",
+      "conference_url": "https://api.media.ccc.de/public/conferences/metanook19",
+      "related": []
+    },
+    {
+      "guid": "fae65b90-30c4-5ce1-8d59-d8f3600c7845",
+      "title": "And so it begins - Wie unser Rechtsstaat auf dem Highway Richtung Trumpismus rast – und warum afghanische Kläger*innen für uns die Notbremse ziehen",
+      "subtitle": null,
+      "slug": "39c3-and-so-it-begins-wie-unser-rechtsstaat-auf-den-highway-richtung-trumpismus-rast-und-warum-afghanische-klager-innen-fur-uns-die-notbremse-ziehen",
+      "link": "https://events.ccc.de/congress/2025/hub/event/detail/and-so-it-begins-wie-unser-rechtsstaat-auf-den-highway-richtung-trumpismus-rast-und-warum-afghanische-klager-innen-fur-uns-die-notbremse-ziehen",
+      "description": "Wenn die Regierung sich nicht mehr an das eigene Recht gebunden fühlt, markiert das nicht nur einen politischen Spurwechsel, sondern die Auffahrt auf den Highway to Trumpism. Zeit die Notbremse zu ziehen!\nNormalerweise trifft es in solchen Situationen immer zuerst diejenigen, die sich am wenigsten wehren können. Doch was passiert, wenn genau diese Menschen mit juristischen Werkzeugen bewaffnet werden, um zurückzuschlagen?\nAnhand von über 100 Klagen afghanischer Schutzsuchender zeigen wir, wie Ministerien das Bundesaufnahmeprogramm sabotieren, Gerichte sie zurückpfeifen – und die Zivilgesellschaft zum letzten Schutzwall des Rechtsstaats wird. Und wir verraten, warum sich Beamte im BAMF vielleicht lieber krankmelden sollten und welche anderen Möglichkeiten sie haben, um nicht straffällig zu werden.\n\n•\tVersprochen ist versprochen und wird auch nicht gebrochen“ – das lernen wir schon als Kinder. Aber der Kindergarten ist schon lange her, und Politiker*innen haben zwar oft das Auftreten eines Elefanten, aber das Gedächtnis eines Goldfischs.\n•\tDeswegen hätte die Bundesregierung auch fast 2.500 Afghan*innen mit deutschen Aufnahmezusagen in Islamabad „vergessen“, die dort seit Monaten auf die Ausstellung ihrer deutschen Visa warten\n•\tDas Kalkül dahinter: Pakistan erledigt die Drecksarbeit und schiebt sie früher oder später ab, Problem solved! - selbst wenn dabei Menschenleben auf dem Spiel stehen.\n•\tWie kann die Zivilgesellschaft die Notbremse ziehen, wenn sich Regierung und Verwaltung nicht mehr an das eigene Recht gebunden fühlen?\n•\tEine Möglichkeit: wir vernetzen die afghanischen Familien mit Anwält*innen, damit sie Dobrindt und Wadephul verklagen - und sie gewinnen! Die Gerichtsbeschlüsse sind eindeutig: Visa sofort erteilen – sonst Strafzahlungen! Inzwischen laufen über 100 Verfahren an vier Verwaltungsgerichten, weitere kommen täglich hinzu. \n•\tDas dürfte nicht ganz das gewesen sein, was die neue Bundesregierung meinte, als sie im Koalitionsvertrag verkündete, „freiwillige Aufnahmeprogramme so weit wie möglich zu beenden“. \nÜbersetzung der politischen Realitätsversion: Wenn es nach Dobrindt und dem Kanzler geht, sollen möglichst gar keine Schutzsuchenden aus Afghanistan mehr nach Deutschland kommen – rechtsverbindliche Aufnahmezusagen hin oder her. Einreisen dürfen nur noch anerkannte Terroristen aus der Taliban-Regierung, um hier in Deutschland die afghanischen Botschaften und Konsulate zu übernehmen\n•\tDurch die Klagen konnten bereits 78 Menschen einreisen, etwa 80 weitere Visa sind in Bearbeitung – und weitere werden vorbereitet.\n•\tDoch wie in jedem Drehbuch gilt: The Empire strikes back! Die Regierung entwickelt laufend neue Methoden, um Urteile ins Leere laufen zu lassen und Einreisen weiterhin zu blockieren.\n•\tWillkommen im „Trumpismus made in Germany“.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "deu",
+      "persons": [
+        "Eva",
+        "Elaha"
+      ],
+      "view_count": 5573,
+      "promoted": false,
+      "date": "2025-12-27T19:15:00.000+01:00",
+      "release_date": "2025-12-29T00:00:00.000+01:00",
+      "updated_at": "2026-12-07T08:45:06.588+01:00",
+      "tags": [
+        "2393",
+        "2025",
+        "39c3",
+        "Ethics, Society & Politics",
+        "Ground",
+        "39c3-deu",
+        "39c3-eng",
+        "39c3-fra",
+        "Day 1"
+      ],
+      "length": 2983,
+      "duration": 2983,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2025/2393-fae65b90-30c4-5ce1-8d59-d8f3600c7845.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2025/2393-fae65b90-30c4-5ce1-8d59-d8f3600c7845_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2025/2393-fae65b90-30c4-5ce1-8d59-d8f3600c7845.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2025/2393-fae65b90-30c4-5ce1-8d59-d8f3600c7845.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/39c3-and-so-it-begins-wie-unser-rechtsstaat-auf-den-highway-richtung-trumpismus-rast-und-warum-afghanische-klager-innen-fur-uns-die-notbremse-ziehen",
+      "url": "https://api.media.ccc.de/public/events/fae65b90-30c4-5ce1-8d59-d8f3600c7845",
+      "conference_title": "39C3: Power Cycles",
+      "conference_url": "https://api.media.ccc.de/public/conferences/39c3",
+      "related": []
+    },
+    {
+      "guid": "d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c",
+      "title": "Threat Modeling for Privacy and against Stalkers",
+      "subtitle": null,
+      "slug": "hackerhotel-2024-93-threat-modeling-for-privacy-and-against-stalkers",
+      "link": "https://pretalx.hackerhotel.nl/hackerhotel-2024/talk/JTUNBY/",
+      "description": "When we talk about tech stacks we usually think about big organizations running systems, but in the current day and age we too have a large digital footprint. In this talk we will go over mapping out our personal tech stack and start identifying any threats that could be useful to help prevent stalking and harassment, or at least be aware of the risks you encounter so you can make informed choices about data that you share.\n\nIn the presentation I’ll give an example of a basic threat modeling that can be applied to our personal digital footprint to help improve privacy and protect yourself against nosey governments and digital stalking.\n\nWe start with creating an overview of all apps, services and accounts that we use and contain personal information, focusing on those that can be exploited for stalking or bullying purposes. From there we will apply threat modeling methods, mainly persona non grata, to identify how they can be exploited by malicious actors. Either working from publicly shared information or who might have gained access to private details in legitimate or illegitimate ways.",
+      "original_language": "eng",
+      "persons": [
+        "Dany"
+      ],
+      "view_count": 213,
+      "promoted": false,
+      "date": "2024-02-10T16:00:00.000+01:00",
+      "release_date": "2024-02-11T00:00:00.000+01:00",
+      "updated_at": "2026-11-17T20:15:05.559+01:00",
+      "tags": [
+        "hackerhotel2024",
+        "93",
+        "2024",
+        "Talks"
+      ],
+      "length": 2217,
+      "duration": 2217,
+      "thumb_url": "https://static.media.ccc.de/media/events/hackerhotel/2024/93-d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/hackerhotel/2024/93-d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/hackerhotel/2024/93-d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/hackerhotel/2024/93-d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/hackerhotel-2024-93-threat-modeling-for-privacy-and-against-stalkers",
+      "url": "https://api.media.ccc.de/public/events/d4fc9bb0-af2a-5c1f-adcc-80c1c35e2a5c",
+      "conference_title": "HackerHotel 2024",
+      "conference_url": "https://api.media.ccc.de/public/conferences/hackerhotel2024",
+      "related": []
+    },
+    {
+      "guid": "692d8150-35c3-4980-b06a-9f2b0c5cb8df",
+      "title": "Funding the Commons: Metadata Formats as a Public-Sector Lever",
+      "subtitle": "How interoperable metadata helps open source communities unlock funding and qualify for sustainable public procurement",
+      "slug": "froscon2026-3485-funding_the_commons_metadata_formats_as_a_public-sector_lever",
+      "link": "https://programm.froscon.org/2026/events/3485.html",
+      "description": "There is a massive potential for public procurement to play a key role in open-source funding. Governments want software that is secure, maintainable, and backed by visible ecosystems as they look for digital sovereignty. But the reality is that proprietary procurement remains the safe play for procurement offices. This session shows how interoperable metadata formats could turn procurement requirements into a funding lever by making adoption, security posture, and contribution capacity legible across catalogs and jurisdictions.\n\nPublic procurement is one of the largest financial levers in the software ecosystem. When procurement criteria favor open, sustainable, and secure solutions, funding follows. But many open source projects are excluded before evaluation because key evidence is fragmented across repositories, documents, and informal signals.\n\nThis talk focuses on a practical solution: interoperable metadata formats that let projects publish procurement-relevant evidence once and reuse it everywhere. The session connects maintainer workflows to real funding outcomes by showing how better metadata improves discoverability, comparability, and trust for public buyers, grant programs, and ecosystem funders.\n\nWhat attendees will learn:\n\n* Which metadata signals matter most for procurement and investment decisions (security, adoption, contributor and vendor ecosystem, support capacity)\n* How we can use EU laws and policies specifically to build momentum for these metadata signals.\n* How standardized metadata helps public institutions buy responsibly while channeling resources to sustainable upstream projects.\n\nWhat we will discuss:\n* How to implement these formats incrementally to keep overhead manageable for maintainers and what signals we need from policymakers and procurement offices to go further.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0",
+      "original_language": "eng",
+      "persons": [
+        "Lukas Kahwe Smith"
+      ],
+      "view_count": 45,
+      "promoted": false,
+      "date": "2026-08-16T10:00:00.000+02:00",
+      "release_date": "2026-08-16T00:00:00.000+02:00",
+      "updated_at": "2026-10-04T13:00:04.871+02:00",
+      "tags": [
+        "3485",
+        "2026",
+        "froscon2026",
+        "Someone gonna pay - is it you? – Funding for Open Source",
+        "HS 5",
+        "froscon2026-eng",
+        "Day 2"
+      ],
+      "length": 3453,
+      "duration": 3453,
+      "thumb_url": "https://static.media.ccc.de/media/events/froscon/2026/3485-692d8150-35c3-4980-b06a-9f2b0c5cb8df.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/froscon/2026/3485-692d8150-35c3-4980-b06a-9f2b0c5cb8df_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/froscon/2026/3485-692d8150-35c3-4980-b06a-9f2b0c5cb8df.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/froscon/2026/3485-692d8150-35c3-4980-b06a-9f2b0c5cb8df.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/froscon2026-3485-funding_the_commons_metadata_formats_as_a_public-sector_lever",
+      "url": "https://api.media.ccc.de/public/events/692d8150-35c3-4980-b06a-9f2b0c5cb8df",
+      "conference_title": "FrOSCon 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/froscon2026",
+      "related": []
+    },
+    {
+      "guid": "7ef2ff44-e326-505b-bbbd-c502b27ed392",
+      "title": "The Archers Avoider",
+      "subtitle": null,
+      "slug": "emf2014-185-the-archers-avoider",
+      "link": "https://c3voc.de",
+      "description": "At BBC Research and Development, part of our job is to think about and demonstrate what radio might be like in the future. To do this effectively, we need to be able to quickly and cheaply show how our ideas would work on physical radio sets, because this is still how the majority of people listen. This talk is about techniques we've developed to do this, from helping people to describe what they want from a radio, to filtering out bad ideas (\"cat wigs\"), to prototyping experiences on physical devices using a Raspberry Pi and web technologies.",
+      "original_language": "eng",
+      "persons": [
+        "Libby Miller"
+      ],
+      "view_count": 17,
+      "promoted": false,
+      "date": "2014-08-30T14:00:00.000+02:00",
+      "release_date": "2024-08-27T00:00:00.000+02:00",
+      "updated_at": "2025-11-12T00:15:05.794+01:00",
+      "tags": [
+        "emf2014",
+        "185",
+        "2014"
+      ],
+      "length": 1456,
+      "duration": 1456,
+      "thumb_url": "https://static.media.ccc.de/media/events/emf/2014/185-7ef2ff44-e326-505b-bbbd-c502b27ed392.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/emf/2014/185-7ef2ff44-e326-505b-bbbd-c502b27ed392_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/emf/2014/185-7ef2ff44-e326-505b-bbbd-c502b27ed392.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/emf/2014/185-7ef2ff44-e326-505b-bbbd-c502b27ed392.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/emf2014-185-the-archers-avoider",
+      "url": "https://api.media.ccc.de/public/events/7ef2ff44-e326-505b-bbbd-c502b27ed392",
+      "conference_title": "Electromagnetic Field 2014",
+      "conference_url": "https://api.media.ccc.de/public/conferences/emf2014",
+      "related": []
+    },
+    {
+      "guid": "import-4b68a0b6bf95de3965",
+      "title": "Open Source Schlüssel und Schlösser",
+      "subtitle": "Offene Quellen zum Bösen und Guten: von downloadbaren Handschellenschlüsseln zu sicheren elektronischen Schlössern",
+      "slug": "29c3-5308-de-en-open_source_schluessel_und_schloesser_h264",
+      "link": "http://events.ccc.de/congress/2012/Fahrplan/events/5308.en.html",
+      "description": "Was bedeutet das Zeitalter offener Designs für die Sicherheit von Schlössern? Zum Beispiel solchen, die auf eine geringe Verbreitung eines Schlüssels setzen? Ein Beispiel sind die sogenannten Hochsicherheitsversionen von Polizeihandschellen. Der Talk zeigt was (und wie) sich in diesem Bereich mit Lasercuttern und 3D Druckern erreichen lässt - sowie welche komplexeren Angriffsziele noch warten. Als Ausweg aus der Problematik kopierbarer Schlüssel gelten digitale Schlösser, aber sie kranken anders an offenen Quellen: sie haben keine! Im Rahmen eines Open Source Lock Projektes haben wir uns daher ein reflashbares Vorhängeschloss angesehen, doch noch ehe wir den Programmieradapter angeschlossen hatten fanden wir eine Schwachstelle der Hardware... Leider kein Einzelfall!\n",
+      "original_language": "eng",
+      "persons": [
+        "Jan",
+        "mh",
+        "Ray"
+      ],
+      "view_count": 924,
+      "promoted": false,
+      "date": "2012-12-29T01:00:00.000+01:00",
+      "release_date": "2013-01-01T01:00:00.000+01:00",
+      "updated_at": "2026-11-18T19:31:31.265+01:00",
+      "tags": [
+        "29c3"
+      ],
+      "length": 3100,
+      "duration": 3100,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2012/29c3-5308-de-en-open_source_schluessel_und_schloesser_h264.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2012/29c3-5308-de-en-open_source_schluessel_und_schloesser_h264_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2012/import-4b68a0b6bf95de3965-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2012/import-4b68a0b6bf95de3965-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/29c3-5308-de-en-open_source_schluessel_und_schloesser_h264",
+      "url": "https://api.media.ccc.de/public/events/import-4b68a0b6bf95de3965",
+      "conference_title": "29C3: Not my department",
+      "conference_url": "https://api.media.ccc.de/public/conferences/29c3",
+      "related": [
+        {
+          "event_id": 196,
+          "event_guid": "import-0ef4016fcc30dbd97e",
+          "weight": 6
+        },
+        {
+          "event_id": 1337,
+          "event_guid": "import-cb980fd24831107395",
+          "weight": 8
+        },
+        {
+          "event_id": 1637,
+          "event_guid": "import-ec1cc73efb088a178c",
+          "weight": 4
+        },
+        {
+          "event_id": 1653,
+          "event_guid": "import-bd5d87a074dddac6bf",
+          "weight": 6
+        },
+        {
+          "event_id": 1658,
+          "event_guid": "import-337bb3cfc190fa9fc4",
+          "weight": 2
+        },
+        {
+          "event_id": 1672,
+          "event_guid": "import-994f38c91b0a202295",
+          "weight": 3
+        },
+        {
+          "event_id": 1694,
+          "event_guid": "import-93c25b8ee500834319",
+          "weight": 3
+        },
+        {
+          "event_id": 1698,
+          "event_guid": "import-8ea249dc923ddef614",
+          "weight": 4
+        },
+        {
+          "event_id": 1706,
+          "event_guid": "import-a0d177ee5bd4d6e3fb",
+          "weight": 3
+        },
+        {
+          "event_id": 1708,
+          "event_guid": "import-466b37aa8d8fc788aa",
+          "weight": 4
+        },
+        {
+          "event_id": 1711,
+          "event_guid": "import-8381ce96744da065b9",
+          "weight": 4
+        },
+        {
+          "event_id": 2926,
+          "event_guid": "1c39bb2e-fba0-4cb3-9aac-9e6dd396c55e",
+          "weight": 3
+        },
+        {
+          "event_id": 2987,
+          "event_guid": "9a2446e0-f287-4e92-9030-0df63edef025",
+          "weight": 4
+        },
+        {
+          "event_id": 3322,
+          "event_guid": "eb9e12ac-f668-5906-8dd5-61f15d346484",
+          "weight": 4
+        },
+        {
+          "event_id": 3662,
+          "event_guid": "8c32309e-7136-4899-8ee4-1558e63ad137",
+          "weight": 9
+        },
+        {
+          "event_id": 3701,
+          "event_guid": "155a622a-196e-4e05-a262-88f3a7726bbe",
+          "weight": 11
+        },
+        {
+          "event_id": 5220,
+          "event_guid": "57533942-4659-2020-2020-202020202020",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "guid": "20d23461-5796-5407-9c7f-fc7d2ff46a01",
+      "title": "ICT4D trifft auf digitalen Kolonialismus und Überwachungsstaat",
+      "subtitle": null,
+      "slug": "fiffkon23-53-ict4d-trifft-auf-digitalen-kolonialismus-und-berwachungsstaat",
+      "link": "https://fahrplan.2023.fiffkon.de/fiffkon23/talk/PCRKNY/",
+      "description": "ICT4D trifft auf digitalen Kolonialismus und Überwachungsstaat oder “The New Scramble for Africa”\n\nUnter dem Schlagwort ICT4D („Information and Communication Technology for Development“) treiben die GIZ und andere Entwicklungsagenturen seit einigen Jahren die Digitalisierung der Entwicklungszusammenarbeit voran. Dabei setzt man nicht nur auf Hype-Technologien wie Blockchain, Big Data und künstliche Intelligenz, sondern versucht auch Bildungsinhalte und Organisationsformen wie digitale Startups zu transferieren. \n\nEntwicklungsagenturen treffen in den Ländern des Südens auf Regierungen, die (oft mit chinesischer Hilfe) digital aufrüsten, um eine Wiederholung des Arabischen Frühlings zu verhindern, und auf expansionistisch getriebene Tech-Konzerne, deren Vorgehen oft als digitaler Kolonialismus bezeichnet wird.\n\nZiel des Vortrags ist es, dieses Geflecht in den Ländern Subsahara-Afrikas zu entwirren und zu fragen, welche Möglichkeiten es für eine internationale zivilgesellschaftliche Zusammenarbeit im Sinne einer nachhaltigen Entwicklung gibt.",
+      "original_language": "deu",
+      "persons": [
+        "Erich Pawlik"
+      ],
+      "view_count": 121,
+      "promoted": false,
+      "date": "2023-11-05T10:00:00.000+01:00",
+      "release_date": "2023-11-05T00:00:00.000+01:00",
+      "updated_at": "2026-10-15T23:30:07.741+02:00",
+      "tags": [
+        "fiffkon23",
+        "53",
+        "2023",
+        "Programm",
+        "fiffkon23",
+        "fiff",
+        "frieden",
+        "informatik",
+        "gesellschaft",
+        "ethik",
+        "verantwortung",
+        "it",
+        "computer",
+        "netzwerke",
+        "konferenz",
+        "fiff-konferenz",
+        "2023"
+      ],
+      "length": 1999,
+      "duration": 1999,
+      "thumb_url": "https://static.media.ccc.de/media/conferences/fiffkon/2023/53-20d23461-5796-5407-9c7f-fc7d2ff46a01.jpg",
+      "poster_url": "https://static.media.ccc.de/media/conferences/fiffkon/2023/53-20d23461-5796-5407-9c7f-fc7d2ff46a01_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/conferences/fiffkon/2023/53-20d23461-5796-5407-9c7f-fc7d2ff46a01.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/conferences/fiffkon/2023/53-20d23461-5796-5407-9c7f-fc7d2ff46a01.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/fiffkon23-53-ict4d-trifft-auf-digitalen-kolonialismus-und-berwachungsstaat",
+      "url": "https://api.media.ccc.de/public/events/20d23461-5796-5407-9c7f-fc7d2ff46a01",
+      "conference_title": "FIfFKon 2023",
+      "conference_url": "https://api.media.ccc.de/public/conferences/fiffkon23",
+      "related": []
+    },
+    {
+      "guid": "J9UXjl3ggsIGnkIJSxSxmw",
+      "title": "Practical EMV PIN interception and fraud detection",
+      "subtitle": null,
+      "slug": "31c3_-_6120_-_en_-_saal_1_-_201412271600_-_practical_emv_pin_interception_and_fraud_detection_-_andrea_barisani",
+      "link": "http://events.ccc.de/congress/2014/Fahrplan/events/6120.html",
+      "description": "This talks follows our previous EMV research uncovering new findings as well as a detailed analysis of Chip & PIN fraud markers in order to benefit cardholders, as well as issuing banks, in preventing wrongful liability for fraudulent charges.",
+      "original_language": "eng",
+      "persons": [
+        "Andrea Barisani"
+      ],
+      "view_count": 4319,
+      "promoted": false,
+      "date": "2014-12-27T16:00:00.000+01:00",
+      "release_date": "2014-12-28T01:00:00.000+01:00",
+      "updated_at": "2026-11-19T13:15:12.242+01:00",
+      "tags": [
+        "Security & Hacking"
+      ],
+      "length": 3512,
+      "duration": 3512,
+      "thumb_url": "https://static.media.ccc.de/media/congress/2014/6120-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/congress/2014/6120-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/congress/2014/J9UXjl3ggsIGnkIJSxSxmw-timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/congress/2014/J9UXjl3ggsIGnkIJSxSxmw-thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/31c3_-_6120_-_en_-_saal_1_-_201412271600_-_practical_emv_pin_interception_and_fraud_detection_-_andrea_barisani",
+      "url": "https://api.media.ccc.de/public/events/J9UXjl3ggsIGnkIJSxSxmw",
+      "conference_title": "31C3: a new dawn",
+      "conference_url": "https://api.media.ccc.de/public/conferences/31c3",
+      "related": [
+        {
+          "event_id": 1274,
+          "event_guid": "import-b24e96b14b74162533",
+          "weight": 2
+        },
+        {
+          "event_id": 1512,
+          "event_guid": "import-79dd14a9f3d562f20e",
+          "weight": 4
+        },
+        {
+          "event_id": 1661,
+          "event_guid": "import-f96ec72f41d4dca7d6",
+          "weight": 2
+        },
+        {
+          "event_id": 2148,
+          "event_guid": "NjtxGgpt76NkFb1Q4LLjvg",
+          "weight": 2
+        },
+        {
+          "event_id": 2155,
+          "event_guid": "Bnz1quB2NHq9BEXoyNm5xQ",
+          "weight": 2
+        },
+        {
+          "event_id": 2156,
+          "event_guid": "-n9QScyDLXMEwkqrCHASYw",
+          "weight": 7
+        },
+        {
+          "event_id": 2157,
+          "event_guid": "szHEwO2pazLIG7w8wQTa1w",
+          "weight": 2
+        },
+        {
+          "event_id": 2173,
+          "event_guid": "13hAy7IIWod2RIuLMvnELw",
+          "weight": 5
+        },
+        {
+          "event_id": 2222,
+          "event_guid": "Z4htibNZxLewwCmPKSdeqA",
+          "weight": 2
+        },
+        {
+          "event_id": 2835,
+          "event_guid": "2ca47144-1fe0-4ffd-b0fb-e65b1e73f1ff",
+          "weight": 3
+        },
+        {
+          "event_id": 3615,
+          "event_guid": "74783236-46f4-493c-9574-1b27a44847b7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "guid": "ea519362-d698-42d8-b098-5e84d661c306",
+      "title": "The Yes Men from Tricksters in an age of dirty tricks",
+      "subtitle": null,
+      "slug": "rc3-11568-the_yes_men_from_tricksters_in_an_age_of_dirty_tricks",
+      "link": "https://fahrplan.events.ccc.de/rc3/2020/Fahrplan/events/11568.html",
+      "description": "Surprise from The one and only Yes Men",
+      "original_language": "eng",
+      "persons": [
+        "Yes Men"
+      ],
+      "view_count": 2793,
+      "promoted": false,
+      "date": "2020-12-27T21:20:00.000+01:00",
+      "release_date": "2020-12-29T00:00:00.000+01:00",
+      "updated_at": "2026-06-29T22:15:04.128+02:00",
+      "tags": [
+        "rc3-mcr",
+        "11568",
+        "2020",
+        "Art & Culture",
+        "main"
+      ],
+      "length": 3910,
+      "duration": 3910,
+      "thumb_url": "https://static.media.ccc.de/media/events/rc3/11568-ea519362-d698-42d8-b098-5e84d661c306.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/rc3/11568-ea519362-d698-42d8-b098-5e84d661c306_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/rc3/11568-ea519362-d698-42d8-b098-5e84d661c306.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/rc3/11568-ea519362-d698-42d8-b098-5e84d661c306.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/rc3-11568-the_yes_men_from_tricksters_in_an_age_of_dirty_tricks",
+      "url": "https://api.media.ccc.de/public/events/ea519362-d698-42d8-b098-5e84d661c306",
+      "conference_title": "Remote Chaos Experience",
+      "conference_url": "https://api.media.ccc.de/public/conferences/rc3",
+      "related": []
+    },
+    {
+      "guid": "bbece69b-eb18-40bc-88ca-34eecc46910b",
+      "title": "Property-testing all* the things in SerenityOS",
+      "subtitle": null,
+      "slug": "bob11-2024-property-testing-all-the-things-in-serenityos-janiczek",
+      "link": "https://bobkonf.de/2024/janiczek.html",
+      "description": "\n\t *: not all the things.\n\nI’m a big proponent of property-based testing (as in, QuickCheck or Hypothesis), be it in Elm, Haskell, Scala or JavaScript - it’s great at finding tricky edge cases, refining your understanding of your system and giving you confidence it works for more cases than just your happy path unit tests.\n\nImagine my horror when I saw that SerenityOS, my favorite “watch and admire it from distance” open source project didn’t have any support for property-based testing! There were three options: don’t test at all, test with unit tests, or fuzz the binary as a black box.\n\nI set out to write a property-based testing framework for SerenityOS, complete with automatic shrinking and all, and to use it to write property tests for apps and libraries all across SerenityOS.\n\nIn this talk I want to share that journey, the surprising complications and how I overcame them, the tests I’ve written and categories they fall into, and the bugs I’ve found.\n\t",
+      "original_language": "eng",
+      "persons": [
+        "Martin Janiczek"
+      ],
+      "view_count": 69,
+      "promoted": false,
+      "date": "2024-03-15T15:05:00.000+01:00",
+      "release_date": "2024-07-14T00:00:00.000+02:00",
+      "updated_at": "2026-11-10T11:30:26.423+01:00",
+      "tags": [
+        "bob2024",
+        "13",
+        "2024",
+        "Talk",
+        "BOB",
+        "BOBKonferenz"
+      ],
+      "length": 2657,
+      "duration": 2657,
+      "thumb_url": "https://static.media.ccc.de/media/events/bobkonf/2024/13-bbece69b-eb18-40bc-88ca-34eecc46910b.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/bobkonf/2024/13-bbece69b-eb18-40bc-88ca-34eecc46910b_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/bobkonf/2024/13-bbece69b-eb18-40bc-88ca-34eecc46910b.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/bobkonf/2024/13-bbece69b-eb18-40bc-88ca-34eecc46910b.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/bob11-2024-property-testing-all-the-things-in-serenityos-janiczek",
+      "url": "https://api.media.ccc.de/public/events/bbece69b-eb18-40bc-88ca-34eecc46910b",
+      "conference_title": "BOB Konferenz 2024",
+      "conference_url": "https://api.media.ccc.de/public/conferences/bobkonf2024",
+      "related": []
+    },
+    {
+      "guid": "a714f3a0-a8db-5f16-ae9e-0d9541856a0e",
+      "title": "Kunden als Maintainer gewinnen – geht das überhaupt?",
+      "subtitle": null,
+      "slug": "clt23-245-kunden-als-maintainer-gewinnen-geht-das-uberhaupt",
+      "link": "https://chemnitzer.linux-tage.de/2023/de/programm/beitrag/245",
+      "description": "“Das Arbeitsergebnis soll als Open Source veröffentlicht werden.” Wenn man sich so anschaut, wie oft dieser Hinweis in den letzten Jahren in Ausschreibungen zu lesen war, so möchte man meinen, “jetzt ist der Knoten geplatzt, jetzt haben sie’s verstanden”.\n\nWenn man sich allerdings auf Github umguckt, wie viele Projekte da über den Zaun geworfen wurden, nach dem Motto, “ist ja Open Source, darum kann sich ja irgendwer kümmern”, dann ist das schon ein bisschen frustrierend.\n\nEs ist also völlig klar, dass wir für neue Projekte auch neue Maintainer brauchen. Am besten diejenigen, denen das Projekt ein Anliegen war - und weiterhin sein wird.\n\nIn diesem Vortrag nehme ich euch mit auf meine Reise einer Projektumsetzung, die ich in 2022 mit Kunden erleben durfte. Das Ziel war es, eine Portalsoftware für regionales Kulturmarketing zu erstellen. Die Herausforderung lag dabei darin, eine Nachhaltigkeit über die Förderperiode hinaus zu schaffen.\n\nSpoiler: Herausgekommen sind https://www.openculturas.org und ein gemeinnütziger Verein in Eintragung.",
+      "original_language": "deu",
+      "persons": [
+        "Stephan Luckow",
+        "Moritz Steinhauer"
+      ],
+      "view_count": 84,
+      "promoted": false,
+      "date": "2023-03-12T16:00:00.000+01:00",
+      "release_date": "2023-03-15T00:00:00.000+01:00",
+      "updated_at": "2025-07-24T12:00:07.963+02:00",
+      "tags": [
+        "clt23",
+        "109",
+        "2023",
+        "Vortrag"
+      ],
+      "length": 3333,
+      "duration": 3333,
+      "thumb_url": "https://static.media.ccc.de/media/events/clt/2023/109-a714f3a0-a8db-5f16-ae9e-0d9541856a0e.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/clt/2023/109-a714f3a0-a8db-5f16-ae9e-0d9541856a0e_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/clt/2023/109-a714f3a0-a8db-5f16-ae9e-0d9541856a0e.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/clt/2023/109-a714f3a0-a8db-5f16-ae9e-0d9541856a0e.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/clt23-245-kunden-als-maintainer-gewinnen-geht-das-uberhaupt",
+      "url": "https://api.media.ccc.de/public/events/a714f3a0-a8db-5f16-ae9e-0d9541856a0e",
+      "conference_title": "Chemnitzer Linux-Tage 2023",
+      "conference_url": "https://api.media.ccc.de/public/conferences/clt23",
+      "related": []
+    },
+    {
+      "guid": "7b996d6c-452f-203e-fefe-e349ee827cd7",
+      "title": "Diskettenlaufwerke am Beispiel der Commodore 1541",
+      "subtitle": null,
+      "slug": "vcfb20_-_149_-_de_-_202010111700_-_diskettenlaufwerke_am_beispiel_der_commodore_1541_-_michael_steil",
+      "link": "https://c3voc.de",
+      "description": "Aus der Homecomputer- und frühen Personal-Computer-Zeit sind Disketten nicht wegzudenken. Dieser Vortrag beschäftigt sich mit Diskettentechnologie am Beispiel des 5,25-Zoll-Laufwerks \"Commodore 1541\", bekannt als das Laufwerk zum Commodore C64. Nach einer historischen Einordnung (Bänder, Platten, 8-Zoll-Disketten) besprechen wir den Aufbau von Laufwerken und Disketten, sowie das Low-Level-Aufzeichnungsformat (Spuren, Sektoren, SYNC-Marker, GCR-Codierung) und dessen Implementierung in der Laufwerks-Firmware. Danach behandeln wir das Dateisystem-Format und die Datenübertragung zwischen dem Laufwerk und dem C64. Wir thematisieren außerdem Schnelllader, welche die Laufwerks-Firmware durch optimierteren Code zum Lesen und zur Datenübertragung ersetzen, sowie Kopierschutz-Systeme, die Nonstandard-Formate mit verschleierten Leseroutinen verbinden. Schließlich sprechen wir noch über Lösungen zum fehlerfreien Auslesen von antiken Disketten mit moderner Hardware.",
+      "original_language": "deu",
+      "persons": [
+        "Michael Steil"
+      ],
+      "view_count": 3360,
+      "promoted": false,
+      "date": "2020-10-11T17:00:00.000+02:00",
+      "release_date": "2020-10-20T00:00:00.000+02:00",
+      "updated_at": "2026-11-26T21:30:10.370+01:00",
+      "tags": [
+        "vcfb20",
+        "149",
+        "2020"
+      ],
+      "length": 3659,
+      "duration": 3659,
+      "thumb_url": "https://static.media.ccc.de/media/events/vcfb/2020/149-hd.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/vcfb/2020/149-hd_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/vcfb/2020/149-hd.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/vcfb/2020/149-hd.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/vcfb20_-_149_-_de_-_202010111700_-_diskettenlaufwerke_am_beispiel_der_commodore_1541_-_michael_steil",
+      "url": "https://api.media.ccc.de/public/events/7b996d6c-452f-203e-fefe-e349ee827cd7",
+      "conference_title": "Vintage Computing Festival Berlin 2020",
+      "conference_url": "https://api.media.ccc.de/public/conferences/vcfb20",
+      "related": []
+    },
+    {
+      "guid": "418fe5aa-1a3a-8349-99ab-80600667f7fb",
+      "title": "WebRTC",
+      "subtitle": null,
+      "slug": "ds2013-5172-webrtc",
+      "link": "https://datenspuren.de/2013/fahrplan/events/5172.html",
+      "description": "WebRTC bringt direkte (\"Peer-to-Peer\") Kommunikation ins World Wide Web. Wir erklären, wieso die aufkommende Technologie die digitale Kommunikation integral verändern könnte und evaluieren, wie gut sie sich für private und sichere Verständigung eignet.\n\n",
+      "original_language": "deu",
+      "persons": [
+        "Marius Melzer"
+      ],
+      "view_count": 10,
+      "promoted": false,
+      "date": "2013-09-07T17:15:00.000+02:00",
+      "release_date": "2026-07-03T00:00:00.000+02:00",
+      "updated_at": "2026-07-12T14:15:07.617+02:00",
+      "tags": [
+        "5172",
+        "2013",
+        "ds2013",
+        "Gesellschaft",
+        "Großer Saal",
+        "ds2013-deu"
+      ],
+      "length": 3057,
+      "duration": 3057,
+      "thumb_url": "https://static.media.ccc.de/media/events/datenspuren/2013/5172-418fe5aa-1a3a-8349-99ab-80600667f7fb.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/datenspuren/2013/5172-418fe5aa-1a3a-8349-99ab-80600667f7fb_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/datenspuren/2013/5172-418fe5aa-1a3a-8349-99ab-80600667f7fb.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/datenspuren/2013/5172-418fe5aa-1a3a-8349-99ab-80600667f7fb.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/ds2013-5172-webrtc",
+      "url": "https://api.media.ccc.de/public/events/418fe5aa-1a3a-8349-99ab-80600667f7fb",
+      "conference_title": "Datenspuren 2013",
+      "conference_url": "https://api.media.ccc.de/public/conferences/ds2013",
+      "related": []
+    },
+    {
+      "guid": "c5fb74e6-9137-4bfc-95a2-9d5416502b13",
+      "title": "Philipp über FoodCoops [5 Minuten Termine auf dem CCCamp23]",
+      "subtitle": null,
+      "slug": "2023-08-16-philipp-uber-einkaufskoop",
+      "link": "https://chaotikum.org/blog/2023/08/09/5-min-auf-dem-camp/",
+      "description": "Philipp arbeitet an Foodsoft mit, einer Anwendung, um Bestell- und Lagercoops zu unterstützen. \n\nhttps://foodcoops.net/\n\nEin Vortrag im Rahmen der Fünf-Minuten-Termine. Die Idee ist eigentlich einfach: Ab und zu nutzen wir das volle Zelt und jede Person, die möchte, kann kurz vorstellen, was auch immer ihr vorschwebt.\n\nThis work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY NC ND 4.0). https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "original_language": "deu",
+      "persons": [
+        "Philipp"
+      ],
+      "view_count": 49,
+      "promoted": false,
+      "date": "2023-08-16T21:00:00.000+02:00",
+      "release_date": "2023-09-04T00:00:00.000+02:00",
+      "updated_at": "2026-03-03T21:30:05.682+01:00",
+      "tags": [
+        "chaotikum",
+        "1455",
+        "2023"
+      ],
+      "length": 335,
+      "duration": 335,
+      "thumb_url": "https://static.media.ccc.de/media/regional/luebeck/chaotikum/1455-c5fb74e6-9137-4bfc-95a2-9d5416502b13.jpg",
+      "poster_url": "https://static.media.ccc.de/media/regional/luebeck/chaotikum/1455-c5fb74e6-9137-4bfc-95a2-9d5416502b13_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/regional/luebeck/chaotikum/1455-c5fb74e6-9137-4bfc-95a2-9d5416502b13.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/regional/luebeck/chaotikum/1455-c5fb74e6-9137-4bfc-95a2-9d5416502b13.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/2023-08-16-philipp-uber-einkaufskoop",
+      "url": "https://api.media.ccc.de/public/events/c5fb74e6-9137-4bfc-95a2-9d5416502b13",
+      "conference_title": "Chaotikum",
+      "conference_url": "https://api.media.ccc.de/public/conferences/chaotikum",
+      "related": []
+    },
+    {
+      "guid": "bc672c96-6fac-5fcd-9897-8e1f44344ee9",
+      "title": "Managing the new mount api",
+      "subtitle": null,
+      "slug": "all-systems-go-2026-441-managing-the-new-mount-api",
+      "link": "https://cfp.all-systems-go.io/all-systems-go-2026/talk/J9TM7X/",
+      "description": "A fundamental aspect of an OS security policy is the ability to manage mounting. That includes filesystem mounts, remounts, bind-mounts, and property changes. Contrary to popular believe Linux exposes only barebones policy hooks. This is about to change.\n\nLicensed to the public under https://creativecommons.org/licenses/by/4.0/de/",
+      "original_language": "eng",
+      "persons": [
+        "Christian Brauner"
+      ],
+      "view_count": 83,
+      "promoted": false,
+      "date": "2026-10-01T16:30:00.000+02:00",
+      "release_date": "2026-10-01T00:00:00.000+02:00",
+      "updated_at": "2026-12-09T16:00:06.323+01:00",
+      "tags": [
+        "441",
+        "2026",
+        "asg2026",
+        "Loft",
+        "asg2026-eng",
+        "asg2026",
+        "Day 2"
+      ],
+      "length": 1522,
+      "duration": 1522,
+      "thumb_url": "https://static.media.ccc.de/media/events/all_systems_go/2026/441-bc672c96-6fac-5fcd-9897-8e1f44344ee9.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/all_systems_go/2026/441-bc672c96-6fac-5fcd-9897-8e1f44344ee9_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/all_systems_go/2026/441-bc672c96-6fac-5fcd-9897-8e1f44344ee9.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/all_systems_go/2026/441-bc672c96-6fac-5fcd-9897-8e1f44344ee9.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/all-systems-go-2026-441-managing-the-new-mount-api",
+      "url": "https://api.media.ccc.de/public/events/bc672c96-6fac-5fcd-9897-8e1f44344ee9",
+      "conference_title": "All Systems Go! 2026",
+      "conference_url": "https://api.media.ccc.de/public/conferences/asg2026",
+      "related": []
+    },
+    {
+      "guid": "372885e9-3c3f-48e9-8005-ce07adf426ba",
+      "title": "Freiheit oder Sicherheit? Überwachung im digitalen Zeitalter",
+      "subtitle": "",
+      "slug": "dgna-56291-freiheit-oder-sicherheit-uber",
+      "link": "https://www.digitale-gesellschaft.ch/event/netzpolitischer-abend-zu-freiheit-oder-sicherheit-ueberwachung-im-digitalen-zeitalter/",
+      "description": "Die digitale Überwachung nimmt stetig zu: Kameras auf Plätzen und in Zügen gehören heute zum Alltag. Die Mobilfunkprovider müssen Verbindungs- und Standortdaten für sechs Monate speichern. Bald müssen die Fluggesellschaften die Daten ihrer Passagiere dem Staat melden. Die Hersteller unserer Smartphones wissen sowieso immer, wo wir sind und mit wem wir kommunizieren. Ist unser Leben dank all dieser Massnahmen sicherer geworden?\r\n\r\nAm Netzpolitischen Abend vom 20. März 2025 ist Rechtsanwalt und alt Bundesrichter Niklaus Oberholzer zu Gast. Er konnte mit seiner beruflichen Tätigkeit die Veränderungen in Polizei und Justiz, welche die Digitalisierung mit sich brachten, hautnah mitverfolgen. Wir fragen ihn, wie sich die Justiz- und Polizeiarbeit veränderte und diskutieren mit ihm verschiedene Aspekte das Spannungsfelds zwischen Freiheit, Sicherheit, und staatlicher Kontrolle.\r\n\r\n",
+      "original_language": "deu",
+      "persons": [
+        "Niklaus Oberholzer"
+      ],
+      "view_count": 821,
+      "promoted": false,
+      "date": "2025-03-20T20:00:00.000+01:00",
+      "release_date": "2025-03-25T00:00:00.000+01:00",
+      "updated_at": "2026-11-28T11:00:12.210+01:00",
+      "tags": [
+        "56291",
+        "2025",
+        "import",
+        "Karl der Grosse"
+      ],
+      "length": 3586,
+      "duration": 3586,
+      "thumb_url": "https://static.media.ccc.de/media/events/dgna/56291-372885e9-3c3f-48e9-8005-ce07adf426ba.jpg",
+      "poster_url": "https://static.media.ccc.de/media/events/dgna/56291-372885e9-3c3f-48e9-8005-ce07adf426ba_preview.jpg",
+      "timeline_url": "https://static.media.ccc.de/media/events/dgna/56291-372885e9-3c3f-48e9-8005-ce07adf426ba.timeline.jpg",
+      "thumbnails_url": "https://static.media.ccc.de/media/events/dgna/56291-372885e9-3c3f-48e9-8005-ce07adf426ba.thumbnails.vtt",
+      "frontend_link": "https://media.ccc.de/v/dgna-56291-freiheit-oder-sicherheit-uber",
+      "url": "https://api.media.ccc.de/public/events/372885e9-3c3f-48e9-8005-ce07adf426ba",
+      "conference_title": "Netzpolitischer Abend",
+      "conference_url": "https://api.media.ccc.de/public/conferences/dgna",
+      "related": []
+    }
+  ]
+}

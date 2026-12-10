@@ -1,0 +1,268 @@
+{
+  "guid": "uJJPv0R6KJBwRIqiShrwxw",
+  "title": "WarGames in memory",
+  "subtitle": "what is the winning move?",
+  "slug": "30C3_-_5223_-_en_-_saal_6_-_201312292030_-_wargames_in_memory_-_gannimo",
+  "link": "http://events.ccc.de/congress/2013/Fahrplan/events/5223.html",
+  "description": "Memory corruption has been around forever but is still one of the most exploited problems on current systems. This talk looks at the past 30 years of memory corruption and systematizes the different existing exploit and defense techniques in a streamlined way. We evaluate (i) how the different attacks evolved, (ii) how researchers came up with defense mechanisms as an answer to new threats, and (iii) what we will have to expect in the future.\n",
+  "original_language": "eng",
+  "persons": [
+    "gannimo"
+  ],
+  "view_count": 320,
+  "promoted": false,
+  "date": "2013-12-29T01:00:00.000+01:00",
+  "release_date": "2013-12-29T01:00:00.000+01:00",
+  "updated_at": "2026-11-12T18:45:06.355+01:00",
+  "tags": [
+    "30c3",
+    "Security & Safety"
+  ],
+  "length": 3362,
+  "duration": 3362,
+  "thumb_url": "https://static.media.ccc.de/media/congress/2013/5223-h264-iprod.jpg",
+  "poster_url": "https://static.media.ccc.de/media/congress/2013/5223-h264-iprod_preview.jpg",
+  "timeline_url": "https://static.media.ccc.de/media/congress/2013/uJJPv0R6KJBwRIqiShrwxw-timeline.jpg",
+  "thumbnails_url": "https://static.media.ccc.de/media/congress/2013/uJJPv0R6KJBwRIqiShrwxw-thumbnails.vtt",
+  "frontend_link": "https://media.ccc.de/v/30C3_-_5223_-_en_-_saal_6_-_201312292030_-_wargames_in_memory_-_gannimo",
+  "url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+  "conference_title": "30C3",
+  "conference_url": "https://api.media.ccc.de/public/conferences/30c3",
+  "related": [
+    {
+      "event_id": 1034,
+      "event_guid": "import-475cf38d0e695ee755",
+      "weight": 1
+    },
+    {
+      "event_id": 1434,
+      "event_guid": "import-b2c5a28cf60629b052",
+      "weight": 1
+    },
+    {
+      "event_id": 1531,
+      "event_guid": "import-324570bd16ebe02b27",
+      "weight": 1
+    },
+    {
+      "event_id": 1585,
+      "event_guid": "import-11953790f175f05f25",
+      "weight": 1
+    },
+    {
+      "event_id": 1744,
+      "event_guid": "0eXymhGD4B5LSOSwUFnPfg",
+      "weight": 1
+    },
+    {
+      "event_id": 1748,
+      "event_guid": "ufJTu-pu8QBUtd-bji9tmw",
+      "weight": 1
+    },
+    {
+      "event_id": 1763,
+      "event_guid": "WbqegbTKG5YheKse8X4ZUw",
+      "weight": 1
+    },
+    {
+      "event_id": 1785,
+      "event_guid": "GqBcTbWHQclHwDW_kI9yBQ",
+      "weight": 1
+    },
+    {
+      "event_id": 1796,
+      "event_guid": "z7M48Tb_4vtI0BBFVqe_ag",
+      "weight": 1
+    },
+    {
+      "event_id": 1807,
+      "event_guid": "wGEf2KpP3_UU4Qm0vrtz1g",
+      "weight": 1
+    },
+    {
+      "event_id": 1816,
+      "event_guid": "SQ8Tgi8YgRRsHy76BWIJ3A",
+      "weight": 1
+    },
+    {
+      "event_id": 1820,
+      "event_guid": "glr14-wGaYxsV63N4TJZDQ",
+      "weight": 1
+    },
+    {
+      "event_id": 1835,
+      "event_guid": "xdX27wLbHpeOU_dSgBO4Hg",
+      "weight": 1
+    },
+    {
+      "event_id": 1836,
+      "event_guid": "SKDne_Zu6SPJc-ADxqiLnA",
+      "weight": 3
+    },
+    {
+      "event_id": 1839,
+      "event_guid": "tnCge6rYmFPy9O0KjvtBAQ",
+      "weight": 1
+    },
+    {
+      "event_id": 1852,
+      "event_guid": "U-8wOAtiUft8JjHbW-HAEA",
+      "weight": 2
+    },
+    {
+      "event_id": 1853,
+      "event_guid": "_PZbf5bEsVNq9q3vTxAazQ",
+      "weight": 1
+    },
+    {
+      "event_id": 2158,
+      "event_guid": "n2DFvyl_lWjW-gm317vT3A",
+      "weight": 1
+    },
+    {
+      "event_id": 2892,
+      "event_guid": "668ba44b-6800-4a8f-9544-b8e5cd7bd86c",
+      "weight": 1
+    },
+    {
+      "event_id": 3640,
+      "event_guid": "700a07e7-a9c4-437b-a4c5-4491b23a9b4a",
+      "weight": 1
+    },
+    {
+      "event_id": 3689,
+      "event_guid": "1f7eb981-2819-4824-8f40-4ddde0be7bf3",
+      "weight": 1
+    },
+    {
+      "event_id": 3853,
+      "event_guid": "efeeaebc-3f29-11e7-9ba7-2f214305c877",
+      "weight": 1
+    },
+    {
+      "event_id": 5074,
+      "event_guid": "a6054988-4570-5b14-8a61-ef934f21c10e",
+      "weight": 1
+    },
+    {
+      "event_id": 7834,
+      "event_guid": "d37118e7-992d-5e2a-92cb-890b437b96b6",
+      "weight": 1
+    },
+    {
+      "event_id": 7839,
+      "event_guid": "abf66e62-0ad5-5cf1-bb6a-a15b95f0800b",
+      "weight": 1
+    }
+  ],
+  "recordings": [
+    {
+      "length": 3362,
+      "mime_type": "audio/opus",
+      "language": "eng",
+      "filename": "30c3-5223-en-WarGames_in_memory_opus.opus",
+      "state": "downloaded",
+      "folder": "opus",
+      "high_quality": true,
+      "width": 0,
+      "height": 0,
+      "updated_at": "2014-11-11T12:42:54.437+01:00",
+      "label": "eng",
+      "size": 27,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/opus/30c3-5223-en-WarGames_in_memory_opus.opus",
+      "url": "https://api.media.ccc.de/public/recordings/4700",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    },
+    {
+      "length": 3362,
+      "mime_type": "video/mp4",
+      "language": "eng",
+      "filename": "30c3-5223-en-WarGames_in_memory_h264-iprod.mp4",
+      "state": "downloaded",
+      "folder": "mp4-lq",
+      "high_quality": false,
+      "width": 512,
+      "height": 288,
+      "updated_at": "2016-01-26T08:07:12.607+01:00",
+      "label": "eng 288p",
+      "size": 60,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/mp4-lq/30c3-5223-en-WarGames_in_memory_h264-iprod.mp4",
+      "url": "https://api.media.ccc.de/public/recordings/4562",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    },
+    {
+      "length": 3344,
+      "mime_type": "audio/mpeg",
+      "language": "eng",
+      "filename": "30c3-5223-en-WarGames_in_memory_mp3.mp3",
+      "state": "downloaded",
+      "folder": "mp3",
+      "high_quality": true,
+      "width": 640,
+      "height": 360,
+      "updated_at": "2014-06-29T00:22:22.814+02:00",
+      "label": "eng 360p",
+      "size": 26,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/mp3/30c3-5223-en-WarGames_in_memory_mp3.mp3",
+      "url": "https://api.media.ccc.de/public/recordings/3789",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    },
+    {
+      "length": 3362,
+      "mime_type": "video/mp4",
+      "language": "eng",
+      "filename": "30c3-5223-en-WarGames_in_memory_h264-hq.mp4",
+      "state": "downloaded",
+      "folder": "mp4",
+      "high_quality": true,
+      "width": 640,
+      "height": 360,
+      "updated_at": "2016-01-27T11:04:00.908+01:00",
+      "label": "eng 360p",
+      "size": 185,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/mp4/30c3-5223-en-WarGames_in_memory_h264-hq.mp4",
+      "url": "https://api.media.ccc.de/public/recordings/3788",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    },
+    {
+      "length": 3362,
+      "mime_type": "video/webm",
+      "language": "eng",
+      "filename": "30c3-5223-en-WarGames_in_memory_webm.webm",
+      "state": "downloaded",
+      "folder": "webm",
+      "high_quality": true,
+      "width": 640,
+      "height": 360,
+      "updated_at": "2016-01-27T11:04:00.945+01:00",
+      "label": "eng 360p",
+      "size": 246,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/webm/30c3-5223-en-WarGames_in_memory_webm.webm",
+      "url": "https://api.media.ccc.de/public/recordings/3787",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    },
+    {
+      "length": null,
+      "mime_type": "application/x-subrip",
+      "language": "eng",
+      "filename": "DRAFT_30c3-5223-en-WarGames_in_memory.en_DRAFT.srt",
+      "state": "todo",
+      "folder": "",
+      "high_quality": true,
+      "width": null,
+      "height": null,
+      "updated_at": "2022-01-24T23:10:37.243+01:00",
+      "label": "eng (todo)",
+      "size": null,
+      "recording_url": "https://cdn.media.ccc.de/congress/2013/DRAFT_30c3-5223-en-WarGames_in_memory.en_DRAFT.srt",
+      "url": "https://api.media.ccc.de/public/recordings/52445",
+      "event_url": "https://api.media.ccc.de/public/events/uJJPv0R6KJBwRIqiShrwxw",
+      "conference_url": "https://api.media.ccc.de/public/conferences/30c3"
+    }
+  ]
+}

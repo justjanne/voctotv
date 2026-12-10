@@ -1,0 +1,18 @@
+{
+  "length": 2365,
+  "mime_type": "video/webm;codecs=av01",
+  "language": "deu-eng-spa",
+  "filename": "39c3-1642-deu-eng-spa-freiheitexe_-_Utopien_als_Malware_av1-hd.webm",
+  "state": "new",
+  "folder": "av1-hd",
+  "high_quality": true,
+  "width": 1920,
+  "height": 1080,
+  "updated_at": "2025-12-29T15:00:54.810+01:00",
+  "label": "deu-eng-spa 1080p",
+  "size": 433,
+  "recording_url": "https://cdn.media.ccc.de/congress/2025/av1-hd/39c3-1642-deu-eng-spa-freiheitexe_-_Utopien_als_Malware_av1-hd.webm",
+  "url": "https://api.media.ccc.de/public/recordings/94736",
+  "event_url": "https://api.media.ccc.de/public/events/4c285dd4-58fc-5378-9434-628f7871ee9f",
+  "conference_url": "https://api.media.ccc.de/public/conferences/39c3"
+}
