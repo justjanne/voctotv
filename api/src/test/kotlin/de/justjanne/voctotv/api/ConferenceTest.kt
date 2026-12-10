@@ -11,7 +11,6 @@ import de.justjanne.voctotv.voctoweb.api.VoctowebApi
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.assertThrows
 import retrofit2.HttpException
-import kotlin.test.Ignore
 import kotlin.test.Test
 
 class ConferenceTest {

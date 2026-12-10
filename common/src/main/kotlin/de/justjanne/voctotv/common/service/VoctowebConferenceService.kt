@@ -33,11 +33,15 @@ class VoctowebConferenceService
             }
 
         private fun processConference(conference: ConferenceModel): ConferenceModel =
-            conference.copy(images = conference.images + ImageModel(
-                type = "card",
-                url = bannerUrl(conference.acronym),
-                mimeType = "image/png",
-            ))
+            conference.copy(
+                images =
+                    conference.images +
+                        ImageModel(
+                            type = "card",
+                            url = bannerUrl(conference.acronym),
+                            mimeType = "image/png",
+                        ),
+            )
 
         companion object {
             const val Size = 384

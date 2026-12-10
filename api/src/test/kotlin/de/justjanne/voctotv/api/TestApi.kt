@@ -33,47 +33,39 @@ object TestApi : VoctowebApi {
     inline fun <reified T> load(filename: String): T =
         Json.decodeFromStream<T>(
             TestApi.javaClass.classLoader.getResourceAsStream(filename)
-                ?: throw HttpException(Response.error<T>(404, ResponseBody.EMPTY))
+                ?: throw HttpException(Response.error<T>(404, ResponseBody.EMPTY)),
         )
 
     object TestConferenceApi : ConferenceApi {
-        override suspend fun list(): ConferenceApi.ConferenceResult =
-            load("conferences/index.json")
+        override suspend fun list(): ConferenceApi.ConferenceResult = load("conferences/index.json")
 
-        override suspend fun get(id: String): ConferenceModel? =
-            load("conferences/${id}.json")
+        override suspend fun get(id: String): ConferenceModel? = load("conferences/$id.json")
     }
 
     object TestLectureApi : LectureApi {
-        override suspend fun list(): LectureApi.LectureResult =
-            load("events/index.json")
+        override suspend fun list(): LectureApi.LectureResult = load("events/index.json")
 
-        override suspend fun listRecent(): LectureApi.LectureResult =
-            load("events/recent.json")
+        override suspend fun listRecent(): LectureApi.LectureResult = load("events/recent.json")
 
-        override suspend fun listPopular(year: Int): LectureApi.LectureResult =
-            load("events/popular.json")
+        override suspend fun listPopular(year: Int): LectureApi.LectureResult = load("events/popular.json")
 
-        override suspend fun listPromoted(): LectureApi.LectureResult =
-            load("events/promoted.json")
+        override suspend fun listPromoted(): LectureApi.LectureResult = load("events/promoted.json")
 
-        override suspend fun get(id: String): LectureModel? =
-            load("events/${id}.json")
+        override suspend fun get(id: String): LectureModel? = load("events/$id.json")
 
-        override suspend fun search(query: String, page: Int): LectureApi.LectureResult =
-            load("events/search/${query}.json")
+        override suspend fun search(
+            query: String,
+            page: Int,
+        ): LectureApi.LectureResult = load("events/search/$query.json")
     }
 
     object TestResourceApi : ResourceApi {
-        override suspend fun list(): ResourceApi.ResourceResult =
-            load("recordings/index.json")
+        override suspend fun list(): ResourceApi.ResourceResult = load("recordings/index.json")
 
-        override suspend fun get(id: String): ResourceModel? =
-            load("recordings/${id}.json")
+        override suspend fun get(id: String): ResourceModel? = load("recordings/$id.json")
     }
 
     object TestStreamingApi : StreamingApi {
-        override suspend fun streams(): List<LiveConferenceModel> =
-            load("streaming.json")
+        override suspend fun streams(): List<LiveConferenceModel> = load("streaming.json")
     }
 }

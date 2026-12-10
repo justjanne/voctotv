@@ -9,10 +9,8 @@ package de.justjanne.voctotv.api
 
 import de.justjanne.voctotv.voctoweb.api.VoctowebApi
 import kotlinx.coroutines.test.runTest
-import kotlinx.serialization.ExperimentalSerializationApi
 import org.junit.jupiter.api.assertThrows
 import retrofit2.HttpException
-import kotlin.test.Ignore
 import kotlin.test.Test
 
 class LectureTest {
