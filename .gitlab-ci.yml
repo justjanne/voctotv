@@ -41,7 +41,7 @@ deploy-local:
   dependencies:
     - "test"
   script:
-    - "mc cp $S3_CONFIG /root/.mc/config.json"
+    - "mc cp $S3_CONFIG /config/config.json"
     - "mc find $CI_PROJECT_DIR --name '*.apk' --exec 'mc cp --preserve {} s3/releases/voctotv/'"
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
