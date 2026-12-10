@@ -55,18 +55,21 @@ internal object ApiModule {
         @Named("endpointLive") endpointLive: String,
     ): VoctowebApi {
         val contentType = "application/json".toMediaType()
+        val json = Json {
+            ignoreUnknownKeys = true
+        }
         val vod =
             Retrofit
                 .Builder()
                 .baseUrl(endpointVod)
-                .addConverterFactory(Json.asConverterFactory(contentType))
+                .addConverterFactory(json.asConverterFactory(contentType))
                 .client(client)
                 .build()
         val live =
             Retrofit
                 .Builder()
                 .baseUrl(endpointLive)
-                .addConverterFactory(Json.asConverterFactory(contentType))
+                .addConverterFactory(json.asConverterFactory(contentType))
                 .client(client)
                 .build()
         return VoctowebApi.build(vod, live)
